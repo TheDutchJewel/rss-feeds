@@ -1,5 +1,15 @@
 [
   {
+    "title": "MediaMonkey 2027.0.0.3532 Beta",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/mediamonkey/",
+    "pubDate": "2026-11-29T09:31:00.000Z"
+  },
+  {
+    "title": "AutoHotkey 2.0.33",
+    "link": "https://www.computerbase.de/downloads/systemtools/autohotkey/",
+    "pubDate": "2026-11-29T09:30:00.000Z"
+  },
+  {
     "title": "Telegram for macOS 13.2.0 (macOS)",
     "link": "https://www.computerbase.de/downloads/kommunikation/telegram-for-macos/",
     "pubDate": "2026-11-28T23:32:00.000Z"
@@ -238,15 +248,5 @@
     "title": "Internet Download Manager 6.43 Build 19",
     "link": "https://www.computerbase.de/downloads/office/dateitransfer/internet-download-manager/",
     "pubDate": "2026-11-26T05:59:00.000Z"
-  },
-  {
-    "title": "Discord 1.0.9270",
-    "link": "https://www.computerbase.de/downloads/kommunikation/discord/",
-    "pubDate": "2026-11-26T05:56:00.000Z"
-  },
-  {
-    "title": "Discord 0.0.424 (macOS)",
-    "link": "https://www.computerbase.de/downloads/kommunikation/discord/",
-    "pubDate": "2026-11-26T05:55:00.000Z"
   }
 ]
