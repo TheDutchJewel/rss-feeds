@@ -1,5 +1,20 @@
 [
   {
+    "title": "Telegram for macOS 13.2.0 (macOS)",
+    "link": "https://www.computerbase.de/downloads/kommunikation/telegram-for-macos/",
+    "pubDate": "2026-11-28T23:32:00.000Z"
+  },
+  {
+    "title": "HyperSnap 10.5.5",
+    "link": "https://www.computerbase.de/downloads/foto-und-grafik/hypersnap/",
+    "pubDate": "2026-11-28T22:59:00.000Z"
+  },
+  {
+    "title": "XMedia Recode 3.6.4.2",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/xmedia-recode/",
+    "pubDate": "2026-11-28T22:59:00.000Z"
+  },
+  {
     "title": "Apache NetBeans IDE 32 (Inoffiziell)",
     "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/netbeans/",
     "pubDate": "2026-11-28T10:40:00.000Z"
@@ -120,11 +135,6 @@
     "pubDate": "2026-11-27T06:07:00.000Z"
   },
   {
-    "title": "HyperSnap 10.5.4",
-    "link": "https://www.computerbase.de/downloads/foto-und-grafik/hypersnap/",
-    "pubDate": "2026-11-27T06:06:00.000Z"
-  },
-  {
     "title": "Telegram Desktop 7.4.7",
     "link": "https://www.computerbase.de/downloads/kommunikation/telegram-desktop/",
     "pubDate": "2026-11-27T06:05:00.000Z"
@@ -238,15 +248,5 @@
     "title": "Discord 0.0.424 (macOS)",
     "link": "https://www.computerbase.de/downloads/kommunikation/discord/",
     "pubDate": "2026-11-26T05:55:00.000Z"
-  },
-  {
-    "title": "Discord 1.0.171 (Linux)",
-    "link": "https://www.computerbase.de/downloads/kommunikation/discord/",
-    "pubDate": "2026-11-26T05:54:00.000Z"
-  },
-  {
-    "title": "ZenTimings 143.751 Beta",
-    "link": "https://www.computerbase.de/downloads/systemtools/zentimings/",
-    "pubDate": "2026-11-26T05:54:00.000Z"
   }
 ]
