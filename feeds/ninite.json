@@ -1,5 +1,15 @@
 [
   {
+    "title": "JDK (AdoptOpenJDK) x64 8 updated to 8u514-b01.",
+    "link": "https://ninite.com/adoptjdkx8/",
+    "pubDate": "Sun, 29 Nov 2026 18:35:40 -0000"
+  },
+  {
+    "title": "Java (AdoptOpenJDK) x64 8 updated to 8u514-b01.",
+    "link": "https://ninite.com/adoptjavax8/",
+    "pubDate": "Sun, 29 Nov 2026 18:35:33 -0000"
+  },
+  {
     "title": "ShareX updated to 22.5.0.",
     "link": "https://ninite.com/sharex/",
     "pubDate": "Sat, 28 Nov 2026 13:29:06 -0000"
@@ -168,15 +178,5 @@
     "title": "Grammarly updated to 1.2.315.2011.",
     "link": "https://ninite.com/grammarly/",
     "pubDate": "Mon, 23 Nov 2026 12:31:44 -0000"
-  },
-  {
-    "title": "OBS Studio updated to 33.0.3.",
-    "link": "https://ninite.com/obsstudio/",
-    "pubDate": "Sun, 22 Nov 2026 06:02:41 -0000"
-  },
-  {
-    "title": "Claude updated to 6.28899.6.",
-    "link": "https://ninite.com/claude/",
-    "pubDate": "Sat, 21 Nov 2026 21:50:38 -0000"
   }
 ]

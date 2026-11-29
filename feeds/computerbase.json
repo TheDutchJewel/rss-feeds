@@ -1,5 +1,10 @@
 [
   {
+    "title": "Playnite 10.66",
+    "link": "https://www.computerbase.de/downloads/games/playnite/",
+    "pubDate": "2026-11-29T17:50:00.000Z"
+  },
+  {
     "title": "MediaMonkey 2027.0.0.3532 Beta",
     "link": "https://www.computerbase.de/downloads/audio-und-video/mediamonkey/",
     "pubDate": "2026-11-29T09:31:00.000Z"
@@ -17,6 +22,11 @@
   {
     "title": "HyperSnap 10.5.5",
     "link": "https://www.computerbase.de/downloads/foto-und-grafik/hypersnap/",
+    "pubDate": "2026-11-28T22:59:00.000Z"
+  },
+  {
+    "title": "TROM-Jaro 2026.11.28",
+    "link": "https://www.computerbase.de/downloads/betriebssysteme/trom-jaro/",
     "pubDate": "2026-11-28T22:59:00.000Z"
   },
   {
@@ -238,15 +248,5 @@
     "title": "ProtonVPN 5.1.10",
     "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/protonvpn/",
     "pubDate": "2026-11-26T06:09:00.000Z"
-  },
-  {
-    "title": "MemTest86 Free 11.7 Build 2000",
-    "link": "https://www.computerbase.de/downloads/systemtools/memtest86/",
-    "pubDate": "2026-11-26T06:07:00.000Z"
-  },
-  {
-    "title": "Internet Download Manager 6.43 Build 19",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/internet-download-manager/",
-    "pubDate": "2026-11-26T05:59:00.000Z"
   }
 ]
