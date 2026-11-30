@@ -1,5 +1,70 @@
 [
   {
+    "title": "Opera GX, Portable Edition 140.0.6074.73 (gaming browser) Released",
+    "link": "https://portableapps.com/news/2026-11-30--opera-gx-portable-140.0.6074.73-released",
+    "pubDate": "Mon, 30 Nov 2026 20:35:37 +0000"
+  },
+  {
+    "title": "Opera, Portable Edition 141.0.6089.33 (web browser) Released",
+    "link": "https://portableapps.com/news/2026-11-30--opera-portable-141.0.6089.33-released",
+    "pubDate": "Mon, 30 Nov 2026 20:27:00 +0000"
+  },
+  {
+    "title": "zmPortable 7.2.5 (virtual meetings, video chat, and screen sharing via Zoom) Released",
+    "link": "https://portableapps.com/news/2026-11-30--zmportable-7.2.5-released",
+    "pubDate": "Mon, 30 Nov 2026 20:08:04 +0000"
+  },
+  {
+    "title": "fdmPortable 6.36.0 (download manager via Free Download Manager) Released",
+    "link": "https://portableapps.com/news/2026-11-30--fdmportable-6.36.0-released",
+    "pubDate": "Mon, 30 Nov 2026 20:03:36 +0000"
+  },
+  {
+    "title": "FileZilla Portable 3.72.1 (ftp client) Released",
+    "link": "https://portableapps.com/news/2026-11-30--filezilla-portable-3.72.1-released",
+    "pubDate": "Mon, 30 Nov 2026 19:18:33 +0000"
+  },
+  {
+    "title": "Thunderbird ESR, Portable Edition 153.8.0 (email client) Released",
+    "link": "https://portableapps.com/news/2026-11-30--thunderbird-portable-esr-153.8.0-released",
+    "pubDate": "Mon, 30 Nov 2026 19:16:40 +0000"
+  },
+  {
+    "title": "Thunderbird, Portable Edition 162.0 Beta 1 (email client) Released",
+    "link": "https://portableapps.com/news/2026-11-30--thunderbird-portable-162.0-beta-1-released",
+    "pubDate": "Mon, 30 Nov 2026 19:14:48 +0000"
+  },
+  {
+    "title": "Thunderbird, Portable Edition 161.0 (email client) Released",
+    "link": "https://portableapps.com/news/2026-11-30--thunderbird-portable-161.0-released",
+    "pubDate": "Mon, 30 Nov 2026 19:12:28 +0000"
+  },
+  {
+    "title": "Mozilla Firefox, Portable Edition Legacy 115.46.0 (web browser) Released",
+    "link": "https://portableapps.com/news/2026-11-30--firefox-portable-legacy-115.46.0-released",
+    "pubDate": "Mon, 30 Nov 2026 19:05:10 +0000"
+  },
+  {
+    "title": "Mozilla Firefox ESR, Portable Edition 153.8.0 (web browser) Released",
+    "link": "https://portableapps.com/news/2026-11-30--firefox-portable-esr-153.8.0-released",
+    "pubDate": "Mon, 30 Nov 2026 15:56:14 +0000"
+  },
+  {
+    "title": "Mozilla Firefox, Portable Edition Nightly 163 (web browser) Released",
+    "link": "https://portableapps.com/news/2026-11-30--firefox-portable-nightly-163-released",
+    "pubDate": "Mon, 30 Nov 2026 15:54:14 +0000"
+  },
+  {
+    "title": "Mozilla Firefox Developer Edition, Portable 162b1 (web browser) Released",
+    "link": "https://portableapps.com/news/2026-11-30--firefox-portable-developer-162b1-released",
+    "pubDate": "Mon, 30 Nov 2026 15:52:13 +0000"
+  },
+  {
+    "title": "Mozilla Firefox, Portable Edition 162.0 Beta 1 (web browser) Released",
+    "link": "https://portableapps.com/news/2026-11-30--firefox-portable-162.0-beta-1-released",
+    "pubDate": "Mon, 30 Nov 2026 15:50:05 +0000"
+  },
+  {
     "title": "Mozilla Firefox, Portable Edition Stable 161.0 (web browser) Released",
     "link": "https://portableapps.com/news/2026-11-26--firefox-portable-161.0-released",
     "pubDate": "Fri, 27 Nov 2026 05:39:37 +0000"
@@ -8,70 +73,5 @@
     "title": "Google Chrome Portable 158.0.8127.89 Stable (web browser) Released",
     "link": "https://portableapps.com/news/2026-11-25--google-chrome-portable-158.0.8127.89-released",
     "pubDate": "Wed, 25 Nov 2026 17:56:53 +0000"
-  },
-  {
-    "title": "Joplin Portable 3.7.24 (note-taking and todo) Released",
-    "link": "https://portableapps.com/news/2026-11-19--joplin-portable-3.7.24-released",
-    "pubDate": "Thu, 19 Nov 2026 21:27:05 +0000"
-  },
-  {
-    "title": "qTox Portable 1.18.6 (secure instant messaging) Released",
-    "link": "https://portableapps.com/news/2026-11-17--qtox-portable-1.18.6-released",
-    "pubDate": "Tue, 17 Nov 2026 23:20:22 +0000"
-  },
-  {
-    "title": "Telegram Desktop Portable 7.4.4 (secure instant messaging) Released",
-    "link": "https://portableapps.com/news/2026-11-17--telegram-desktop-portable-7.4.4-released",
-    "pubDate": "Tue, 17 Nov 2026 23:19:02 +0000"
-  },
-  {
-    "title": "TeamViewer Portable 15.83.7 (pc control, screen sharing) Released",
-    "link": "https://portableapps.com/news/2026-11-17--teamviewer-portable-15.83.7-released",
-    "pubDate": "Tue, 17 Nov 2026 21:16:14 +0000"
-  },
-  {
-    "title": "Chromium Portable 157.0.8103.79 (web browser) Released",
-    "link": "https://portableapps.com/news/2026-11-17--chromium-portable-157.0.8103.79-released",
-    "pubDate": "Tue, 17 Nov 2026 21:06:35 +0000"
-  },
-  {
-    "title": "MyPAL Portable 78.1.2 (browser for Windows XP) Released",
-    "link": "https://portableapps.com/news/2026-11-17--mypal-portable-78.1.2-released",
-    "pubDate": "Tue, 17 Nov 2026 19:45:19 +0000"
-  },
-  {
-    "title": "KeePassXC Portable 2.8.0 (secure password manager) Released",
-    "link": "https://portableapps.com/news/2026-11-17--keepassxc-portable-2.8.0-released",
-    "pubDate": "Tue, 17 Nov 2026 19:34:05 +0000"
-  },
-  {
-    "title": "KeePass Pro Password Safe Portable 2.62 (secure password manager) Released",
-    "link": "https://portableapps.com/news/2026-11-17--keepass-professional-portable-2.62-released",
-    "pubDate": "Tue, 17 Nov 2026 19:21:40 +0000"
-  },
-  {
-    "title": "KeePass Classic Password Safe Portable 1.44 (secure password manager) Released",
-    "link": "https://portableapps.com/news/2026-11-17--keepass-classic-portable-1.44-released",
-    "pubDate": "Tue, 17 Nov 2026 19:15:17 +0000"
-  },
-  {
-    "title": "r3dfox Portable 153.7.0 (web browser for XP, Vista, 7, and 8) Released",
-    "link": "https://portableapps.com/news/2026-11-17--r3dfox-portable-153.7.0-released",
-    "pubDate": "Tue, 17 Nov 2026 19:00:24 +0000"
-  },
-  {
-    "title": "Google Chrome Portable 160 Dev (web browser) Released",
-    "link": "https://portableapps.com/news/2026-11-17--google-chrome-portable-160-dev-released",
-    "pubDate": "Tue, 17 Nov 2026 18:47:09 +0000"
-  },
-  {
-    "title": "Chromium Portable 157.0.8103.51 (web browser) Released",
-    "link": "https://portableapps.com/news/2026-11-16--chromium-portable-157.0.8103.51-released",
-    "pubDate": "Mon, 16 Nov 2026 22:35:51 +0000"
-  },
-  {
-    "title": "XnView MP Portable 1.12.3 (image viewer) Released",
-    "link": "https://portableapps.com/news/2026-11-13--xnview-mp-portable-1.12.3-released",
-    "pubDate": "Fri, 13 Nov 2026 19:34:41 +0000"
   }
 ]

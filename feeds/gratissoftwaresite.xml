@@ -5,6 +5,12 @@
     <link>https://www.gratissoftwaresite.nl/downloads/nieuwe-updates</link>
     <description>Nieuwste software-updates van GratisSoftwareSite</description>
     <item>
+      <title>PhotoCraft 0.23.1</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/photocraft-fotobewerking</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/photocraft-fotobewerking</guid>
+      <pubDate>30 november 2026</pubDate>
+    </item>
+    <item>
       <title>Opera 141.0.6089.33</title>
       <link>https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser</guid>
@@ -584,12 +590,6 @@
       <title>Subtitle Edit 5.4.0</title>
       <link>https://www.gratissoftwaresite.nl/downloads/subtitle-edit-ondertitels-video</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/subtitle-edit-ondertitels-video</guid>
-      <pubDate>6 november 2026</pubDate>
-    </item>
-    <item>
-      <title>DaVinci Resolve 21.2.0</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/davinci-resolve-videobewerking-editor-kleur-correctie</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/davinci-resolve-videobewerking-editor-kleur-correctie</guid>
       <pubDate>6 november 2026</pubDate>
     </item>
   </channel>

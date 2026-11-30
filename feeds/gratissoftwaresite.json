@@ -1,5 +1,10 @@
 [
     {
+        "title": "PhotoCraft 0.23.1",
+        "link": "https://www.gratissoftwaresite.nl/downloads/photocraft-fotobewerking",
+        "pubDate": "30 november 2026"
+    },
+    {
         "title": "Opera 141.0.6089.33",
         "link": "https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser",
         "pubDate": "30 november 2026"
@@ -482,11 +487,6 @@
     {
         "title": "Subtitle Edit 5.4.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/subtitle-edit-ondertitels-video",
-        "pubDate": "6 november 2026"
-    },
-    {
-        "title": "DaVinci Resolve 21.2.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/davinci-resolve-videobewerking-editor-kleur-correctie",
         "pubDate": "6 november 2026"
     }
 ]
