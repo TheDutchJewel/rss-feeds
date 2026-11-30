@@ -5,6 +5,36 @@
     <link>https://www.gratissoftwaresite.nl/downloads/nieuwe-updates</link>
     <description>Nieuwste software-updates van GratisSoftwareSite</description>
     <item>
+      <title>Opera 141.0.6089.33</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser</guid>
+      <pubDate>30 november 2026</pubDate>
+    </item>
+    <item>
+      <title>Zen Browser 1.25b</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/zen-browser-web-internet</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/zen-browser-web-internet</guid>
+      <pubDate>30 november 2026</pubDate>
+    </item>
+    <item>
+      <title>FotoSketcher 4.80</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/fotosketcher-fotobewerking-effecten-filters</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/fotosketcher-fotobewerking-effecten-filters</guid>
+      <pubDate>30 november 2026</pubDate>
+    </item>
+    <item>
+      <title>Workrave 1.11.6</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/workrave-anti-rsi-tools</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/workrave-anti-rsi-tools</guid>
+      <pubDate>30 november 2026</pubDate>
+    </item>
+    <item>
+      <title>digiKam 9.2.0</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/digikam-fotobeheer-fotobewerking-raw-importeren</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/digikam-fotobeheer-fotobewerking-raw-importeren</guid>
+      <pubDate>30 november 2026</pubDate>
+    </item>
+    <item>
       <title>Pop!_OS 26.04 LTS</title>
       <link>https://www.gratissoftwaresite.nl/downloads/pop-os-linux-besturingssysteem</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/pop-os-linux-besturingssysteem</guid>
@@ -272,18 +302,6 @@
       <title>Mullvad Browser 16.0.2</title>
       <link>https://www.gratissoftwaresite.nl/downloads/mullvad-browser-privacy</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/mullvad-browser-privacy</guid>
-      <pubDate>19 november 2026</pubDate>
-    </item>
-    <item>
-      <title>Zen Browser 1.24.3b</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/zen-browser-web-internet</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/zen-browser-web-internet</guid>
-      <pubDate>19 november 2026</pubDate>
-    </item>
-    <item>
-      <title>Opera 140.0.6074.36</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser</guid>
       <pubDate>19 november 2026</pubDate>
     </item>
     <item>
@@ -573,18 +591,6 @@
       <link>https://www.gratissoftwaresite.nl/downloads/davinci-resolve-videobewerking-editor-kleur-correctie</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/davinci-resolve-videobewerking-editor-kleur-correctie</guid>
       <pubDate>6 november 2026</pubDate>
-    </item>
-    <item>
-      <title>VeraCrypt 1.26.31</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/veracrypt-encryptie-versleuteling-virtuele-kluis</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/veracrypt-encryptie-versleuteling-virtuele-kluis</guid>
-      <pubDate>6 november 2026</pubDate>
-    </item>
-    <item>
-      <title>KeePass Password Safe 2.62  1.44</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/keepass-password-safe-wachtwoordbeheer-kluis-inloggegevens</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/keepass-password-safe-wachtwoordbeheer-kluis-inloggegevens</guid>
-      <pubDate>4 november 2026</pubDate>
     </item>
   </channel>
 </rss>

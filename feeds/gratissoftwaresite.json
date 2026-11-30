@@ -1,5 +1,30 @@
 [
     {
+        "title": "Opera 141.0.6089.33",
+        "link": "https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser",
+        "pubDate": "30 november 2026"
+    },
+    {
+        "title": "Zen Browser 1.25b",
+        "link": "https://www.gratissoftwaresite.nl/downloads/zen-browser-web-internet",
+        "pubDate": "30 november 2026"
+    },
+    {
+        "title": "FotoSketcher 4.80",
+        "link": "https://www.gratissoftwaresite.nl/downloads/fotosketcher-fotobewerking-effecten-filters",
+        "pubDate": "30 november 2026"
+    },
+    {
+        "title": "Workrave 1.11.6",
+        "link": "https://www.gratissoftwaresite.nl/downloads/workrave-anti-rsi-tools",
+        "pubDate": "30 november 2026"
+    },
+    {
+        "title": "digiKam 9.2.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/digikam-fotobeheer-fotobewerking-raw-importeren",
+        "pubDate": "30 november 2026"
+    },
+    {
         "title": "Pop!_OS 26.04 LTS",
         "link": "https://www.gratissoftwaresite.nl/downloads/pop-os-linux-besturingssysteem",
         "pubDate": "29 november 2026"
@@ -222,16 +247,6 @@
     {
         "title": "Mullvad Browser 16.0.2",
         "link": "https://www.gratissoftwaresite.nl/downloads/mullvad-browser-privacy",
-        "pubDate": "19 november 2026"
-    },
-    {
-        "title": "Zen Browser 1.24.3b",
-        "link": "https://www.gratissoftwaresite.nl/downloads/zen-browser-web-internet",
-        "pubDate": "19 november 2026"
-    },
-    {
-        "title": "Opera 140.0.6074.36",
-        "link": "https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser",
         "pubDate": "19 november 2026"
     },
     {
@@ -473,15 +488,5 @@
         "title": "DaVinci Resolve 21.2.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/davinci-resolve-videobewerking-editor-kleur-correctie",
         "pubDate": "6 november 2026"
-    },
-    {
-        "title": "VeraCrypt 1.26.31",
-        "link": "https://www.gratissoftwaresite.nl/downloads/veracrypt-encryptie-versleuteling-virtuele-kluis",
-        "pubDate": "6 november 2026"
-    },
-    {
-        "title": "KeePass Password Safe 2.62 & 1.44",
-        "link": "https://www.gratissoftwaresite.nl/downloads/keepass-password-safe-wachtwoordbeheer-kluis-inloggegevens",
-        "pubDate": "4 november 2026"
     }
 ]

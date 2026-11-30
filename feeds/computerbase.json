@@ -1,5 +1,15 @@
 [
   {
+    "title": "Bandizip 8.0 Beta 56",
+    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
+    "pubDate": "2026-11-30T08:37:00.000Z"
+  },
+  {
+    "title": "Glary Utilities 6.51.0.55",
+    "link": "https://www.computerbase.de/downloads/systemtools/glary-utilities/",
+    "pubDate": "2026-11-30T08:36:00.000Z"
+  },
+  {
     "title": "FotoSketcher Studio 4.80",
     "link": "https://www.computerbase.de/downloads/foto-und-grafik/fotosketcher/",
     "pubDate": "2026-11-29T22:59:00.000Z"
@@ -210,11 +220,6 @@
     "pubDate": "2026-11-26T15:57:00.000Z"
   },
   {
-    "title": "Bandizip 8.0 Beta 55",
-    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
-    "pubDate": "2026-11-26T15:57:00.000Z"
-  },
-  {
     "title": "HWiNFO 8.61 Build 6130 Beta",
     "link": "https://www.computerbase.de/downloads/systemtools/hwinfo/",
     "pubDate": "2026-11-26T15:55:00.000Z"
@@ -243,10 +248,5 @@
     "title": "Bazzite 45.20261125",
     "link": "https://www.computerbase.de/downloads/betriebssysteme/bazzite/",
     "pubDate": "2026-11-26T06:10:00.000Z"
-  },
-  {
-    "title": "ProtonVPN 5.1.10",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/protonvpn/",
-    "pubDate": "2026-11-26T06:09:00.000Z"
   }
 ]
