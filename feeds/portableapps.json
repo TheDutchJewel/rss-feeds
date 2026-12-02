@@ -1,5 +1,10 @@
 [
   {
+    "title": "FileVoyager Portable 26.9.6.0 (full-featured file manager) Released",
+    "link": "https://portableapps.com/news/2026-12-01--filevoyager-portable-26.9.6.0-released",
+    "pubDate": "Tue, 01 Dec 2026 19:23:45 +0000"
+  },
+  {
     "title": "Audacious Portable 4.6.2 (music player and library) Released",
     "link": "https://portableapps.com/news/2026-11-30--audacious-portable-4.6.2-released",
     "pubDate": "Tue, 01 Dec 2026 05:52:30 +0000"
@@ -68,10 +73,5 @@
     "title": "jdkPortable 8 Update 513 (portable Java Development Kit) Released",
     "link": "https://portableapps.com/news/2026-11-30--jdkportable-8-update-513-released",
     "pubDate": "Mon, 30 Nov 2026 23:47:55 +0000"
-  },
-  {
-    "title": "jPortable 8 Update 513 (portable Java runtime) Released",
-    "link": "https://portableapps.com/news/2026-11-30--jportable-8-update-513-released",
-    "pubDate": "Mon, 30 Nov 2026 23:46:25 +0000"
   }
 ]

@@ -1,5 +1,40 @@
 [
   {
+    "title": "[UPDATE] Revo Uninstaller Free v2.7.5",
+    "link": "https://www.portablefreeware.com/?id=1398&ts=1796186182",
+    "pubDate": "Wed, 02 Dec 2026 04:36:22 +0000"
+  },
+  {
+    "title": "[UPDATE] Q-Dir v12.86",
+    "link": "https://www.portablefreeware.com/?id=1431&ts=1796153162",
+    "pubDate": "Tue, 01 Dec 2026 19:26:02 +0000"
+  },
+  {
+    "title": "[UPDATE] qBittorrent v5.3.1",
+    "link": "https://www.portablefreeware.com/?id=2406&ts=1796144927",
+    "pubDate": "Tue, 01 Dec 2026 17:08:47 +0000"
+  },
+  {
+    "title": "[UPDATE] zmPortable (Launcher for Zoom) v7.2,5",
+    "link": "https://www.portablefreeware.com/?id=3092&ts=1796144769",
+    "pubDate": "Tue, 01 Dec 2026 17:06:09 +0000"
+  },
+  {
+    "title": "[UPDATE] jPortable v8 Update 513",
+    "link": "https://www.portablefreeware.com/?id=1996&ts=1796144627",
+    "pubDate": "Tue, 01 Dec 2026 17:03:47 +0000"
+  },
+  {
+    "title": "[UPDATE] Supermium Portable v150.0.7871.289 R3",
+    "link": "https://www.portablefreeware.com/?id=3150&ts=1796144550",
+    "pubDate": "Tue, 01 Dec 2026 17:02:30 +0000"
+  },
+  {
+    "title": "[UPDATE] InnoUnpacker v2.2.15",
+    "link": "https://www.portablefreeware.com/?id=3132&ts=1796144142",
+    "pubDate": "Tue, 01 Dec 2026 16:55:42 +0000"
+  },
+  {
     "title": "[UPDATE] ServiWin v1.75",
     "link": "https://www.portablefreeware.com/?id=1651&ts=1796099777",
     "pubDate": "Tue, 01 Dec 2026 04:36:17 +0000"
@@ -175,11 +210,6 @@
     "pubDate": "Sun, 22 Nov 2026 03:57:16 +0000"
   },
   {
-    "title": "[UPDATE] Q-Dir v12.85",
-    "link": "https://www.portablefreeware.com/?id=1431&ts=1795280433",
-    "pubDate": "Sat, 21 Nov 2026 17:00:33 +0000"
-  },
-  {
     "title": "[UPDATE] Windows System Control Center v10.0.5.2",
     "link": "https://www.portablefreeware.com/?id=1666&ts=1795280249",
     "pubDate": "Sat, 21 Nov 2026 16:57:29 +0000"
@@ -213,11 +243,6 @@
     "title": "[UPDATE] 4ur-Windows-8-Mouse-Balls v4.94",
     "link": "https://www.portablefreeware.com/?id=2234&ts=1795231449",
     "pubDate": "Sat, 21 Nov 2026 03:24:09 +0000"
-  },
-  {
-    "title": "[UPDATE] InnoUnpacker v2.2.14",
-    "link": "https://www.portablefreeware.com/?id=3132&ts=1795189799",
-    "pubDate": "Fri, 20 Nov 2026 15:49:59 +0000"
   },
   {
     "title": "[UPDATE] Run-Command v6.44",
@@ -465,11 +490,6 @@
     "pubDate": "Fri, 06 Nov 2026 22:19:20 +0000"
   },
   {
-    "title": "[UPDATE] jPortable v8 Update 511",
-    "link": "https://www.portablefreeware.com/?id=1996&ts=1794003343",
-    "pubDate": "Fri, 06 Nov 2026 22:15:43 +0000"
-  },
-  {
     "title": "[UPDATE] ShareX v22.4.0",
     "link": "https://www.portablefreeware.com/?id=2409&ts=1794003238",
     "pubDate": "Fri, 06 Nov 2026 22:13:58 +0000"
@@ -478,25 +498,5 @@
     "title": "[UPDATE] Notepad++ v8.9.9.1",
     "link": "https://www.portablefreeware.com/?id=539&ts=1794003098",
     "pubDate": "Fri, 06 Nov 2026 22:11:38 +0000"
-  },
-  {
-    "title": "[UPDATE] MeinPlatz v8.78",
-    "link": "https://www.portablefreeware.com/?id=2239&ts=1793942702",
-    "pubDate": "Fri, 06 Nov 2026 05:25:02 +0000"
-  },
-  {
-    "title": "[UPDATE] OpenMPT v1.32.12.00",
-    "link": "https://www.portablefreeware.com/?id=3013&ts=1793942672",
-    "pubDate": "Fri, 06 Nov 2026 05:24:32 +0000"
-  },
-  {
-    "title": "[UPDATE] MusicBee v3.7.9796",
-    "link": "https://www.portablefreeware.com/?id=2991&ts=1793942639",
-    "pubDate": "Fri, 06 Nov 2026 05:23:59 +0000"
-  },
-  {
-    "title": "[UPDATE] nomacs v3.22.5",
-    "link": "https://www.portablefreeware.com/?id=2983&ts=1793896066",
-    "pubDate": "Thu, 05 Nov 2026 16:27:46 +0000"
   }
 ]
