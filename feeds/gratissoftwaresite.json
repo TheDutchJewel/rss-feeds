@@ -1,5 +1,55 @@
 [
     {
+        "title": "HopToDesk 1.46.90",
+        "link": "https://www.gratissoftwaresite.nl/downloads/hoptodesk-pc-hulp-op-afstand-remote-desktop",
+        "pubDate": "3 december 2026"
+    },
+    {
+        "title": "TeamViewer 15.84.6",
+        "link": "https://www.gratissoftwaresite.nl/downloads/teamviewer-werktuigen-hulp-op-afstand-remote-desktop",
+        "pubDate": "3 december 2026"
+    },
+    {
+        "title": "LibreWolf 161.0.1-1",
+        "link": "https://www.gratissoftwaresite.nl/downloads/librewolf-web-browser-privacy",
+        "pubDate": "3 december 2026"
+    },
+    {
+        "title": "UniGetUI 26.3.6",
+        "link": "https://www.gratissoftwaresite.nl/downloads/unigetui-software-update-controle-verwijderen",
+        "pubDate": "3 december 2026"
+    },
+    {
+        "title": "Malwarebytes 5.8.2",
+        "link": "https://www.gratissoftwaresite.nl/downloads/malwarebytes-anti-malware-anti-spyware-virussen",
+        "pubDate": "3 december 2026"
+    },
+    {
+        "title": "Firefox 161.0.1",
+        "link": "https://www.gratissoftwaresite.nl/downloads/firefox-internet-web-browser",
+        "pubDate": "2 december 2026"
+    },
+    {
+        "title": "Microsoft PC Manager 3.23.4",
+        "link": "https://www.gratissoftwaresite.nl/downloads/pc-manager-cleaner-opschonen-beheer",
+        "pubDate": "2 december 2026"
+    },
+    {
+        "title": "Adobe Reader 26.003.22182",
+        "link": "https://www.gratissoftwaresite.nl/downloads/reader-pdf-bekijken",
+        "pubDate": "2 december 2026"
+    },
+    {
+        "title": "Google Chrome 158.0.8127.107/108",
+        "link": "https://www.gratissoftwaresite.nl/downloads/google-chrome-internet-web-browser",
+        "pubDate": "2 december 2026"
+    },
+    {
+        "title": "Vivaldi 8.3.4191.52",
+        "link": "https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser",
+        "pubDate": "2 december 2026"
+    },
+    {
         "title": "Trilium 0.108.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/trilium-notes-notities-aantekeningen",
         "pubDate": "2 december 2026"
@@ -105,7 +155,7 @@
         "pubDate": "27 november 2026"
     },
     {
-        "title": "PDF24 Creator 11.36.0",
+        "title": "PDF24 Creator 11.36.1",
         "link": "https://www.gratissoftwaresite.nl/downloads/pdf24-creator-tools-pdf-werktuigen-bewerken",
         "pubDate": "27 november 2026"
     },
@@ -150,11 +200,6 @@
         "pubDate": "26 november 2026"
     },
     {
-        "title": "LibreWolf 161.0-1",
-        "link": "https://www.gratissoftwaresite.nl/downloads/librewolf-web-browser-privacy",
-        "pubDate": "26 november 2026"
-    },
-    {
         "title": "ocenaudio 3.22.3",
         "link": "https://www.gratissoftwaresite.nl/downloads/ocenaudio-geluidsbewerking-mp3-audio-editor",
         "pubDate": "26 november 2026"
@@ -175,18 +220,8 @@
         "pubDate": "25 november 2026"
     },
     {
-        "title": "Firefox 161.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/firefox-internet-web-browser",
-        "pubDate": "25 november 2026"
-    },
-    {
         "title": "OBS Studio 33.0.3",
         "link": "https://www.gratissoftwaresite.nl/downloads/obs-studio-schermopnamen-opnemen-streamen-video-webcam",
-        "pubDate": "24 november 2026"
-    },
-    {
-        "title": "Google Chrome 158.0.8127.88/89",
-        "link": "https://www.gratissoftwaresite.nl/downloads/google-chrome-internet-web-browser",
         "pubDate": "24 november 2026"
     },
     {
@@ -225,11 +260,6 @@
         "pubDate": "22 november 2026"
     },
     {
-        "title": "Vivaldi 8.3.4191.47",
-        "link": "https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser",
-        "pubDate": "21 november 2026"
-    },
-    {
         "title": "Calibre 9.19.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/calibre-e-book-reader-epub-mobi-pdf",
         "pubDate": "21 november 2026"
@@ -238,11 +268,6 @@
         "title": "Bitwarden 2026.11.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/bitwarden-wachtwoordbeheerder-online-kluis-versleuteld-privacy",
         "pubDate": "21 november 2026"
-    },
-    {
-        "title": "Malwarebytes 5.8.1",
-        "link": "https://www.gratissoftwaresite.nl/downloads/malwarebytes-anti-malware-anti-spyware-virussen",
-        "pubDate": "20 november 2026"
     },
     {
         "title": "Joplin 3.7.24",
@@ -260,18 +285,8 @@
         "pubDate": "19 november 2026"
     },
     {
-        "title": "Adobe Reader 26.003.22110",
-        "link": "https://www.gratissoftwaresite.nl/downloads/reader-pdf-bekijken",
-        "pubDate": "19 november 2026"
-    },
-    {
         "title": "draw.io 32.7.4",
         "link": "https://www.gratissoftwaresite.nl/downloads/draw.io-diagrammen-flowcharts-mindmaps-organigrammen",
-        "pubDate": "19 november 2026"
-    },
-    {
-        "title": "Microsoft PC Manager 3.23.3",
-        "link": "https://www.gratissoftwaresite.nl/downloads/pc-manager-cleaner-opschonen-beheer",
         "pubDate": "19 november 2026"
     },
     {
@@ -315,16 +330,6 @@
         "pubDate": "17 november 2026"
     },
     {
-        "title": "HopToDesk 1.46.85",
-        "link": "https://www.gratissoftwaresite.nl/downloads/hoptodesk-pc-hulp-op-afstand-remote-desktop",
-        "pubDate": "17 november 2026"
-    },
-    {
-        "title": "TeamViewer 15.83.7",
-        "link": "https://www.gratissoftwaresite.nl/downloads/teamviewer-werktuigen-hulp-op-afstand-remote-desktop",
-        "pubDate": "17 november 2026"
-    },
-    {
         "title": "Shotcut 26.11.15",
         "link": "https://www.gratissoftwaresite.nl/downloads/shotcut-videobewerking-editor-tijdlijn-key-frames",
         "pubDate": "17 november 2026"
@@ -362,11 +367,6 @@
     {
         "title": "Bitdefender Antivirus Free 27.0.65.370",
         "link": "https://www.gratissoftwaresite.nl/downloads/bitdefender-antivirus-free-edition-virusscanner",
-        "pubDate": "15 november 2026"
-    },
-    {
-        "title": "UniGetUI 26.3.4",
-        "link": "https://www.gratissoftwaresite.nl/downloads/unigetui-software-update-controle-verwijderen",
         "pubDate": "15 november 2026"
     },
     {

@@ -5,6 +5,66 @@
     <link>https://www.gratissoftwaresite.nl/downloads/nieuwe-updates</link>
     <description>Nieuwste software-updates van GratisSoftwareSite</description>
     <item>
+      <title>HopToDesk 1.46.90</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/hoptodesk-pc-hulp-op-afstand-remote-desktop</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/hoptodesk-pc-hulp-op-afstand-remote-desktop</guid>
+      <pubDate>3 december 2026</pubDate>
+    </item>
+    <item>
+      <title>TeamViewer 15.84.6</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/teamviewer-werktuigen-hulp-op-afstand-remote-desktop</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/teamviewer-werktuigen-hulp-op-afstand-remote-desktop</guid>
+      <pubDate>3 december 2026</pubDate>
+    </item>
+    <item>
+      <title>LibreWolf 161.0.1-1</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/librewolf-web-browser-privacy</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/librewolf-web-browser-privacy</guid>
+      <pubDate>3 december 2026</pubDate>
+    </item>
+    <item>
+      <title>UniGetUI 26.3.6</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/unigetui-software-update-controle-verwijderen</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/unigetui-software-update-controle-verwijderen</guid>
+      <pubDate>3 december 2026</pubDate>
+    </item>
+    <item>
+      <title>Malwarebytes 5.8.2</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/malwarebytes-anti-malware-anti-spyware-virussen</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/malwarebytes-anti-malware-anti-spyware-virussen</guid>
+      <pubDate>3 december 2026</pubDate>
+    </item>
+    <item>
+      <title>Firefox 161.0.1</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/firefox-internet-web-browser</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/firefox-internet-web-browser</guid>
+      <pubDate>2 december 2026</pubDate>
+    </item>
+    <item>
+      <title>Microsoft PC Manager 3.23.4</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/pc-manager-cleaner-opschonen-beheer</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/pc-manager-cleaner-opschonen-beheer</guid>
+      <pubDate>2 december 2026</pubDate>
+    </item>
+    <item>
+      <title>Adobe Reader 26.003.22182</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/reader-pdf-bekijken</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/reader-pdf-bekijken</guid>
+      <pubDate>2 december 2026</pubDate>
+    </item>
+    <item>
+      <title>Google Chrome 158.0.8127.107/108</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/google-chrome-internet-web-browser</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/google-chrome-internet-web-browser</guid>
+      <pubDate>2 december 2026</pubDate>
+    </item>
+    <item>
+      <title>Vivaldi 8.3.4191.52</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser</guid>
+      <pubDate>2 december 2026</pubDate>
+    </item>
+    <item>
       <title>Trilium 0.108.0</title>
       <link>https://www.gratissoftwaresite.nl/downloads/trilium-notes-notities-aantekeningen</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/trilium-notes-notities-aantekeningen</guid>
@@ -131,7 +191,7 @@
       <pubDate>27 november 2026</pubDate>
     </item>
     <item>
-      <title>PDF24 Creator 11.36.0</title>
+      <title>PDF24 Creator 11.36.1</title>
       <link>https://www.gratissoftwaresite.nl/downloads/pdf24-creator-tools-pdf-werktuigen-bewerken</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/pdf24-creator-tools-pdf-werktuigen-bewerken</guid>
       <pubDate>27 november 2026</pubDate>
@@ -185,12 +245,6 @@
       <pubDate>26 november 2026</pubDate>
     </item>
     <item>
-      <title>LibreWolf 161.0-1</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/librewolf-web-browser-privacy</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/librewolf-web-browser-privacy</guid>
-      <pubDate>26 november 2026</pubDate>
-    </item>
-    <item>
       <title>ocenaudio 3.22.3</title>
       <link>https://www.gratissoftwaresite.nl/downloads/ocenaudio-geluidsbewerking-mp3-audio-editor</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/ocenaudio-geluidsbewerking-mp3-audio-editor</guid>
@@ -215,21 +269,9 @@
       <pubDate>25 november 2026</pubDate>
     </item>
     <item>
-      <title>Firefox 161.0</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/firefox-internet-web-browser</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/firefox-internet-web-browser</guid>
-      <pubDate>25 november 2026</pubDate>
-    </item>
-    <item>
       <title>OBS Studio 33.0.3</title>
       <link>https://www.gratissoftwaresite.nl/downloads/obs-studio-schermopnamen-opnemen-streamen-video-webcam</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/obs-studio-schermopnamen-opnemen-streamen-video-webcam</guid>
-      <pubDate>24 november 2026</pubDate>
-    </item>
-    <item>
-      <title>Google Chrome 158.0.8127.88/89</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/google-chrome-internet-web-browser</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/google-chrome-internet-web-browser</guid>
       <pubDate>24 november 2026</pubDate>
     </item>
     <item>
@@ -275,12 +317,6 @@
       <pubDate>22 november 2026</pubDate>
     </item>
     <item>
-      <title>Vivaldi 8.3.4191.47</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser</guid>
-      <pubDate>21 november 2026</pubDate>
-    </item>
-    <item>
       <title>Calibre 9.19.0</title>
       <link>https://www.gratissoftwaresite.nl/downloads/calibre-e-book-reader-epub-mobi-pdf</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/calibre-e-book-reader-epub-mobi-pdf</guid>
@@ -291,12 +327,6 @@
       <link>https://www.gratissoftwaresite.nl/downloads/bitwarden-wachtwoordbeheerder-online-kluis-versleuteld-privacy</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/bitwarden-wachtwoordbeheerder-online-kluis-versleuteld-privacy</guid>
       <pubDate>21 november 2026</pubDate>
-    </item>
-    <item>
-      <title>Malwarebytes 5.8.1</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/malwarebytes-anti-malware-anti-spyware-virussen</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/malwarebytes-anti-malware-anti-spyware-virussen</guid>
-      <pubDate>20 november 2026</pubDate>
     </item>
     <item>
       <title>Joplin 3.7.24</title>
@@ -317,21 +347,9 @@
       <pubDate>19 november 2026</pubDate>
     </item>
     <item>
-      <title>Adobe Reader 26.003.22110</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/reader-pdf-bekijken</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/reader-pdf-bekijken</guid>
-      <pubDate>19 november 2026</pubDate>
-    </item>
-    <item>
       <title>draw.io 32.7.4</title>
       <link>https://www.gratissoftwaresite.nl/downloads/draw.io-diagrammen-flowcharts-mindmaps-organigrammen</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/draw.io-diagrammen-flowcharts-mindmaps-organigrammen</guid>
-      <pubDate>19 november 2026</pubDate>
-    </item>
-    <item>
-      <title>Microsoft PC Manager 3.23.3</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/pc-manager-cleaner-opschonen-beheer</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/pc-manager-cleaner-opschonen-beheer</guid>
       <pubDate>19 november 2026</pubDate>
     </item>
     <item>
@@ -383,18 +401,6 @@
       <pubDate>17 november 2026</pubDate>
     </item>
     <item>
-      <title>HopToDesk 1.46.85</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/hoptodesk-pc-hulp-op-afstand-remote-desktop</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/hoptodesk-pc-hulp-op-afstand-remote-desktop</guid>
-      <pubDate>17 november 2026</pubDate>
-    </item>
-    <item>
-      <title>TeamViewer 15.83.7</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/teamviewer-werktuigen-hulp-op-afstand-remote-desktop</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/teamviewer-werktuigen-hulp-op-afstand-remote-desktop</guid>
-      <pubDate>17 november 2026</pubDate>
-    </item>
-    <item>
       <title>Shotcut 26.11.15</title>
       <link>https://www.gratissoftwaresite.nl/downloads/shotcut-videobewerking-editor-tijdlijn-key-frames</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/shotcut-videobewerking-editor-tijdlijn-key-frames</guid>
@@ -440,12 +446,6 @@
       <title>Bitdefender Antivirus Free 27.0.65.370</title>
       <link>https://www.gratissoftwaresite.nl/downloads/bitdefender-antivirus-free-edition-virusscanner</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/bitdefender-antivirus-free-edition-virusscanner</guid>
-      <pubDate>15 november 2026</pubDate>
-    </item>
-    <item>
-      <title>UniGetUI 26.3.4</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/unigetui-software-update-controle-verwijderen</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/unigetui-software-update-controle-verwijderen</guid>
       <pubDate>15 november 2026</pubDate>
     </item>
     <item>
