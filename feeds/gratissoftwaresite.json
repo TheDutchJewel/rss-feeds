@@ -1,5 +1,35 @@
 [
     {
+        "title": "Ventoy 1.1.19",
+        "link": "https://www.gratissoftwaresite.nl/downloads/ventoy-opstartbare-usb-maken-os-rescue-disk-installeren",
+        "pubDate": "4 december 2026"
+    },
+    {
+        "title": "Collabora Office Desktop 26.04.5",
+        "link": "https://www.gratissoftwaresite.nl/downloads/collabora-office-desktop-kantoorpakket-tekst-spreadsheet-presentatie",
+        "pubDate": "4 december 2026"
+    },
+    {
+        "title": "HopToDesk 1.46.94",
+        "link": "https://www.gratissoftwaresite.nl/downloads/hoptodesk-pc-hulp-op-afstand-remote-desktop",
+        "pubDate": "4 december 2026"
+    },
+    {
+        "title": "FreeCAD 26.3",
+        "link": "https://www.gratissoftwaresite.nl/downloads/freecad-grafische-vormgeving-3d-modelling-computer-aided-design-ontwerp-tekenen",
+        "pubDate": "4 december 2026"
+    },
+    {
+        "title": "eM Client 11.0.1841.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/em-client-e-mail",
+        "pubDate": "4 december 2026"
+    },
+    {
+        "title": "Calibre 9.20.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/calibre-e-book-reader-epub-mobi-pdf",
+        "pubDate": "4 december 2026"
+    },
+    {
         "title": "Opera 141.0.6089.55",
         "link": "https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser",
         "pubDate": "3 december 2026"
@@ -15,18 +45,8 @@
         "pubDate": "3 december 2026"
     },
     {
-        "title": "eM Client 11.0.1821.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/em-client-e-mail",
-        "pubDate": "3 december 2026"
-    },
-    {
         "title": "draw.io 32.8.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/draw.io-diagrammen-flowcharts-mindmaps-organigrammen",
-        "pubDate": "3 december 2026"
-    },
-    {
-        "title": "HopToDesk 1.46.90",
-        "link": "https://www.gratissoftwaresite.nl/downloads/hoptodesk-pc-hulp-op-afstand-remote-desktop",
         "pubDate": "3 december 2026"
     },
     {
@@ -280,11 +300,6 @@
         "pubDate": "22 november 2026"
     },
     {
-        "title": "Calibre 9.19.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/calibre-e-book-reader-epub-mobi-pdf",
-        "pubDate": "21 november 2026"
-    },
-    {
         "title": "Bitwarden 2026.11.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/bitwarden-wachtwoordbeheerder-online-kluis-versleuteld-privacy",
         "pubDate": "21 november 2026"
@@ -473,20 +488,5 @@
         "title": "Double Commander 1.2.11",
         "link": "https://www.gratissoftwaresite.nl/downloads/doublecommander-bestanden-beheer-verkenner-vensters-werktuigen",
         "pubDate": "8 november 2026"
-    },
-    {
-        "title": "openSUSE 16.1",
-        "link": "https://www.gratissoftwaresite.nl/downloads/opensuse-linux-besturingssysteem",
-        "pubDate": "8 november 2026"
-    },
-    {
-        "title": "Kdenlive 26.08.3",
-        "link": "https://www.gratissoftwaresite.nl/downloads/kdenlive-videobewerking-dvd-effecten-clips",
-        "pubDate": "8 november 2026"
-    },
-    {
-        "title": "7-Zip 26.06",
-        "link": "https://www.gratissoftwaresite.nl/downloads/7-zip-compressie-unzip",
-        "pubDate": "7 november 2026"
     }
 ]
