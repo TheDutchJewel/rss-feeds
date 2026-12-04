@@ -1,5 +1,95 @@
 [
   {
+    "title": "Nobara Linux 44 2026-12-04",
+    "link": "https://www.computerbase.de/downloads/betriebssysteme/nobara-linux/",
+    "pubDate": "2026-12-04T21:06:00.000Z"
+  },
+  {
+    "title": "Intel Arc & Xe Grafiktreiber 32.0.101.7095 WHQL",
+    "link": "https://www.computerbase.de/downloads/treiber/grafikkarten/intel-grafiktreiber/",
+    "pubDate": "2026-12-04T20:30:00.000Z"
+  },
+  {
+    "title": "OBS Studio 33.1.0 Beta 1",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/obs-studio/",
+    "pubDate": "2026-12-04T20:24:00.000Z"
+  },
+  {
+    "title": "Epic Games Launcher 0.128.0 Preview",
+    "link": "https://www.computerbase.de/downloads/games/epic-games-launcher/",
+    "pubDate": "2026-12-04T20:21:00.000Z"
+  },
+  {
+    "title": "Java SE Development Kit 29.0 Build 1 Dev",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/java-se-development-kit/",
+    "pubDate": "2026-12-04T20:19:00.000Z"
+  },
+  {
+    "title": "YUMI Py 1.1.16",
+    "link": "https://www.computerbase.de/downloads/systemtools/festplatten/yumi/",
+    "pubDate": "2026-12-04T20:17:00.000Z"
+  },
+  {
+    "title": "Multi Commander 16.6 Build 3245",
+    "link": "https://www.computerbase.de/downloads/office/dateimanager/multi-commander/",
+    "pubDate": "2026-12-04T17:20:00.000Z"
+  },
+  {
+    "title": "GitHub Desktop 3.7.2",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/github-desktop/",
+    "pubDate": "2026-12-04T17:15:00.000Z"
+  },
+  {
+    "title": "GitHub Desktop 3.7.3 Beta 1",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/github-desktop/",
+    "pubDate": "2026-12-04T17:15:00.000Z"
+  },
+  {
+    "title": "Adobe AIR SDK 51.5.1.2",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/adobe-air-sdk/",
+    "pubDate": "2026-12-04T17:14:00.000Z"
+  },
+  {
+    "title": "AIDA64 v8.50.8607 Beta",
+    "link": "https://www.computerbase.de/downloads/systemtools/aida64/",
+    "pubDate": "2026-12-04T17:13:00.000Z"
+  },
+  {
+    "title": "WhatsApp 2.26.48.23 (macOS)",
+    "link": "https://www.computerbase.de/downloads/kommunikation/whatsapp/",
+    "pubDate": "2026-12-04T17:12:00.000Z"
+  },
+  {
+    "title": "HWiNFO 8.61 Build 6135 Beta",
+    "link": "https://www.computerbase.de/downloads/systemtools/hwinfo/",
+    "pubDate": "2026-12-04T17:11:00.000Z"
+  },
+  {
+    "title": "Wing FTP Server 8.2.9",
+    "link": "https://www.computerbase.de/downloads/office/dateitransfer/wing-ftp-server/",
+    "pubDate": "2026-12-04T17:09:00.000Z"
+  },
+  {
+    "title": "Ventoy 1.1.19",
+    "link": "https://www.computerbase.de/downloads/systemtools/festplatten/ventoy/",
+    "pubDate": "2026-12-04T17:08:00.000Z"
+  },
+  {
+    "title": "HFS – HTTP File Server 3.4.3",
+    "link": "https://www.computerbase.de/downloads/office/dateitransfer/hfs-http-file-server/",
+    "pubDate": "2026-12-04T17:07:00.000Z"
+  },
+  {
+    "title": "Telegram Desktop 7.5.1",
+    "link": "https://www.computerbase.de/downloads/kommunikation/telegram-desktop/",
+    "pubDate": "2026-12-04T17:07:00.000Z"
+  },
+  {
+    "title": "Java SE Development Kit 28.0 Build 27 Dev",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/java-se-development-kit/",
+    "pubDate": "2026-12-04T17:06:00.000Z"
+  },
+  {
     "title": "Microsoft Edge 158.0.4370.61",
     "link": "https://www.computerbase.de/downloads/browser/microsoft-edge/",
     "pubDate": "2026-12-04T05:28:00.000Z"
@@ -75,11 +165,6 @@
     "pubDate": "2026-12-03T19:17:00.000Z"
   },
   {
-    "title": "Telegram Desktop 7.5.0",
-    "link": "https://www.computerbase.de/downloads/kommunikation/telegram-desktop/",
-    "pubDate": "2026-12-03T16:17:00.000Z"
-  },
-  {
     "title": "Google Chrome 158.0.8127.107/.108",
     "link": "https://www.computerbase.de/downloads/browser/google-chrome/",
     "pubDate": "2026-12-03T16:11:00.000Z"
@@ -93,11 +178,6 @@
     "title": "Wipe 2614.00",
     "link": "https://www.computerbase.de/downloads/systemtools/wipe/",
     "pubDate": "2026-12-03T15:59:00.000Z"
-  },
-  {
-    "title": "GitHub Desktop 3.7.2 Beta 2",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/github-desktop/",
-    "pubDate": "2026-12-03T15:56:00.000Z"
   },
   {
     "title": "Avast Free Antivirus 26.12.11299 Beta",
@@ -155,11 +235,6 @@
     "pubDate": "2026-12-03T05:28:00.000Z"
   },
   {
-    "title": "Epic Games Launcher 0.127.0 Preview",
-    "link": "https://www.computerbase.de/downloads/games/epic-games-launcher/",
-    "pubDate": "2026-12-03T05:27:00.000Z"
-  },
-  {
     "title": "LibreWolf 161.0.1-1",
     "link": "https://www.computerbase.de/downloads/browser/librewolf/",
     "pubDate": "2026-12-03T05:26:00.000Z"
@@ -173,80 +248,5 @@
     "title": "Microsoft Windows-Tool zum Entfernen bösartiger Software 5.147",
     "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/microsoft-anti-viren-tool/",
     "pubDate": "2026-12-03T05:25:00.000Z"
-  },
-  {
-    "title": "Signal 8.37.0",
-    "link": "https://www.computerbase.de/downloads/kommunikation/signal/",
-    "pubDate": "2026-12-03T05:25:00.000Z"
-  },
-  {
-    "title": "AMD Adrenalin Radeon-Treiber 26.12.1 (WHQL) Vega/Polaris",
-    "link": "https://www.computerbase.de/downloads/treiber/grafikkarten/amd-adrenalin-treiber/",
-    "pubDate": "2026-12-02T18:40:00.000Z"
-  },
-  {
-    "title": "DaVinci Resolve 21.2.1",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/davinci-resolve/",
-    "pubDate": "2026-12-02T18:15:00.000Z"
-  },
-  {
-    "title": "EA-App 13.841.0.6354",
-    "link": "https://www.computerbase.de/downloads/games/ea-app/",
-    "pubDate": "2026-12-02T18:11:00.000Z"
-  },
-  {
-    "title": "Send Anywhere 24.6.2",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/send-anywhere/",
-    "pubDate": "2026-12-02T18:10:00.000Z"
-  },
-  {
-    "title": "Logitech G HUB 2026.8.1032158",
-    "link": "https://www.computerbase.de/downloads/treiber/eingabegeraete/logitech-g-hub/",
-    "pubDate": "2026-12-02T18:09:00.000Z"
-  },
-  {
-    "title": "UniGetUI 2026.3.6",
-    "link": "https://www.computerbase.de/downloads/systemtools/unigetui/",
-    "pubDate": "2026-12-02T18:08:00.000Z"
-  },
-  {
-    "title": "Google Chrome 160.0.8195.7 Beta",
-    "link": "https://www.computerbase.de/downloads/browser/google-chrome/",
-    "pubDate": "2026-12-02T18:07:00.000Z"
-  },
-  {
-    "title": "TeamSpeak 6.0.0-beta5.2",
-    "link": "https://www.computerbase.de/downloads/kommunikation/teamspeak/",
-    "pubDate": "2026-12-02T18:06:00.000Z"
-  },
-  {
-    "title": "TeamViewer 15.84.6",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/teamviewer/",
-    "pubDate": "2026-12-02T18:04:00.000Z"
-  },
-  {
-    "title": "TeamViewer QuickSupport 15.84.6",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/teamviewer/",
-    "pubDate": "2026-12-02T18:03:00.000Z"
-  },
-  {
-    "title": "TeamViewer Host 15.84.6",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/teamviewer/",
-    "pubDate": "2026-12-02T18:02:00.000Z"
-  },
-  {
-    "title": "Mozilla Thunderbird 162.0 Beta 4",
-    "link": "https://www.computerbase.de/downloads/kommunikation/mozilla-thunderbird/",
-    "pubDate": "2026-12-02T18:01:00.000Z"
-  },
-  {
-    "title": "mp3Tag 3.37.1 Beta 4",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/mp3tag/",
-    "pubDate": "2026-12-02T18:01:00.000Z"
-  },
-  {
-    "title": "Mozilla Firefox 162.0 Beta 5",
-    "link": "https://www.computerbase.de/downloads/browser/mozilla-firefox/",
-    "pubDate": "2026-12-02T16:37:00.000Z"
   }
 ]
