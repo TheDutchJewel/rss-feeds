@@ -5,6 +5,36 @@
     <link>https://www.gratissoftwaresite.nl/downloads/nieuwe-updates</link>
     <description>Nieuwste software-updates van GratisSoftwareSite</description>
     <item>
+      <title>Opera 141.0.6089.55</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser</guid>
+      <pubDate>3 december 2026</pubDate>
+    </item>
+    <item>
+      <title>DaVinci Resolve 21.2.1</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/davinci-resolve-videobewerking-editor-kleur-correctie</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/davinci-resolve-videobewerking-editor-kleur-correctie</guid>
+      <pubDate>3 december 2026</pubDate>
+    </item>
+    <item>
+      <title>AnyDesk 9.8.5</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/anydesk-remote-desktop-pc-hulp-op-afstand</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/anydesk-remote-desktop-pc-hulp-op-afstand</guid>
+      <pubDate>3 december 2026</pubDate>
+    </item>
+    <item>
+      <title>eM Client 11.0.1821.0</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/em-client-e-mail</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/em-client-e-mail</guid>
+      <pubDate>3 december 2026</pubDate>
+    </item>
+    <item>
+      <title>draw.io 32.8.0</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/draw.io-diagrammen-flowcharts-mindmaps-organigrammen</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/draw.io-diagrammen-flowcharts-mindmaps-organigrammen</guid>
+      <pubDate>3 december 2026</pubDate>
+    </item>
+    <item>
       <title>HopToDesk 1.46.90</title>
       <link>https://www.gratissoftwaresite.nl/downloads/hoptodesk-pc-hulp-op-afstand-remote-desktop</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/hoptodesk-pc-hulp-op-afstand-remote-desktop</guid>
@@ -128,12 +158,6 @@
       <title>PhotoCraft 0.23.1</title>
       <link>https://www.gratissoftwaresite.nl/downloads/photocraft-fotobewerking</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/photocraft-fotobewerking</guid>
-      <pubDate>30 november 2026</pubDate>
-    </item>
-    <item>
-      <title>Opera 141.0.6089.33</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser</guid>
       <pubDate>30 november 2026</pubDate>
     </item>
     <item>
@@ -347,21 +371,9 @@
       <pubDate>19 november 2026</pubDate>
     </item>
     <item>
-      <title>draw.io 32.7.4</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/draw.io-diagrammen-flowcharts-mindmaps-organigrammen</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/draw.io-diagrammen-flowcharts-mindmaps-organigrammen</guid>
-      <pubDate>19 november 2026</pubDate>
-    </item>
-    <item>
       <title>EPIM Mail 26.6.0</title>
       <link>https://www.gratissoftwaresite.nl/downloads/essentialpim-agenda-e-mail-taken-to-do</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/essentialpim-agenda-e-mail-taken-to-do</guid>
-      <pubDate>19 november 2026</pubDate>
-    </item>
-    <item>
-      <title>AnyDesk 9.8.4</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/anydesk-remote-desktop-pc-hulp-op-afstand</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/anydesk-remote-desktop-pc-hulp-op-afstand</guid>
       <pubDate>19 november 2026</pubDate>
     </item>
     <item>
@@ -551,12 +563,6 @@
       <pubDate>10 november 2026</pubDate>
     </item>
     <item>
-      <title>eM Client 11.0.1577.0</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/em-client-e-mail</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/em-client-e-mail</guid>
-      <pubDate>9 november 2026</pubDate>
-    </item>
-    <item>
       <title>Linux Lite 8.2</title>
       <link>https://www.gratissoftwaresite.nl/downloads/besturingssysteem-os-linux-lite</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/besturingssysteem-os-linux-lite</guid>
@@ -584,12 +590,6 @@
       <title>7-Zip 26.06</title>
       <link>https://www.gratissoftwaresite.nl/downloads/7-zip-compressie-unzip</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/7-zip-compressie-unzip</guid>
-      <pubDate>7 november 2026</pubDate>
-    </item>
-    <item>
-      <title>Niubi Partition Editor Free 10.3.6</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/niubi-partition-editor-free-partitiebeheer</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/niubi-partition-editor-free-partitiebeheer</guid>
       <pubDate>7 november 2026</pubDate>
     </item>
   </channel>

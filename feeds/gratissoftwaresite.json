@@ -1,5 +1,30 @@
 [
     {
+        "title": "Opera 141.0.6089.55",
+        "link": "https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser",
+        "pubDate": "3 december 2026"
+    },
+    {
+        "title": "DaVinci Resolve 21.2.1",
+        "link": "https://www.gratissoftwaresite.nl/downloads/davinci-resolve-videobewerking-editor-kleur-correctie",
+        "pubDate": "3 december 2026"
+    },
+    {
+        "title": "AnyDesk 9.8.5",
+        "link": "https://www.gratissoftwaresite.nl/downloads/anydesk-remote-desktop-pc-hulp-op-afstand",
+        "pubDate": "3 december 2026"
+    },
+    {
+        "title": "eM Client 11.0.1821.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/em-client-e-mail",
+        "pubDate": "3 december 2026"
+    },
+    {
+        "title": "draw.io 32.8.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/draw.io-diagrammen-flowcharts-mindmaps-organigrammen",
+        "pubDate": "3 december 2026"
+    },
+    {
         "title": "HopToDesk 1.46.90",
         "link": "https://www.gratissoftwaresite.nl/downloads/hoptodesk-pc-hulp-op-afstand-remote-desktop",
         "pubDate": "3 december 2026"
@@ -102,11 +127,6 @@
     {
         "title": "PhotoCraft 0.23.1",
         "link": "https://www.gratissoftwaresite.nl/downloads/photocraft-fotobewerking",
-        "pubDate": "30 november 2026"
-    },
-    {
-        "title": "Opera 141.0.6089.33",
-        "link": "https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser",
         "pubDate": "30 november 2026"
     },
     {
@@ -285,18 +305,8 @@
         "pubDate": "19 november 2026"
     },
     {
-        "title": "draw.io 32.7.4",
-        "link": "https://www.gratissoftwaresite.nl/downloads/draw.io-diagrammen-flowcharts-mindmaps-organigrammen",
-        "pubDate": "19 november 2026"
-    },
-    {
         "title": "EPIM Mail 26.6.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/essentialpim-agenda-e-mail-taken-to-do",
-        "pubDate": "19 november 2026"
-    },
-    {
-        "title": "AnyDesk 9.8.4",
-        "link": "https://www.gratissoftwaresite.nl/downloads/anydesk-remote-desktop-pc-hulp-op-afstand",
         "pubDate": "19 november 2026"
     },
     {
@@ -455,11 +465,6 @@
         "pubDate": "10 november 2026"
     },
     {
-        "title": "eM Client 11.0.1577.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/em-client-e-mail",
-        "pubDate": "9 november 2026"
-    },
-    {
         "title": "Linux Lite 8.2",
         "link": "https://www.gratissoftwaresite.nl/downloads/besturingssysteem-os-linux-lite",
         "pubDate": "9 november 2026"
@@ -482,11 +487,6 @@
     {
         "title": "7-Zip 26.06",
         "link": "https://www.gratissoftwaresite.nl/downloads/7-zip-compressie-unzip",
-        "pubDate": "7 november 2026"
-    },
-    {
-        "title": "Niubi Partition Editor Free 10.3.6",
-        "link": "https://www.gratissoftwaresite.nl/downloads/niubi-partition-editor-free-partitiebeheer",
         "pubDate": "7 november 2026"
     }
 ]

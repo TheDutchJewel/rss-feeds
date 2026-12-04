@@ -1,5 +1,25 @@
 [
   {
+    "title": "PortableApps.com Installer 3.9.26 (portable app packaging) Released",
+    "link": "https://portableapps.com/news/2026-12-03--portableapps.com-installer-3.9.26-released",
+    "pubDate": "Fri, 04 Dec 2026 04:07:54 +0000"
+  },
+  {
+    "title": "Mozilla Firefox, Portable Edition Stable 161.0.1 (web browser) Released",
+    "link": "https://portableapps.com/news/2026-12-03--firefox-portable-161.0.1-released",
+    "pubDate": "Fri, 04 Dec 2026 03:49:45 +0000"
+  },
+  {
+    "title": "balenaEtcher Portable 2.1.9 (Flash OS images to SD cards & USB drives) Released",
+    "link": "https://portableapps.com/news/2026-12-03--balenaetcher-portable-2.1.9-released",
+    "pubDate": "Thu, 03 Dec 2026 20:04:22 +0000"
+  },
+  {
+    "title": "Balabolka Portable 2.15.0.924 (text-to-speech on demand) Released",
+    "link": "https://portableapps.com/news/2026-12-03--balabolka-portable-2.15.0.924-released",
+    "pubDate": "Thu, 03 Dec 2026 20:02:38 +0000"
+  },
+  {
     "title": "FileVoyager Portable 26.9.6.0 (full-featured file manager) Released",
     "link": "https://portableapps.com/news/2026-12-01--filevoyager-portable-26.9.6.0-released",
     "pubDate": "Tue, 01 Dec 2026 19:23:45 +0000"
@@ -53,25 +73,5 @@
     "title": "Liberica JDK Portable LTS 21.0.13.1-5 (portable Java Development Kit) Released",
     "link": "https://portableapps.com/news/2026-11-30--liberica-jdk-portable-lts-21.0.13.1-5-released",
     "pubDate": "Mon, 30 Nov 2026 23:54:04 +0000"
-  },
-  {
-    "title": "OpenJDK Temurin Portable 25.0.5.1-2 (portable Java Development Kit) Released",
-    "link": "https://portableapps.com/news/2026-11-30--openjdk-portable-25.0.5.1-2-released",
-    "pubDate": "Mon, 30 Nov 2026 23:52:40 +0000"
-  },
-  {
-    "title": "Liberica JRE 21.0.13.1-5 LTS (portable Java runtime environment) Released",
-    "link": "https://portableapps.com/news/2026-11-30--liberica-jre-portable-21.0.13.1-5-released",
-    "pubDate": "Mon, 30 Nov 2026 23:51:16 +0000"
-  },
-  {
-    "title": "OpenJDK JRE 25.0.5.1-2 (portable Java runtime environment) Released",
-    "link": "https://portableapps.com/news/2026-11-30--openjdk-jre-portable-25.0.5.1-2-released",
-    "pubDate": "Mon, 30 Nov 2026 23:49:49 +0000"
-  },
-  {
-    "title": "jdkPortable 8 Update 513 (portable Java Development Kit) Released",
-    "link": "https://portableapps.com/news/2026-11-30--jdkportable-8-update-513-released",
-    "pubDate": "Mon, 30 Nov 2026 23:47:55 +0000"
   }
 ]

@@ -1,5 +1,140 @@
 [
   {
+    "title": "Microsoft Edge 158.0.4370.61",
+    "link": "https://www.computerbase.de/downloads/browser/microsoft-edge/",
+    "pubDate": "2026-12-04T05:28:00.000Z"
+  },
+  {
+    "title": "Discord 1.0.9271",
+    "link": "https://www.computerbase.de/downloads/kommunikation/discord/",
+    "pubDate": "2026-12-04T05:24:00.000Z"
+  },
+  {
+    "title": "Discord 0.0.425 (macOS)",
+    "link": "https://www.computerbase.de/downloads/kommunikation/discord/",
+    "pubDate": "2026-12-04T05:23:00.000Z"
+  },
+  {
+    "title": "Discord 1.0.172 (Linux)",
+    "link": "https://www.computerbase.de/downloads/kommunikation/discord/",
+    "pubDate": "2026-12-04T05:23:00.000Z"
+  },
+  {
+    "title": "OnyX 5.1.3 (macOS)",
+    "link": "https://www.computerbase.de/downloads/systemtools/onyx/",
+    "pubDate": "2026-12-04T05:22:00.000Z"
+  },
+  {
+    "title": "Rocket.Chat Desktop 4.19.5",
+    "link": "https://www.computerbase.de/downloads/kommunikation/rocket.chat/",
+    "pubDate": "2026-12-04T05:22:00.000Z"
+  },
+  {
+    "title": "Wargaming Game Center 26.07.01.4285",
+    "link": "https://www.computerbase.de/downloads/games/wargaming-game-center/",
+    "pubDate": "2026-12-04T05:21:00.000Z"
+  },
+  {
+    "title": "calibre 9.20.0",
+    "link": "https://www.computerbase.de/downloads/office/calibre-ebook-management/",
+    "pubDate": "2026-12-04T05:18:00.000Z"
+  },
+  {
+    "title": "AMD Chipsatztreiber 8.11.26.148",
+    "link": "https://www.computerbase.de/downloads/treiber/mainboards/amd-chipsatztreiber/",
+    "pubDate": "2026-12-03T20:37:00.000Z"
+  },
+  {
+    "title": "Internet Download Manager 6.43 Build 20",
+    "link": "https://www.computerbase.de/downloads/office/dateitransfer/internet-download-manager/",
+    "pubDate": "2026-12-03T20:33:00.000Z"
+  },
+  {
+    "title": "FreeCAD 26.3",
+    "link": "https://www.computerbase.de/downloads/foto-und-grafik/freecad/",
+    "pubDate": "2026-12-03T19:26:00.000Z"
+  },
+  {
+    "title": "Microsoft Teams 26304.1206.5384.1209 (macOS)",
+    "link": "https://www.computerbase.de/downloads/kommunikation/microsoft-teams/",
+    "pubDate": "2026-12-03T19:21:00.000Z"
+  },
+  {
+    "title": "Logi Options+ 3.0.1033036",
+    "link": "https://www.computerbase.de/downloads/treiber/eingabegeraete/logi-options/",
+    "pubDate": "2026-12-03T19:20:00.000Z"
+  },
+  {
+    "title": "Rocket.Chat Server 9.1.0 (Linux)",
+    "link": "https://www.computerbase.de/downloads/kommunikation/rocket.chat/",
+    "pubDate": "2026-12-03T19:19:00.000Z"
+  },
+  {
+    "title": "Memtest86+ 9.10",
+    "link": "https://www.computerbase.de/downloads/systemtools/memtest86-plus/",
+    "pubDate": "2026-12-03T19:17:00.000Z"
+  },
+  {
+    "title": "Telegram Desktop 7.5.0",
+    "link": "https://www.computerbase.de/downloads/kommunikation/telegram-desktop/",
+    "pubDate": "2026-12-03T16:17:00.000Z"
+  },
+  {
+    "title": "Google Chrome 158.0.8127.107/.108",
+    "link": "https://www.computerbase.de/downloads/browser/google-chrome/",
+    "pubDate": "2026-12-03T16:11:00.000Z"
+  },
+  {
+    "title": "Malwarebytes 5.8.2.43",
+    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/malwarebytes/",
+    "pubDate": "2026-12-03T16:03:00.000Z"
+  },
+  {
+    "title": "Wipe 2614.00",
+    "link": "https://www.computerbase.de/downloads/systemtools/wipe/",
+    "pubDate": "2026-12-03T15:59:00.000Z"
+  },
+  {
+    "title": "GitHub Desktop 3.7.2 Beta 2",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/github-desktop/",
+    "pubDate": "2026-12-03T15:56:00.000Z"
+  },
+  {
+    "title": "Avast Free Antivirus 26.12.11299 Beta",
+    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/avast-free-antivirus/",
+    "pubDate": "2026-12-03T15:48:00.000Z"
+  },
+  {
+    "title": "Opera GX 141.0.6089.56 Early Access",
+    "link": "https://www.computerbase.de/downloads/browser/opera-gx/",
+    "pubDate": "2026-12-03T15:46:00.000Z"
+  },
+  {
+    "title": "YUMI exFAT 1.0.4.3",
+    "link": "https://www.computerbase.de/downloads/systemtools/festplatten/yumi/",
+    "pubDate": "2026-12-03T15:46:00.000Z"
+  },
+  {
+    "title": "Opera 141.0.6089.55",
+    "link": "https://www.computerbase.de/downloads/browser/opera/",
+    "pubDate": "2026-12-03T15:45:00.000Z"
+  },
+  {
+    "title": "Spotify 1.3.12.2781",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/spotify/",
+    "pubDate": "2026-12-03T15:44:00.000Z"
+  },
+  {
+    "title": "foobar2000 v2.26.4 preview 2026-12-03",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/foobar2000/",
+    "pubDate": "2026-12-03T15:42:00.000Z"
+  },
+  {
+    "title": "AnyDesk 9.8.5",
+    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/anydesk/",
+    "pubDate": "2026-12-03T15:41:00.000Z"
+  },
+  {
     "title": "Wireshark 5.0.0",
     "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/wireshark/",
     "pubDate": "2026-12-03T05:48:00.000Z"
@@ -113,140 +248,5 @@
     "title": "Mozilla Firefox 162.0 Beta 5",
     "link": "https://www.computerbase.de/downloads/browser/mozilla-firefox/",
     "pubDate": "2026-12-02T16:37:00.000Z"
-  },
-  {
-    "title": "WhatsApp 2.26.48.19 (macOS)",
-    "link": "https://www.computerbase.de/downloads/kommunikation/whatsapp/",
-    "pubDate": "2026-12-02T16:12:00.000Z"
-  },
-  {
-    "title": "FileZilla Server 1.13.0",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/filezilla-server/",
-    "pubDate": "2026-12-02T15:59:00.000Z"
-  },
-  {
-    "title": "Telegram for macOS 13.3.0 (macOS)",
-    "link": "https://www.computerbase.de/downloads/kommunikation/telegram-for-macos/",
-    "pubDate": "2026-12-02T15:52:00.000Z"
-  },
-  {
-    "title": "Vivaldi 8.3 Build 4191.52",
-    "link": "https://www.computerbase.de/downloads/browser/vivaldi/",
-    "pubDate": "2026-12-02T15:51:00.000Z"
-  },
-  {
-    "title": "Iperius Remote 4.8.4",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/iperius-remote/",
-    "pubDate": "2026-12-02T15:50:00.000Z"
-  },
-  {
-    "title": "croc 11.6.8",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/croc/",
-    "pubDate": "2026-12-02T15:49:00.000Z"
-  },
-  {
-    "title": "foobar2000 v2.26.4 preview 2026-12-02",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/foobar2000/",
-    "pubDate": "2026-12-02T15:49:00.000Z"
-  },
-  {
-    "title": "Visual Studio Code (VS Code) 1.149.0",
-    "link": "https://www.computerbase.de/downloads/office/editoren/visual-studio-code/",
-    "pubDate": "2026-12-02T15:48:00.000Z"
-  },
-  {
-    "title": "Mozilla Firefox 161.0.1",
-    "link": "https://www.computerbase.de/downloads/browser/mozilla-firefox/",
-    "pubDate": "2026-12-02T15:43:00.000Z"
-  },
-  {
-    "title": "Nvidia Linux Display Driver 620.85.02 (Linux)",
-    "link": "https://www.computerbase.de/downloads/treiber/grafikkarten/nvidia-linux-display-driver/",
-    "pubDate": "2026-12-01T18:31:00.000Z"
-  },
-  {
-    "title": "Veeam Backup & Replication 13.2.0.193-20261126",
-    "link": "https://www.computerbase.de/downloads/sicherheit/backup/veeam-backup-und-replication/",
-    "pubDate": "2026-12-01T18:24:00.000Z"
-  },
-  {
-    "title": "Dropbox 281.4.5455",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/dropbox/",
-    "pubDate": "2026-12-01T18:23:00.000Z"
-  },
-  {
-    "title": "Microsoft OneDrive 26.213.1101.0006",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/microsoft-onedrive/",
-    "pubDate": "2026-12-01T18:22:00.000Z"
-  },
-  {
-    "title": "Viber für Desktop 29.7.0.15 (Linux)",
-    "link": "https://www.computerbase.de/downloads/kommunikation/viber-fuer-desktop/",
-    "pubDate": "2026-12-01T18:20:00.000Z"
-  },
-  {
-    "title": "Joomla! 6.2.2v1",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/joomla/",
-    "pubDate": "2026-12-01T18:19:00.000Z"
-  },
-  {
-    "title": "Joomla! 5.4.12v1",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/joomla/",
-    "pubDate": "2026-12-01T18:18:00.000Z"
-  },
-  {
-    "title": "Arch Linux 2026.12.01",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/arch-linux/",
-    "pubDate": "2026-12-01T18:16:00.000Z"
-  },
-  {
-    "title": "Adobe Acrobat Reader DC (26.003.22182)",
-    "link": "https://www.computerbase.de/downloads/office/pdf/adobe-acrobat-reader/",
-    "pubDate": "2026-12-01T18:16:00.000Z"
-  },
-  {
-    "title": "Camtasia 2027.0.1",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/camtasia-studio/",
-    "pubDate": "2026-12-01T18:15:00.000Z"
-  },
-  {
-    "title": "Veeam Agent for Windows 13.2.0.151",
-    "link": "https://www.computerbase.de/downloads/sicherheit/backup/veeam-agent/",
-    "pubDate": "2026-12-01T16:14:00.000Z"
-  },
-  {
-    "title": "Veeam Agent for Linux 13.2.0.112 (Linux)",
-    "link": "https://www.computerbase.de/downloads/sicherheit/backup/veeam-agent/",
-    "pubDate": "2026-12-01T16:13:00.000Z"
-  },
-  {
-    "title": "Nvidia RTX Enterprise Treiber 621.47",
-    "link": "https://www.computerbase.de/downloads/treiber/grafikkarten/nvidia-quadro-treiber/",
-    "pubDate": "2026-12-01T16:05:00.000Z"
-  },
-  {
-    "title": "Nvidia Studio-Treiber 621.47",
-    "link": "https://www.computerbase.de/downloads/treiber/grafikkarten/nvidia-studio-treiber/",
-    "pubDate": "2026-12-01T16:01:00.000Z"
-  },
-  {
-    "title": "Nvidia GeForce-Treiber 621.47",
-    "link": "https://www.computerbase.de/downloads/treiber/grafikkarten/nvidia-geforce-treiber/",
-    "pubDate": "2026-12-01T16:01:00.000Z"
-  },
-  {
-    "title": "Camtasia 2027.0.2 (macOS)",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/camtasia-studio/",
-    "pubDate": "2026-12-01T15:56:00.000Z"
-  },
-  {
-    "title": "AIDA64 v8.50.8600",
-    "link": "https://www.computerbase.de/downloads/systemtools/aida64/",
-    "pubDate": "2026-12-01T15:54:00.000Z"
-  },
-  {
-    "title": "openSUSE Tumbleweed 2026-12",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/opensuse/",
-    "pubDate": "2026-12-01T15:51:00.000Z"
   }
 ]
