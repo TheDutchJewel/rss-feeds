@@ -1,5 +1,30 @@
 [
   {
+    "title": "[UPDATE] HeidiSQL v12.23",
+    "link": "https://www.portablefreeware.com/?id=1809&ts=1796490736",
+    "pubDate": "Sat, 05 Dec 2026 17:12:16 +0000"
+  },
+  {
+    "title": "[UPDATE] Data Crow v5.3.1",
+    "link": "https://www.portablefreeware.com/?id=1865&ts=1796484009",
+    "pubDate": "Sat, 05 Dec 2026 15:20:09 +0000"
+  },
+  {
+    "title": "[UPDATE] PicPick v7.7.1",
+    "link": "https://www.portablefreeware.com/?id=1496&ts=1796483941",
+    "pubDate": "Sat, 05 Dec 2026 15:19:01 +0000"
+  },
+  {
+    "title": "[UPDATE] PeaZip v11.5.0",
+    "link": "https://www.portablefreeware.com/?id=1048&ts=1796483863",
+    "pubDate": "Sat, 05 Dec 2026 15:17:43 +0000"
+  },
+  {
+    "title": "[UPDATE] CPU-Z v3.02.1",
+    "link": "https://www.portablefreeware.com/?id=437&ts=1796483818",
+    "pubDate": "Sat, 05 Dec 2026 15:16:58 +0000"
+  },
+  {
     "title": "[UPDATE] Mozilla Thunderbird, Portable Edition v161.0",
     "link": "https://www.portablefreeware.com/?id=133&ts=1796438301",
     "pubDate": "Sat, 05 Dec 2026 02:38:21 +0000"
@@ -110,7 +135,7 @@
     "pubDate": "Sun, 29 Nov 2026 17:10:15 +0000"
   },
   {
-    "title": "[UPDATE] TreeSheets 2.24.12",
+    "title": "[UPDATE] TreeSheets 2.24.15",
     "link": "https://www.portablefreeware.com/?id=2741&ts=1795972147",
     "pubDate": "Sun, 29 Nov 2026 17:09:07 +0000"
   },
@@ -223,11 +248,6 @@
     "title": "[UPDATE] Quick Access Popup v12.4.3",
     "link": "https://www.portablefreeware.com/?id=2765&ts=1795453562",
     "pubDate": "Mon, 23 Nov 2026 17:06:02 +0000"
-  },
-  {
-    "title": "[UPDATE] PicPick v7.7.0",
-    "link": "https://www.portablefreeware.com/?id=1496&ts=1795453270",
-    "pubDate": "Mon, 23 Nov 2026 17:01:10 +0000"
   },
   {
     "title": "[UPDATE] Executor v2.5.3",
@@ -415,11 +435,6 @@
     "pubDate": "Sat, 14 Nov 2026 12:26:06 +0000"
   },
   {
-    "title": "[UPDATE] Data Crow v5.2.0",
-    "link": "https://www.portablefreeware.com/?id=1865&ts=1794589594",
-    "pubDate": "Fri, 13 Nov 2026 17:06:34 +0000"
-  },
-  {
     "title": "[UPDATE] paint.net v5.2",
     "link": "https://www.portablefreeware.com/?id=2904&ts=1794546933",
     "pubDate": "Fri, 13 Nov 2026 05:15:33 +0000"
@@ -483,20 +498,5 @@
     "title": "[UPDATE] Alarm Clock PowerPro 2026.11.07",
     "link": "https://www.portablefreeware.com/?id=3143&ts=1794213532",
     "pubDate": "Mon, 09 Nov 2026 08:38:52 +0000"
-  },
-  {
-    "title": "[UPDATE] Task Manager DeLuxe v5.3.0",
-    "link": "https://www.portablefreeware.com/?id=2345&ts=1794068238",
-    "pubDate": "Sat, 07 Nov 2026 16:17:18 +0000"
-  },
-  {
-    "title": "[UPDATE] HashMyFiles v2.52",
-    "link": "https://www.portablefreeware.com/?id=1535&ts=1794009927",
-    "pubDate": "Sat, 07 Nov 2026 00:05:27 +0000"
-  },
-  {
-    "title": "[UPDATE] 7-Zip Portable v26.06",
-    "link": "https://www.portablefreeware.com/?id=796&ts=1794003560",
-    "pubDate": "Fri, 06 Nov 2026 22:19:20 +0000"
   }
 ]

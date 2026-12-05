@@ -1,5 +1,40 @@
 [
   {
+    "title": "balenaEtcher updated to 2.1.9.",
+    "link": "https://ninite.com/balenaetcher/",
+    "pubDate": "Sat, 05 Dec 2026 21:17:27 -0000"
+  },
+  {
+    "title": "Shotcut updated to 26.11.15.",
+    "link": "https://ninite.com/shotcut/",
+    "pubDate": "Sat, 05 Dec 2026 21:16:59 -0000"
+  },
+  {
+    "title": "Parsec updated to 150-104a.",
+    "link": "https://ninite.com/parsec/",
+    "pubDate": "Sat, 05 Dec 2026 21:16:32 -0000"
+  },
+  {
+    "title": "CPU-Z updated to 3.02.1.",
+    "link": "https://ninite.com/cpuz/",
+    "pubDate": "Sat, 05 Dec 2026 21:16:03 -0000"
+  },
+  {
+    "title": "FreeCAD updated to 26.3.",
+    "link": "https://ninite.com/freecad/",
+    "pubDate": "Sat, 05 Dec 2026 19:25:38 -0000"
+  },
+  {
+    "title": "PeaZip updated to 11.5.0.",
+    "link": "https://ninite.com/peazip/",
+    "pubDate": "Sat, 05 Dec 2026 19:23:51 -0000"
+  },
+  {
+    "title": "Google Earth updated to 7.3.7.1463.",
+    "link": "https://ninite.com/googleearth/",
+    "pubDate": "Sat, 05 Dec 2026 18:41:01 -0000"
+  },
+  {
     "title": "ChatGPT updated to 26.1201.5006.",
     "link": "https://ninite.com/chatgpt/",
     "pubDate": "Sat, 05 Dec 2026 06:41:41 -0000"
@@ -208,35 +243,5 @@
     "title": "Evernote updated to 11.45.7.",
     "link": "https://ninite.com/evernote/",
     "pubDate": "Tue, 01 Dec 2026 09:46:34 -0000"
-  },
-  {
-    "title": "WhatsApp updated to 2.2646.104.",
-    "link": "https://ninite.com/whatsapp/",
-    "pubDate": "Tue, 01 Dec 2026 01:30:53 -0000"
-  },
-  {
-    "title": "Node.js 24 updated to 24.23.0.",
-    "link": "https://ninite.com/node.js24/",
-    "pubDate": "Mon, 30 Nov 2026 23:42:40 -0000"
-  },
-  {
-    "title": "Node.js 26 updated to 26.14.0.",
-    "link": "https://ninite.com/node.js26/",
-    "pubDate": "Mon, 30 Nov 2026 23:41:34 -0000"
-  },
-  {
-    "title": "Cursor updated to 3.32.24.",
-    "link": "https://ninite.com/cursor/",
-    "pubDate": "Mon, 30 Nov 2026 23:25:51 -0000"
-  },
-  {
-    "title": "Git updated to 2.56.1.2.",
-    "link": "https://ninite.com/git/",
-    "pubDate": "Mon, 30 Nov 2026 18:44:11 -0000"
-  },
-  {
-    "title": "Grammarly updated to 1.2.320.2019.",
-    "link": "https://ninite.com/grammarly/",
-    "pubDate": "Mon, 30 Nov 2026 16:07:57 -0000"
   }
 ]
