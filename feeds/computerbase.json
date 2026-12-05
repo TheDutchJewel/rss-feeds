@@ -1,5 +1,50 @@
 [
   {
+    "title": "croc 11.6.9",
+    "link": "https://www.computerbase.de/downloads/office/dateitransfer/croc/",
+    "pubDate": "2026-12-05T11:23:00.000Z"
+  },
+  {
+    "title": "Iriun Webcam 2.9.10",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/iriun-webcam/",
+    "pubDate": "2026-12-05T10:51:00.000Z"
+  },
+  {
+    "title": "Google Earth Pro 7.3.7.1463",
+    "link": "https://www.computerbase.de/downloads/systemtools/google-earth-pro/",
+    "pubDate": "2026-12-05T10:50:00.000Z"
+  },
+  {
+    "title": "Microsoft OneDrive 26.213.1101.0009",
+    "link": "https://www.computerbase.de/downloads/office/dateimanager/microsoft-onedrive/",
+    "pubDate": "2026-12-05T10:47:00.000Z"
+  },
+  {
+    "title": "Epic Games Launcher 0.129.0 Preview",
+    "link": "https://www.computerbase.de/downloads/games/epic-games-launcher/",
+    "pubDate": "2026-12-05T10:44:00.000Z"
+  },
+  {
+    "title": "PicPick 7.7.1",
+    "link": "https://www.computerbase.de/downloads/foto-und-grafik/picpick/",
+    "pubDate": "2026-12-05T10:44:00.000Z"
+  },
+  {
+    "title": "Heroic Games Launcher 3.0.0 Beta 2",
+    "link": "https://www.computerbase.de/downloads/games/heroic-games-launcher/",
+    "pubDate": "2026-12-05T10:43:00.000Z"
+  },
+  {
+    "title": "mp3Tag 3.37.1 Beta 5",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/mp3tag/",
+    "pubDate": "2026-12-05T10:42:00.000Z"
+  },
+  {
+    "title": "PeaZip 11.5.0",
+    "link": "https://www.computerbase.de/downloads/office/packprogramme/peazip/",
+    "pubDate": "2026-12-05T10:40:00.000Z"
+  },
+  {
     "title": "Nobara Linux 44 2026-12-04",
     "link": "https://www.computerbase.de/downloads/betriebssysteme/nobara-linux/",
     "pubDate": "2026-12-04T21:06:00.000Z"
@@ -13,11 +58,6 @@
     "title": "OBS Studio 33.1.0 Beta 1",
     "link": "https://www.computerbase.de/downloads/audio-und-video/obs-studio/",
     "pubDate": "2026-12-04T20:24:00.000Z"
-  },
-  {
-    "title": "Epic Games Launcher 0.128.0 Preview",
-    "link": "https://www.computerbase.de/downloads/games/epic-games-launcher/",
-    "pubDate": "2026-12-04T20:21:00.000Z"
   },
   {
     "title": "Java SE Development Kit 29.0 Build 1 Dev",
@@ -208,45 +248,5 @@
     "title": "foobar2000 v2.26.4 preview 2026-12-03",
     "link": "https://www.computerbase.de/downloads/audio-und-video/foobar2000/",
     "pubDate": "2026-12-03T15:42:00.000Z"
-  },
-  {
-    "title": "AnyDesk 9.8.5",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/anydesk/",
-    "pubDate": "2026-12-03T15:41:00.000Z"
-  },
-  {
-    "title": "Wireshark 5.0.0",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/wireshark/",
-    "pubDate": "2026-12-03T05:48:00.000Z"
-  },
-  {
-    "title": "jv16 PowerTools 9.0.0.1579",
-    "link": "https://www.computerbase.de/downloads/systemtools/jv16-powertools/",
-    "pubDate": "2026-12-03T05:45:00.000Z"
-  },
-  {
-    "title": "OpenVPN 2.7.10",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/openvpn/",
-    "pubDate": "2026-12-03T05:33:00.000Z"
-  },
-  {
-    "title": "K-Lite Codec Pack Update 20.2.7",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/k-lite-codec-pack/",
-    "pubDate": "2026-12-03T05:28:00.000Z"
-  },
-  {
-    "title": "LibreWolf 161.0.1-1",
-    "link": "https://www.computerbase.de/downloads/browser/librewolf/",
-    "pubDate": "2026-12-03T05:26:00.000Z"
-  },
-  {
-    "title": "Blizzard Battle.net 2.54.0.18074",
-    "link": "https://www.computerbase.de/downloads/games/blizzard-battle.net/",
-    "pubDate": "2026-12-03T05:26:00.000Z"
-  },
-  {
-    "title": "Microsoft Windows-Tool zum Entfernen bösartiger Software 5.147",
-    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/microsoft-anti-viren-tool/",
-    "pubDate": "2026-12-03T05:25:00.000Z"
   }
 ]
