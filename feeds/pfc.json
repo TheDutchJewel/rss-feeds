@@ -1,5 +1,15 @@
 [
   {
+    "title": "[UPDATE] Mozilla Thunderbird, Portable Edition v161.0",
+    "link": "https://www.portablefreeware.com/?id=133&ts=1796438301",
+    "pubDate": "Sat, 05 Dec 2026 02:38:21 +0000"
+  },
+  {
+    "title": "[UPDATE] calibre v9.20",
+    "link": "https://www.portablefreeware.com/?id=2119&ts=1796438152",
+    "pubDate": "Sat, 05 Dec 2026 02:35:52 +0000"
+  },
+  {
     "title": "[UPDATE] KCleaner v4.0.7",
     "link": "https://www.portablefreeware.com/?id=3030&ts=1796400804",
     "pubDate": "Fri, 04 Dec 2026 16:13:24 +0000"
@@ -25,7 +35,7 @@
     "pubDate": "Thu, 03 Dec 2026 15:16:51 +0000"
   },
   {
-    "title": "[UPDATE] Mozilla Firefox, Portable Edition v161.0",
+    "title": "[UPDATE] Mozilla Firefox, Portable Edition v161.0.1",
     "link": "https://www.portablefreeware.com/?id=132&ts=1796301231",
     "pubDate": "Thu, 03 Dec 2026 12:33:51 +0000"
   },
@@ -243,11 +253,6 @@
     "title": "[UPDATE] Audacious Portable v4.6.2",
     "link": "https://www.portablefreeware.com/?id=3093&ts=1795364916",
     "pubDate": "Sun, 22 Nov 2026 16:28:36 +0000"
-  },
-  {
-    "title": "[UPDATE] calibre v9.19",
-    "link": "https://www.portablefreeware.com/?id=2119&ts=1795319836",
-    "pubDate": "Sun, 22 Nov 2026 03:57:16 +0000"
   },
   {
     "title": "[UPDATE] Windows System Control Center v10.0.5.2",
@@ -493,10 +498,5 @@
     "title": "[UPDATE] 7-Zip Portable v26.06",
     "link": "https://www.portablefreeware.com/?id=796&ts=1794003560",
     "pubDate": "Fri, 06 Nov 2026 22:19:20 +0000"
-  },
-  {
-    "title": "[UPDATE] ShareX v22.4.0",
-    "link": "https://www.portablefreeware.com/?id=2409&ts=1794003238",
-    "pubDate": "Fri, 06 Nov 2026 22:13:58 +0000"
   }
 ]

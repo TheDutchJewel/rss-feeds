@@ -1,5 +1,15 @@
 [
   {
+    "title": "Teams updated to 26304.1215.5447.8183.",
+    "link": "https://ninite.com/teams/",
+    "pubDate": "Sat, 05 Dec 2026 01:21:13 -0000"
+  },
+  {
+    "title": "Claude updated to 18.35363.2.",
+    "link": "https://ninite.com/claude/",
+    "pubDate": "Fri, 04 Dec 2026 23:45:09 -0000"
+  },
+  {
     "title": "OneDrive updated to 26.213.1101.0009.",
     "link": "https://ninite.com/onedrive/",
     "pubDate": "Fri, 04 Dec 2026 21:11:22 -0000"
@@ -223,10 +233,5 @@
     "title": "Grammarly updated to 1.2.320.2019.",
     "link": "https://ninite.com/grammarly/",
     "pubDate": "Mon, 30 Nov 2026 16:07:57 -0000"
-  },
-  {
-    "title": "Grammarly updated to 1.2.320.2018.",
-    "link": "https://ninite.com/grammarly/",
-    "pubDate": "Mon, 30 Nov 2026 11:11:03 -0000"
   }
 ]
