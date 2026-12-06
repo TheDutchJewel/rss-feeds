@@ -1,5 +1,35 @@
 [
   {
+    "title": "Blank And Secure Portable 8.56 (secure data eraser) Released",
+    "link": "https://portableapps.com/news/2026-12-05--blank-and-secure-portable-8.56-released",
+    "pubDate": "Sun, 06 Dec 2026 01:28:21 +0000"
+  },
+  {
+    "title": "Attribute Changer Portable 11.51 (modify file/folder attributes) Released",
+    "link": "https://portableapps.com/news/2026-12-05--attribute-changer-portable-11.51-released",
+    "pubDate": "Sun, 06 Dec 2026 01:24:08 +0000"
+  },
+  {
+    "title": "TeamViewer Portable 15.84.6 (pc control, screen sharing) Released",
+    "link": "https://portableapps.com/news/2026-12-05--teamviewer-portable-15.84.6-released",
+    "pubDate": "Sun, 06 Dec 2026 00:55:48 +0000"
+  },
+  {
+    "title": "LibreWolf Portable 161.0.1-1 (web browser) Released",
+    "link": "https://portableapps.com/news/2026-12-05--librewolf-portable-161.0.1-1-released",
+    "pubDate": "Sun, 06 Dec 2026 00:34:24 +0000"
+  },
+  {
+    "title": "Google Chrome Portable 161 Dev (web browser) Released",
+    "link": "https://portableapps.com/news/2026-12-05--google-chrome-portable-161-dev-released",
+    "pubDate": "Sun, 06 Dec 2026 00:33:05 +0000"
+  },
+  {
+    "title": "Chromium Portable 158.0.8127.108 (web browser) Released",
+    "link": "https://portableapps.com/news/2026-12-05--chromium-portable-158.0.8127.108-released",
+    "pubDate": "Sat, 05 Dec 2026 21:13:45 +0000"
+  },
+  {
     "title": "Google Chrome Portable 160 Beta (web browser) Released",
     "link": "https://portableapps.com/news/2026-12-05--google-chrome-portable-160-beta-released",
     "pubDate": "Sat, 05 Dec 2026 19:17:50 +0000"
@@ -43,35 +73,5 @@
     "title": "Armagetron Advanced Portable 0.2.9.3.1 (3d lightcycle game) Released",
     "link": "https://portableapps.com/news/2026-11-30--armagetron-advanced-portable-0.2.9.3.1-released",
     "pubDate": "Tue, 01 Dec 2026 05:50:56 +0000"
-  },
-  {
-    "title": "AIMP Portable 5.40.2731 (music player) Released",
-    "link": "https://portableapps.com/news/2026-11-30--aimp-portable-5.40.2731-released",
-    "pubDate": "Tue, 01 Dec 2026 03:29:10 +0000"
-  },
-  {
-    "title": "PortableApps.com Installer 3.9.25 (portable app packaging) Released",
-    "link": "https://portableapps.com/news/2026-11-30--portableapps.com-installer-3.9.25-released",
-    "pubDate": "Tue, 01 Dec 2026 03:07:09 +0000"
-  },
-  {
-    "title": "PortableApps.com AppCompactor 3.24 (shrink portable apps) Released",
-    "link": "https://portableapps.com/news/2026-11-30--portableapps.com-appcompactor-3.24-released",
-    "pubDate": "Tue, 01 Dec 2026 00:14:24 +0000"
-  },
-  {
-    "title": "InnoUnpacker Portable 2.2.15 (InnoSetup inspector and extractor) Released",
-    "link": "https://portableapps.com/news/2026-11-30--innounpacker-portable-2.2.15-released",
-    "pubDate": "Tue, 01 Dec 2026 00:13:42 +0000"
-  },
-  {
-    "title": "FUPX Portable 3.2-7 (file compressor) Released",
-    "link": "https://portableapps.com/news/2026-11-30--free-upx-portable-3.2-7-released",
-    "pubDate": "Tue, 01 Dec 2026 00:03:29 +0000"
-  },
-  {
-    "title": "gVim Portable 9.2.1434 (advanced text editor) Released",
-    "link": "https://portableapps.com/news/2026-11-30--gvim-portable-9.2.1434-released",
-    "pubDate": "Mon, 30 Nov 2026 23:56:48 +0000"
   }
 ]
