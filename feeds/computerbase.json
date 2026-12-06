@@ -1,5 +1,20 @@
 [
   {
+    "title": "MediaMonkey 2027.0.0.3534 Beta",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/mediamonkey/",
+    "pubDate": "2026-12-06T09:23:00.000Z"
+  },
+  {
+    "title": "Linux Kernel 7.3.8 (Linux)",
+    "link": "https://www.computerbase.de/downloads/betriebssysteme/linux-kernel/",
+    "pubDate": "2026-12-06T09:22:00.000Z"
+  },
+  {
+    "title": "Linux Kernel 6.18.67 (Linux)",
+    "link": "https://www.computerbase.de/downloads/betriebssysteme/linux-kernel/",
+    "pubDate": "2026-12-06T09:21:00.000Z"
+  },
+  {
     "title": "Duplicati 2.4.2.0 Beta",
     "link": "https://www.computerbase.de/downloads/sicherheit/backup/duplicati/",
     "pubDate": "2026-12-05T18:41:00.000Z"
@@ -233,20 +248,5 @@
     "title": "Wipe 2614.00",
     "link": "https://www.computerbase.de/downloads/systemtools/wipe/",
     "pubDate": "2026-12-03T15:59:00.000Z"
-  },
-  {
-    "title": "Avast Free Antivirus 26.12.11299 Beta",
-    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/avast-free-antivirus/",
-    "pubDate": "2026-12-03T15:48:00.000Z"
-  },
-  {
-    "title": "Opera GX 141.0.6089.56 Early Access",
-    "link": "https://www.computerbase.de/downloads/browser/opera-gx/",
-    "pubDate": "2026-12-03T15:46:00.000Z"
-  },
-  {
-    "title": "YUMI exFAT 1.0.4.3",
-    "link": "https://www.computerbase.de/downloads/systemtools/festplatten/yumi/",
-    "pubDate": "2026-12-03T15:46:00.000Z"
   }
 ]
