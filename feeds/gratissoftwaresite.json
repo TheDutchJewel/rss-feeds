@@ -1,5 +1,30 @@
 [
     {
+        "title": "TeamViewer 15.84.7",
+        "link": "https://www.gratissoftwaresite.nl/downloads/teamviewer-werktuigen-hulp-op-afstand-remote-desktop",
+        "pubDate": "7 december 2026"
+    },
+    {
+        "title": "balena Etcher 2.1.12",
+        "link": "https://www.gratissoftwaresite.nl/downloads/etcher-opstartbare-usb-sd-maken-os-installeren",
+        "pubDate": "7 december 2026"
+    },
+    {
+        "title": "RustDesk 1.5.4",
+        "link": "https://www.gratissoftwaresite.nl/downloads/rustdesk-pc-hulp-op-afstand-remote-desktop",
+        "pubDate": "7 december 2026"
+    },
+    {
+        "title": "PeaZip 11.5.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/peazip-compressie-encryptie",
+        "pubDate": "7 december 2026"
+    },
+    {
+        "title": "Waterfox 6.7.10",
+        "link": "https://www.gratissoftwaresite.nl/downloads/waterfox-web-browser",
+        "pubDate": "7 december 2026"
+    },
+    {
         "title": "KillerPDF 1.9.9",
         "link": "https://www.gratissoftwaresite.nl/downloads/killerpdf-bewerken-pdf",
         "pubDate": "7 december 2026"
@@ -23,11 +48,6 @@
         "title": "PhotoCraft 0.24.2",
         "link": "https://www.gratissoftwaresite.nl/downloads/photocraft-fotobewerking",
         "pubDate": "7 december 2026"
-    },
-    {
-        "title": "Waterfox 6.7.10",
-        "link": "https://www.gratissoftwaresite.nl/downloads/waterfox-web-browser",
-        "pubDate": "6 december 2026"
     },
     {
         "title": "Patch My PC Home Updater 5.4.6.0",
@@ -87,11 +107,6 @@
     {
         "title": "draw.io 32.8.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/draw.io-diagrammen-flowcharts-mindmaps-organigrammen",
-        "pubDate": "3 december 2026"
-    },
-    {
-        "title": "TeamViewer 15.84.6",
-        "link": "https://www.gratissoftwaresite.nl/downloads/teamviewer-werktuigen-hulp-op-afstand-remote-desktop",
         "pubDate": "3 december 2026"
     },
     {
@@ -435,11 +450,6 @@
         "pubDate": "13 november 2026"
     },
     {
-        "title": "RustDesk 1.5.3",
-        "link": "https://www.gratissoftwaresite.nl/downloads/rustdesk-pc-hulp-op-afstand-remote-desktop",
-        "pubDate": "13 november 2026"
-    },
-    {
         "title": "LibreOffice 26.8.3",
         "link": "https://www.gratissoftwaresite.nl/downloads/libreoffice-kantoorpakket-writer-calc-impress-draw-math",
         "pubDate": "12 november 2026"
@@ -477,16 +487,6 @@
     {
         "title": "O&O ShutUp10 3.7.1143",
         "link": "https://www.gratissoftwaresite.nl/downloads/oo-shutup10-privacy-extra-beveiliging-phone-home",
-        "pubDate": "11 november 2026"
-    },
-    {
-        "title": "Paint.NET 5.2.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/PaintNET-fotobewerking-afbeelding",
-        "pubDate": "11 november 2026"
-    },
-    {
-        "title": "Aldfaer 12.1",
-        "link": "https://www.gratissoftwaresite.nl/downloads/aldfaer-stamboomonderzoek-genealogie-hobby",
         "pubDate": "11 november 2026"
     }
 ]

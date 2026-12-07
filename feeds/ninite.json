@@ -1,5 +1,40 @@
 [
   {
+    "title": "RustDesk updated to 1.5.4.",
+    "link": "https://ninite.com/rustdesk/",
+    "pubDate": "Mon, 07 Dec 2026 22:05:04 -0000"
+  },
+  {
+    "title": "Slack updated to 4.53.304.",
+    "link": "https://ninite.com/slack/",
+    "pubDate": "Mon, 07 Dec 2026 20:50:47 -0000"
+  },
+  {
+    "title": "Malwarebytes updated to 5.8.2.430.",
+    "link": "https://ninite.com/malwarebytes/",
+    "pubDate": "Mon, 07 Dec 2026 19:06:47 -0000"
+  },
+  {
+    "title": "Microsoft Copilot updated to 158.0.4370.61.",
+    "link": "https://ninite.com/microsoftcopilot/",
+    "pubDate": "Mon, 07 Dec 2026 16:37:33 -0000"
+  },
+  {
+    "title": "Grammarly updated to 1.2.322.2021.",
+    "link": "https://ninite.com/grammarly/",
+    "pubDate": "Mon, 07 Dec 2026 12:47:42 -0000"
+  },
+  {
+    "title": "Opera Chromium updated to 142.0.6098.9.",
+    "link": "https://ninite.com/operaChromium/",
+    "pubDate": "Mon, 07 Dec 2026 11:23:41 -0000"
+  },
+  {
+    "title": "TeamViewer 15 updated to 15.84.7.",
+    "link": "https://ninite.com/teamviewer15/",
+    "pubDate": "Mon, 07 Dec 2026 09:44:27 -0000"
+  },
+  {
     "title": "balenaEtcher updated to 2.1.9.",
     "link": "https://ninite.com/balenaetcher/",
     "pubDate": "Sat, 05 Dec 2026 21:17:27 -0000"
@@ -183,45 +218,5 @@
     "title": "WhatsApp updated to 2.2647.101.",
     "link": "https://ninite.com/whatsapp/",
     "pubDate": "Wed, 02 Dec 2026 13:17:49 -0000"
-  },
-  {
-    "title": "Visual Studio Code updated to 1.149.0.",
-    "link": "https://ninite.com/vscode/",
-    "pubDate": "Wed, 02 Dec 2026 12:13:21 -0000"
-  },
-  {
-    "title": "Grammarly updated to 1.2.321.2020.",
-    "link": "https://ninite.com/grammarly/",
-    "pubDate": "Wed, 02 Dec 2026 12:02:21 -0000"
-  },
-  {
-    "title": "Vivaldi updated to 8.3.4191.52.",
-    "link": "https://ninite.com/vivaldi/",
-    "pubDate": "Wed, 02 Dec 2026 10:21:56 -0000"
-  },
-  {
-    "title": "NVDA updated to 2026.3.2.",
-    "link": "https://ninite.com/nvda/",
-    "pubDate": "Wed, 02 Dec 2026 07:01:23 -0000"
-  },
-  {
-    "title": "Cursor updated to 3.32.25.",
-    "link": "https://ninite.com/cursor/",
-    "pubDate": "Wed, 02 Dec 2026 03:29:51 -0000"
-  },
-  {
-    "title": "Foxit Reader updated to 2026.2.2.39862.",
-    "link": "https://ninite.com/foxit/",
-    "pubDate": "Tue, 01 Dec 2026 23:40:54 -0000"
-  },
-  {
-    "title": "PowerToys updated to 0.102.3290.0.",
-    "link": "https://ninite.com/powertoys/",
-    "pubDate": "Tue, 01 Dec 2026 22:13:34 -0000"
-  },
-  {
-    "title": "Revo updated to 2.7.5.",
-    "link": "https://ninite.com/revo/",
-    "pubDate": "Tue, 01 Dec 2026 22:02:49 -0000"
   }
 ]
