@@ -1,5 +1,20 @@
 [
   {
+    "title": "AIDA64 v8.50.8609 Beta",
+    "link": "https://www.computerbase.de/downloads/systemtools/aida64/",
+    "pubDate": "2026-12-07T05:24:00.000Z"
+  },
+  {
+    "title": "Files 4.4",
+    "link": "https://www.computerbase.de/downloads/office/dateimanager/files/",
+    "pubDate": "2026-12-07T05:21:00.000Z"
+  },
+  {
+    "title": "RustDesk 1.5.4",
+    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/rustdesk/",
+    "pubDate": "2026-12-07T05:16:00.000Z"
+  },
+  {
     "title": "MediaMonkey 2027.0.0.3534 Beta",
     "link": "https://www.computerbase.de/downloads/audio-und-video/mediamonkey/",
     "pubDate": "2026-12-06T09:23:00.000Z"
@@ -120,11 +135,6 @@
     "pubDate": "2026-12-04T17:14:00.000Z"
   },
   {
-    "title": "AIDA64 v8.50.8607 Beta",
-    "link": "https://www.computerbase.de/downloads/systemtools/aida64/",
-    "pubDate": "2026-12-04T17:13:00.000Z"
-  },
-  {
     "title": "WhatsApp 2.26.48.23 (macOS)",
     "link": "https://www.computerbase.de/downloads/kommunikation/whatsapp/",
     "pubDate": "2026-12-04T17:12:00.000Z"
@@ -238,15 +248,5 @@
     "title": "Google Chrome 158.0.8127.107/.108",
     "link": "https://www.computerbase.de/downloads/browser/google-chrome/",
     "pubDate": "2026-12-03T16:11:00.000Z"
-  },
-  {
-    "title": "Malwarebytes 5.8.2.43",
-    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/malwarebytes/",
-    "pubDate": "2026-12-03T16:03:00.000Z"
-  },
-  {
-    "title": "Wipe 2614.00",
-    "link": "https://www.computerbase.de/downloads/systemtools/wipe/",
-    "pubDate": "2026-12-03T15:59:00.000Z"
   }
 ]

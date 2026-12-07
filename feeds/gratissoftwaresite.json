@@ -1,5 +1,30 @@
 [
     {
+        "title": "KillerPDF 1.9.9",
+        "link": "https://www.gratissoftwaresite.nl/downloads/killerpdf-bewerken-pdf",
+        "pubDate": "7 december 2026"
+    },
+    {
+        "title": "Obsidian 1.16.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/obsidian-notities-aantekeningen-maken",
+        "pubDate": "7 december 2026"
+    },
+    {
+        "title": "Google Earth 7.3.7.1463",
+        "link": "https://www.gratissoftwaresite.nl/downloads/google-earth-satellietbeelden-bekijken-maps-sea-space",
+        "pubDate": "7 december 2026"
+    },
+    {
+        "title": "SRWare Iron 159.0.8350.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/srware-iron-internet-web-browser-privacy",
+        "pubDate": "7 december 2026"
+    },
+    {
+        "title": "PhotoCraft 0.24.2",
+        "link": "https://www.gratissoftwaresite.nl/downloads/photocraft-fotobewerking",
+        "pubDate": "7 december 2026"
+    },
+    {
         "title": "Waterfox 6.7.10",
         "link": "https://www.gratissoftwaresite.nl/downloads/waterfox-web-browser",
         "pubDate": "6 december 2026"
@@ -160,11 +185,6 @@
         "pubDate": "1 december 2026"
     },
     {
-        "title": "PhotoCraft 0.23.1",
-        "link": "https://www.gratissoftwaresite.nl/downloads/photocraft-fotobewerking",
-        "pubDate": "30 november 2026"
-    },
-    {
         "title": "Zen Browser 1.25b",
         "link": "https://www.gratissoftwaresite.nl/downloads/zen-browser-web-internet",
         "pubDate": "30 november 2026"
@@ -193,11 +213,6 @@
         "title": "Super Productivity 20.2.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/super-productivity-taken-plannen-workflow-projectbeheer",
         "pubDate": "29 november 2026"
-    },
-    {
-        "title": "KillerPDF 1.9.8",
-        "link": "https://www.gratissoftwaresite.nl/downloads/killerpdf-bewerken-pdf",
-        "pubDate": "28 november 2026"
     },
     {
         "title": "PrivaZer 5.0.1",
@@ -420,11 +435,6 @@
         "pubDate": "13 november 2026"
     },
     {
-        "title": "Obsidian 1.15.1",
-        "link": "https://www.gratissoftwaresite.nl/downloads/obsidian-notities-aantekeningen-maken",
-        "pubDate": "13 november 2026"
-    },
-    {
         "title": "RustDesk 1.5.3",
         "link": "https://www.gratissoftwaresite.nl/downloads/rustdesk-pc-hulp-op-afstand-remote-desktop",
         "pubDate": "13 november 2026"
@@ -478,15 +488,5 @@
         "title": "Aldfaer 12.1",
         "link": "https://www.gratissoftwaresite.nl/downloads/aldfaer-stamboomonderzoek-genealogie-hobby",
         "pubDate": "11 november 2026"
-    },
-    {
-        "title": "XnView MP 1.12.3 & Cl...",
-        "link": "https://www.gratissoftwaresite.nl/downloads/xnview-fotobewerking-beeld",
-        "pubDate": "10 november 2026"
-    },
-    {
-        "title": "Linux Lite 8.2",
-        "link": "https://www.gratissoftwaresite.nl/downloads/besturingssysteem-os-linux-lite",
-        "pubDate": "9 november 2026"
     }
 ]

@@ -1,5 +1,30 @@
 [
   {
+    "title": "Whalebird Portable 6.3.1 (Mastodon, Pleroma, and Misskey social media client) Released",
+    "link": "https://portableapps.com/news/2026-12-07--whalebird-portable-6.3.1-released",
+    "pubDate": "Mon, 07 Dec 2026 05:28:45 +0000"
+  },
+  {
+    "title": "Telegram Desktop Portable 7.5.1 (secure instant messaging) Released",
+    "link": "https://portableapps.com/news/2026-12-06--telegram-desktop-portable-7.5.1-released",
+    "pubDate": "Mon, 07 Dec 2026 04:00:49 +0000"
+  },
+  {
+    "title": "Supermium Portable 150.0.7871.289 R3.50 (web browser with legacy support) Released",
+    "link": "https://portableapps.com/news/2026-12-06--supermium-portable-150.0.7871.289_R3.50-released",
+    "pubDate": "Mon, 07 Dec 2026 03:59:24 +0000"
+  },
+  {
+    "title": "RSS Guard Portable 5.3.0 (RSS/ATOM feed reader) Released",
+    "link": "https://portableapps.com/news/2026-12-06--rss-guard-portable-5.3.0-released",
+    "pubDate": "Mon, 07 Dec 2026 03:55:53 +0000"
+  },
+  {
+    "title": "MicroSIP Portable 3.23.6 (lightweight SIP softphone) Released",
+    "link": "https://portableapps.com/news/2026-12-06--microsip-portable-3.23.6-released",
+    "pubDate": "Mon, 07 Dec 2026 03:39:02 +0000"
+  },
+  {
     "title": "Bitcoin Core Portable 32.1 (cryptocurrency) Released",
     "link": "https://portableapps.com/news/2026-12-06--bitcoin-portable-32.1-released",
     "pubDate": "Sun, 06 Dec 2026 21:43:10 +0000"
@@ -48,30 +73,5 @@
     "title": "PortableApps.com Installer 3.9.26 (portable app packaging) Released",
     "link": "https://portableapps.com/news/2026-12-03--portableapps.com-installer-3.9.26-released",
     "pubDate": "Fri, 04 Dec 2026 04:07:54 +0000"
-  },
-  {
-    "title": "Mozilla Firefox, Portable Edition Stable 161.0.1 (web browser) Released",
-    "link": "https://portableapps.com/news/2026-12-03--firefox-portable-161.0.1-released",
-    "pubDate": "Fri, 04 Dec 2026 03:49:45 +0000"
-  },
-  {
-    "title": "balenaEtcher Portable 2.1.9 (Flash OS images to SD cards & USB drives) Released",
-    "link": "https://portableapps.com/news/2026-12-03--balenaetcher-portable-2.1.9-released",
-    "pubDate": "Thu, 03 Dec 2026 20:04:22 +0000"
-  },
-  {
-    "title": "Balabolka Portable 2.15.0.924 (text-to-speech on demand) Released",
-    "link": "https://portableapps.com/news/2026-12-03--balabolka-portable-2.15.0.924-released",
-    "pubDate": "Thu, 03 Dec 2026 20:02:38 +0000"
-  },
-  {
-    "title": "FileVoyager Portable 26.9.6.0 (full-featured file manager) Released",
-    "link": "https://portableapps.com/news/2026-12-01--filevoyager-portable-26.9.6.0-released",
-    "pubDate": "Tue, 01 Dec 2026 19:23:45 +0000"
-  },
-  {
-    "title": "Audacious Portable 4.6.2 (music player and library) Released",
-    "link": "https://portableapps.com/news/2026-11-30--audacious-portable-4.6.2-released",
-    "pubDate": "Tue, 01 Dec 2026 05:52:30 +0000"
   }
 ]

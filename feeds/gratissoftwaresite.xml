@@ -5,6 +5,36 @@
     <link>https://www.gratissoftwaresite.nl/downloads/nieuwe-updates</link>
     <description>Nieuwste software-updates van GratisSoftwareSite</description>
     <item>
+      <title>KillerPDF 1.9.9</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/killerpdf-bewerken-pdf</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/killerpdf-bewerken-pdf</guid>
+      <pubDate>7 december 2026</pubDate>
+    </item>
+    <item>
+      <title>Obsidian 1.16.0</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/obsidian-notities-aantekeningen-maken</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/obsidian-notities-aantekeningen-maken</guid>
+      <pubDate>7 december 2026</pubDate>
+    </item>
+    <item>
+      <title>Google Earth 7.3.7.1463</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/google-earth-satellietbeelden-bekijken-maps-sea-space</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/google-earth-satellietbeelden-bekijken-maps-sea-space</guid>
+      <pubDate>7 december 2026</pubDate>
+    </item>
+    <item>
+      <title>SRWare Iron 159.0.8350.0</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/srware-iron-internet-web-browser-privacy</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/srware-iron-internet-web-browser-privacy</guid>
+      <pubDate>7 december 2026</pubDate>
+    </item>
+    <item>
+      <title>PhotoCraft 0.24.2</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/photocraft-fotobewerking</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/photocraft-fotobewerking</guid>
+      <pubDate>7 december 2026</pubDate>
+    </item>
+    <item>
       <title>Waterfox 6.7.10</title>
       <link>https://www.gratissoftwaresite.nl/downloads/waterfox-web-browser</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/waterfox-web-browser</guid>
@@ -197,12 +227,6 @@
       <pubDate>1 december 2026</pubDate>
     </item>
     <item>
-      <title>PhotoCraft 0.23.1</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/photocraft-fotobewerking</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/photocraft-fotobewerking</guid>
-      <pubDate>30 november 2026</pubDate>
-    </item>
-    <item>
       <title>Zen Browser 1.25b</title>
       <link>https://www.gratissoftwaresite.nl/downloads/zen-browser-web-internet</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/zen-browser-web-internet</guid>
@@ -237,12 +261,6 @@
       <link>https://www.gratissoftwaresite.nl/downloads/super-productivity-taken-plannen-workflow-projectbeheer</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/super-productivity-taken-plannen-workflow-projectbeheer</guid>
       <pubDate>29 november 2026</pubDate>
-    </item>
-    <item>
-      <title>KillerPDF 1.9.8</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/killerpdf-bewerken-pdf</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/killerpdf-bewerken-pdf</guid>
-      <pubDate>28 november 2026</pubDate>
     </item>
     <item>
       <title>PrivaZer 5.0.1</title>
@@ -509,12 +527,6 @@
       <pubDate>13 november 2026</pubDate>
     </item>
     <item>
-      <title>Obsidian 1.15.1</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/obsidian-notities-aantekeningen-maken</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/obsidian-notities-aantekeningen-maken</guid>
-      <pubDate>13 november 2026</pubDate>
-    </item>
-    <item>
       <title>RustDesk 1.5.3</title>
       <link>https://www.gratissoftwaresite.nl/downloads/rustdesk-pc-hulp-op-afstand-remote-desktop</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/rustdesk-pc-hulp-op-afstand-remote-desktop</guid>
@@ -579,18 +591,6 @@
       <link>https://www.gratissoftwaresite.nl/downloads/aldfaer-stamboomonderzoek-genealogie-hobby</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/aldfaer-stamboomonderzoek-genealogie-hobby</guid>
       <pubDate>11 november 2026</pubDate>
-    </item>
-    <item>
-      <title>XnView MP 1.12.3  Cl...</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/xnview-fotobewerking-beeld</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/xnview-fotobewerking-beeld</guid>
-      <pubDate>10 november 2026</pubDate>
-    </item>
-    <item>
-      <title>Linux Lite 8.2</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/besturingssysteem-os-linux-lite</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/besturingssysteem-os-linux-lite</guid>
-      <pubDate>9 november 2026</pubDate>
     </item>
   </channel>
 </rss>
