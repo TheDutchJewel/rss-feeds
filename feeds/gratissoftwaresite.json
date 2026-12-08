@@ -1,5 +1,30 @@
 [
     {
+        "title": "Firefox 162.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/firefox-internet-web-browser",
+        "pubDate": "8 december 2026"
+    },
+    {
+        "title": "PhotoCraft 0.24.3",
+        "link": "https://www.gratissoftwaresite.nl/downloads/photocraft-fotobewerking",
+        "pubDate": "8 december 2026"
+    },
+    {
+        "title": "OpenShot Video Editor 4.3.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/openshot-video-editor-videobewerking-video-dvd-uploaden",
+        "pubDate": "8 december 2026"
+    },
+    {
+        "title": "Wise Registry Cleaner Free 12.0.2",
+        "link": "https://www.gratissoftwaresite.nl/downloads/wise-registry-cleaner-free-register-opschonen-defragmenteren",
+        "pubDate": "8 december 2026"
+    },
+    {
+        "title": "Brave 1.100.62",
+        "link": "https://www.gratissoftwaresite.nl/downloads/brave-web-browser-internet-privacy-beveiliging-schilden-trackers-ads",
+        "pubDate": "8 december 2026"
+    },
+    {
         "title": "TeamViewer 15.84.7",
         "link": "https://www.gratissoftwaresite.nl/downloads/teamviewer-werktuigen-hulp-op-afstand-remote-desktop",
         "pubDate": "7 december 2026"
@@ -42,11 +67,6 @@
     {
         "title": "SRWare Iron 159.0.8350.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/srware-iron-internet-web-browser-privacy",
-        "pubDate": "7 december 2026"
-    },
-    {
-        "title": "PhotoCraft 0.24.2",
-        "link": "https://www.gratissoftwaresite.nl/downloads/photocraft-fotobewerking",
         "pubDate": "7 december 2026"
     },
     {
@@ -123,11 +143,6 @@
         "title": "Malwarebytes 5.8.2",
         "link": "https://www.gratissoftwaresite.nl/downloads/malwarebytes-anti-malware-anti-spyware-virussen",
         "pubDate": "3 december 2026"
-    },
-    {
-        "title": "Firefox 161.0.1",
-        "link": "https://www.gratissoftwaresite.nl/downloads/firefox-internet-web-browser",
-        "pubDate": "2 december 2026"
     },
     {
         "title": "Microsoft PC Manager 3.23.4",
@@ -242,11 +257,6 @@
     {
         "title": "PDF24 Creator 11.36.1",
         "link": "https://www.gratissoftwaresite.nl/downloads/pdf24-creator-tools-pdf-werktuigen-bewerken",
-        "pubDate": "27 november 2026"
-    },
-    {
-        "title": "Brave 1.100.59",
-        "link": "https://www.gratissoftwaresite.nl/downloads/brave-web-browser-internet-privacy-beveiliging-schilden-trackers-ads",
         "pubDate": "27 november 2026"
     },
     {
@@ -478,15 +488,5 @@
         "title": "Avast Free Antivirus 26.11",
         "link": "https://www.gratissoftwaresite.nl/downloads/avast-free-anti-virus-virusscanner",
         "pubDate": "12 november 2026"
-    },
-    {
-        "title": "O&O AppBuster 3.1.1029",
-        "link": "https://www.gratissoftwaresite.nl/downloads/o-o-appbuster-software-verwijderen-deinstalleren",
-        "pubDate": "11 november 2026"
-    },
-    {
-        "title": "O&O ShutUp10 3.7.1143",
-        "link": "https://www.gratissoftwaresite.nl/downloads/oo-shutup10-privacy-extra-beveiliging-phone-home",
-        "pubDate": "11 november 2026"
     }
 ]

@@ -1,5 +1,60 @@
 [
   {
+    "title": "Thunderbird updated to 162.0.",
+    "link": "https://ninite.com/thunderbird/",
+    "pubDate": "Tue, 08 Dec 2026 18:55:11 -0000"
+  },
+  {
+    "title": "Visual Studio Code updated to 1.149.1.",
+    "link": "https://ninite.com/vscode/",
+    "pubDate": "Tue, 08 Dec 2026 18:30:13 -0000"
+  },
+  {
+    "title": "Windows App updated to 2.0.1750.",
+    "link": "https://ninite.com/windowsapp/",
+    "pubDate": "Tue, 08 Dec 2026 18:14:33 -0000"
+  },
+  {
+    "title": "Python arm64 3 updated to 3.15.3.",
+    "link": "https://ninite.com/pythona3/",
+    "pubDate": "Tue, 08 Dec 2026 17:13:03 -0000"
+  },
+  {
+    "title": "Python x64 3 updated to 3.15.3.",
+    "link": "https://ninite.com/pythonx3/",
+    "pubDate": "Tue, 08 Dec 2026 17:12:39 -0000"
+  },
+  {
+    "title": "UltiMaker Cura updated to 5.14.1.",
+    "link": "https://ninite.com/ultimakercura/",
+    "pubDate": "Tue, 08 Dec 2026 17:12:22 -0000"
+  },
+  {
+    "title": "Python 3 updated to 3.15.3.",
+    "link": "https://ninite.com/python3/",
+    "pubDate": "Tue, 08 Dec 2026 17:12:14 -0000"
+  },
+  {
+    "title": "Evernote updated to 11.46.5.",
+    "link": "https://ninite.com/evernote/",
+    "pubDate": "Tue, 08 Dec 2026 14:38:25 -0000"
+  },
+  {
+    "title": "Firefox updated to 162.0.",
+    "link": "https://ninite.com/firefox/",
+    "pubDate": "Tue, 08 Dec 2026 14:00:26 -0000"
+  },
+  {
+    "title": "Bambu Studio updated to 2.9.2.65.",
+    "link": "https://ninite.com/bambustudio/",
+    "pubDate": "Tue, 08 Dec 2026 12:52:39 -0000"
+  },
+  {
+    "title": "Cursor updated to 3.33.34.",
+    "link": "https://ninite.com/cursor/",
+    "pubDate": "Tue, 08 Dec 2026 12:52:11 -0000"
+  },
+  {
     "title": "RustDesk updated to 1.5.4.",
     "link": "https://ninite.com/rustdesk/",
     "pubDate": "Mon, 07 Dec 2026 22:05:04 -0000"
@@ -183,35 +238,5 @@
     "title": "ChatGPT updated to 26.1123.13983.",
     "link": "https://ninite.com/chatgpt/",
     "pubDate": "Thu, 03 Dec 2026 06:43:43 -0000"
-  },
-  {
-    "title": "Claude updated to 18.19841.1.",
-    "link": "https://ninite.com/claude/",
-    "pubDate": "Wed, 02 Dec 2026 19:34:26 -0000"
-  },
-  {
-    "title": "ChatGPT updated to 26.1123.12889.",
-    "link": "https://ninite.com/chatgpt/",
-    "pubDate": "Wed, 02 Dec 2026 18:58:36 -0000"
-  },
-  {
-    "title": "Brave updated to 1.100.62.",
-    "link": "https://ninite.com/brave/",
-    "pubDate": "Wed, 02 Dec 2026 18:35:27 -0000"
-  },
-  {
-    "title": "TeamViewer 15 updated to 15.84.6.",
-    "link": "https://ninite.com/teamviewer15/",
-    "pubDate": "Wed, 02 Dec 2026 17:25:28 -0000"
-  },
-  {
-    "title": "1Password updated to 8.12.48.",
-    "link": "https://ninite.com/1password/",
-    "pubDate": "Wed, 02 Dec 2026 14:36:34 -0000"
-  },
-  {
-    "title": "Firefox updated to 161.0.1.",
-    "link": "https://ninite.com/firefox/",
-    "pubDate": "Wed, 02 Dec 2026 14:28:22 -0000"
   }
 ]

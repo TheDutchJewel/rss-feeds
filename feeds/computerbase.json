@@ -1,5 +1,170 @@
 [
   {
+    "title": "Windows 11 Kumulatives Update 26H1 (Build 28000.3779) KB5135564 (Win 11)",
+    "link": "https://www.computerbase.de/downloads/betriebssysteme/windows-11-kumulatives-update/",
+    "pubDate": "2026-12-08T19:59:00.000Z"
+  },
+  {
+    "title": "Windows 10 Kumulatives Update 21H2/22H2 (Build 19045.7940) KB5134642 (Win 10)",
+    "link": "https://www.computerbase.de/downloads/betriebssysteme/windows-10-kumulatives-update/",
+    "pubDate": "2026-12-08T19:50:00.000Z"
+  },
+  {
+    "title": "Windows 10 Kumulatives Update 1809 (Build 17763.9623) KB5134640 (Win 10)",
+    "link": "https://www.computerbase.de/downloads/betriebssysteme/windows-10-kumulatives-update/",
+    "pubDate": "2026-12-08T19:49:00.000Z"
+  },
+  {
+    "title": "Windows 10 Kumulatives Update 1607 (Build 14393.9782) KB5134786 (Win 10)",
+    "link": "https://www.computerbase.de/downloads/betriebssysteme/windows-10-kumulatives-update/",
+    "pubDate": "2026-12-08T19:48:00.000Z"
+  },
+  {
+    "title": "Dropbox 282.4.9012",
+    "link": "https://www.computerbase.de/downloads/office/dateimanager/dropbox/",
+    "pubDate": "2026-12-08T19:45:00.000Z"
+  },
+  {
+    "title": "Dropbox 283.3.6184 Beta",
+    "link": "https://www.computerbase.de/downloads/office/dateimanager/dropbox/",
+    "pubDate": "2026-12-08T19:44:00.000Z"
+  },
+  {
+    "title": "Microsoft Teams 26304.1215.5447.8183",
+    "link": "https://www.computerbase.de/downloads/kommunikation/microsoft-teams/",
+    "pubDate": "2026-12-08T19:43:00.000Z"
+  },
+  {
+    "title": "Hotspot Shield 12.19.1",
+    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/hotspot-shield/",
+    "pubDate": "2026-12-08T19:41:00.000Z"
+  },
+  {
+    "title": "EA-App 13.841.1.6343",
+    "link": "https://www.computerbase.de/downloads/games/ea-app/",
+    "pubDate": "2026-12-08T19:41:00.000Z"
+  },
+  {
+    "title": "Rockstar Games Launcher 1.0.111.3191",
+    "link": "https://www.computerbase.de/downloads/games/rockstar-games-launcher/",
+    "pubDate": "2026-12-08T19:37:00.000Z"
+  },
+  {
+    "title": "Epic Games Launcher 0.131.0 Preview",
+    "link": "https://www.computerbase.de/downloads/games/epic-games-launcher/",
+    "pubDate": "2026-12-08T19:36:00.000Z"
+  },
+  {
+    "title": "Microsoft Windows-Tool zum Entfernen bösartiger Software 5.148",
+    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/microsoft-anti-viren-tool/",
+    "pubDate": "2026-12-08T19:36:00.000Z"
+  },
+  {
+    "title": "The Bat! 12.4.2",
+    "link": "https://www.computerbase.de/downloads/kommunikation/the-bat/",
+    "pubDate": "2026-12-08T19:34:00.000Z"
+  },
+  {
+    "title": "Visual Studio Code (VS Code) 1.149.1",
+    "link": "https://www.computerbase.de/downloads/office/editoren/visual-studio-code/",
+    "pubDate": "2026-12-08T19:33:00.000Z"
+  },
+  {
+    "title": "The Bat! Voyager 12.4.2",
+    "link": "https://www.computerbase.de/downloads/kommunikation/the-bat/",
+    "pubDate": "2026-12-08T19:33:00.000Z"
+  },
+  {
+    "title": "Mozilla Thunderbird 162.0",
+    "link": "https://www.computerbase.de/downloads/kommunikation/mozilla-thunderbird/",
+    "pubDate": "2026-12-08T19:32:00.000Z"
+  },
+  {
+    "title": "Trellix Stinger 26.12.50.1",
+    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/mcafee-labs-stinger/",
+    "pubDate": "2026-12-08T19:32:00.000Z"
+  },
+  {
+    "title": "Mozilla Thunderbird 153.9.0esr",
+    "link": "https://www.computerbase.de/downloads/kommunikation/mozilla-thunderbird/",
+    "pubDate": "2026-12-08T19:31:00.000Z"
+  },
+  {
+    "title": "FileZilla Server 1.13.1",
+    "link": "https://www.computerbase.de/downloads/office/dateitransfer/filezilla-server/",
+    "pubDate": "2026-12-08T16:16:00.000Z"
+  },
+  {
+    "title": "Eclipse SDK 4.42",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/eclipse-sdk/",
+    "pubDate": "2026-12-08T16:12:00.000Z"
+  },
+  {
+    "title": "Blender 5.3.1",
+    "link": "https://www.computerbase.de/downloads/foto-und-grafik/blender/",
+    "pubDate": "2026-12-08T16:10:00.000Z"
+  },
+  {
+    "title": "mIRC 7.86.1386 Beta",
+    "link": "https://www.computerbase.de/downloads/kommunikation/mirc/",
+    "pubDate": "2026-12-08T16:08:00.000Z"
+  },
+  {
+    "title": "eM Client 11.0.1841.0",
+    "link": "https://www.computerbase.de/downloads/kommunikation/em-client/",
+    "pubDate": "2026-12-08T16:05:00.000Z"
+  },
+  {
+    "title": "Evernote 11.46.5",
+    "link": "https://www.computerbase.de/downloads/office/evernote/",
+    "pubDate": "2026-12-08T16:04:00.000Z"
+  },
+  {
+    "title": "AIMP 6.00 Build 3100 RC 2",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/aimp/",
+    "pubDate": "2026-12-08T16:02:00.000Z"
+  },
+  {
+    "title": "Syncthing 2.2.0",
+    "link": "https://www.computerbase.de/downloads/office/dateimanager/syncthing/",
+    "pubDate": "2026-12-08T16:01:00.000Z"
+  },
+  {
+    "title": "Mozilla Firefox 162.0",
+    "link": "https://www.computerbase.de/downloads/browser/mozilla-firefox/",
+    "pubDate": "2026-12-08T16:00:00.000Z"
+  },
+  {
+    "title": "Mozilla Firefox 153.9.0 ESR",
+    "link": "https://www.computerbase.de/downloads/browser/mozilla-firefox/",
+    "pubDate": "2026-12-08T15:59:00.000Z"
+  },
+  {
+    "title": "Mozilla Firefox 115.47.0 ESR",
+    "link": "https://www.computerbase.de/downloads/browser/mozilla-firefox/",
+    "pubDate": "2026-12-08T15:58:00.000Z"
+  },
+  {
+    "title": "AIDA64 v8.50.8612 Beta",
+    "link": "https://www.computerbase.de/downloads/systemtools/aida64/",
+    "pubDate": "2026-12-08T15:57:00.000Z"
+  },
+  {
+    "title": "Betterbird 153.9.0esr-bb15",
+    "link": "https://www.computerbase.de/downloads/kommunikation/betterbird/",
+    "pubDate": "2026-12-08T15:54:00.000Z"
+  },
+  {
+    "title": "Python 3.15.3",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/python/",
+    "pubDate": "2026-12-08T15:52:00.000Z"
+  },
+  {
+    "title": "Python 3.14.11",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/python/",
+    "pubDate": "2026-12-08T15:51:00.000Z"
+  },
+  {
     "title": "Intel Wireless Wi-Fi-Treiber 24.90.0",
     "link": "https://www.computerbase.de/downloads/treiber/netzwerk/intel-wireless-wi-fi-treiber/",
     "pubDate": "2026-12-08T05:49:00.000Z"
@@ -65,11 +230,6 @@
     "pubDate": "2026-12-07T18:01:00.000Z"
   },
   {
-    "title": "Epic Games Launcher 0.130.0 Preview",
-    "link": "https://www.computerbase.de/downloads/games/epic-games-launcher/",
-    "pubDate": "2026-12-07T18:00:00.000Z"
-  },
-  {
     "title": "WS_FTP Professional 13.0.2",
     "link": "https://www.computerbase.de/downloads/office/dateitransfer/ws-ftp-professional/",
     "pubDate": "2026-12-07T16:01:00.000Z"
@@ -88,165 +248,5 @@
     "title": "TeamViewer 15.84.7",
     "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/teamviewer/",
     "pubDate": "2026-12-07T15:58:00.000Z"
-  },
-  {
-    "title": "Seafile Drive Client 3.0.28",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/seafile/",
-    "pubDate": "2026-12-07T15:58:00.000Z"
-  },
-  {
-    "title": "TeamViewer QuickSupport 15.84.7",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/teamviewer/",
-    "pubDate": "2026-12-07T15:57:00.000Z"
-  },
-  {
-    "title": "TeamViewer Host 15.84.7",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/teamviewer/",
-    "pubDate": "2026-12-07T15:56:00.000Z"
-  },
-  {
-    "title": "ProtonVPN 4.21.0 (Linux)",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/protonvpn/",
-    "pubDate": "2026-12-07T15:55:00.000Z"
-  },
-  {
-    "title": "SmartFTP 10.0 Build 3337",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/smartftp/",
-    "pubDate": "2026-12-07T15:54:00.000Z"
-  },
-  {
-    "title": "Free Download Manager 6.37.0 Build 7199",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/free-download-manager/",
-    "pubDate": "2026-12-07T15:53:00.000Z"
-  },
-  {
-    "title": "Bitdefender Antivirus Free 27.0.66.378",
-    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/bitdefender-antivirus/",
-    "pubDate": "2026-12-07T15:52:00.000Z"
-  },
-  {
-    "title": "balenaEtcher 2.1.12",
-    "link": "https://www.computerbase.de/downloads/systemtools/festplatten/balenaetcher/",
-    "pubDate": "2026-12-07T15:48:00.000Z"
-  },
-  {
-    "title": "eDocPrintPro 5.9.3",
-    "link": "https://www.computerbase.de/downloads/office/pdf/edocprintpro/",
-    "pubDate": "2026-12-07T15:47:00.000Z"
-  },
-  {
-    "title": "AIDA64 v8.50.8609 Beta",
-    "link": "https://www.computerbase.de/downloads/systemtools/aida64/",
-    "pubDate": "2026-12-07T05:24:00.000Z"
-  },
-  {
-    "title": "Files 4.4",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/files/",
-    "pubDate": "2026-12-07T05:21:00.000Z"
-  },
-  {
-    "title": "RustDesk 1.5.4",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/rustdesk/",
-    "pubDate": "2026-12-07T05:16:00.000Z"
-  },
-  {
-    "title": "MediaMonkey 2027.0.0.3534 Beta",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/mediamonkey/",
-    "pubDate": "2026-12-06T09:23:00.000Z"
-  },
-  {
-    "title": "Linux Kernel 7.3.8 (Linux)",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/linux-kernel/",
-    "pubDate": "2026-12-06T09:22:00.000Z"
-  },
-  {
-    "title": "Linux Kernel 6.18.67 (Linux)",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/linux-kernel/",
-    "pubDate": "2026-12-06T09:21:00.000Z"
-  },
-  {
-    "title": "Duplicati 2.4.2.0 Beta",
-    "link": "https://www.computerbase.de/downloads/sicherheit/backup/duplicati/",
-    "pubDate": "2026-12-05T18:41:00.000Z"
-  },
-  {
-    "title": "FreeBSD 15.2 RC2",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/freebsd/",
-    "pubDate": "2026-12-05T18:31:00.000Z"
-  },
-  {
-    "title": "CPU-Z 3.02.1",
-    "link": "https://www.computerbase.de/downloads/systemtools/cpu-z/",
-    "pubDate": "2026-12-05T14:17:00.000Z"
-  },
-  {
-    "title": "Iriun Webcam 2.9.10",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/iriun-webcam/",
-    "pubDate": "2026-12-05T10:51:00.000Z"
-  },
-  {
-    "title": "Google Earth Pro 7.3.7.1463",
-    "link": "https://www.computerbase.de/downloads/systemtools/google-earth-pro/",
-    "pubDate": "2026-12-05T10:50:00.000Z"
-  },
-  {
-    "title": "Microsoft OneDrive 26.213.1101.0009",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/microsoft-onedrive/",
-    "pubDate": "2026-12-05T10:47:00.000Z"
-  },
-  {
-    "title": "PicPick 7.7.1",
-    "link": "https://www.computerbase.de/downloads/foto-und-grafik/picpick/",
-    "pubDate": "2026-12-05T10:44:00.000Z"
-  },
-  {
-    "title": "Heroic Games Launcher 3.0.0 Beta 2",
-    "link": "https://www.computerbase.de/downloads/games/heroic-games-launcher/",
-    "pubDate": "2026-12-05T10:43:00.000Z"
-  },
-  {
-    "title": "mp3Tag 3.37.1 Beta 5",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/mp3tag/",
-    "pubDate": "2026-12-05T10:42:00.000Z"
-  },
-  {
-    "title": "PeaZip 11.5.0",
-    "link": "https://www.computerbase.de/downloads/office/packprogramme/peazip/",
-    "pubDate": "2026-12-05T10:40:00.000Z"
-  },
-  {
-    "title": "Nobara Linux 44 2026-12-04",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/nobara-linux/",
-    "pubDate": "2026-12-04T21:06:00.000Z"
-  },
-  {
-    "title": "Intel Arc & Xe Grafiktreiber 32.0.101.7095 WHQL",
-    "link": "https://www.computerbase.de/downloads/treiber/grafikkarten/intel-grafiktreiber/",
-    "pubDate": "2026-12-04T20:30:00.000Z"
-  },
-  {
-    "title": "OBS Studio 33.1.0 Beta 1",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/obs-studio/",
-    "pubDate": "2026-12-04T20:24:00.000Z"
-  },
-  {
-    "title": "Java SE Development Kit 29.0 Build 1 Dev",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/java-se-development-kit/",
-    "pubDate": "2026-12-04T20:19:00.000Z"
-  },
-  {
-    "title": "YUMI Py 1.1.16",
-    "link": "https://www.computerbase.de/downloads/systemtools/festplatten/yumi/",
-    "pubDate": "2026-12-04T20:17:00.000Z"
-  },
-  {
-    "title": "Multi Commander 16.6 Build 3245",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/multi-commander/",
-    "pubDate": "2026-12-04T17:20:00.000Z"
-  },
-  {
-    "title": "GitHub Desktop 3.7.2",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/github-desktop/",
-    "pubDate": "2026-12-04T17:15:00.000Z"
   }
 ]
