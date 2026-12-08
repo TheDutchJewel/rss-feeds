@@ -1,5 +1,45 @@
 [
   {
+    "title": "Intel Wireless Wi-Fi-Treiber 24.90.0",
+    "link": "https://www.computerbase.de/downloads/treiber/netzwerk/intel-wireless-wi-fi-treiber/",
+    "pubDate": "2026-12-08T05:49:00.000Z"
+  },
+  {
+    "title": "Wise Registry Cleaner 12.0.2",
+    "link": "https://www.computerbase.de/downloads/systemtools/wise-registry-cleaner/",
+    "pubDate": "2026-12-08T05:47:00.000Z"
+  },
+  {
+    "title": "Intel Wireless Bluetooth-Treiber 24.90.0",
+    "link": "https://www.computerbase.de/downloads/treiber/netzwerk/intel-wireless-bluetooth-treiber/",
+    "pubDate": "2026-12-08T05:45:00.000Z"
+  },
+  {
+    "title": "Fan Control V288",
+    "link": "https://www.computerbase.de/downloads/systemtools/fan-control/",
+    "pubDate": "2026-12-08T05:43:00.000Z"
+  },
+  {
+    "title": "Mozilla Thunderbird 163.0 Beta 1",
+    "link": "https://www.computerbase.de/downloads/kommunikation/mozilla-thunderbird/",
+    "pubDate": "2026-12-08T05:33:00.000Z"
+  },
+  {
+    "title": "ZenTimings 143.791",
+    "link": "https://www.computerbase.de/downloads/systemtools/zentimings/",
+    "pubDate": "2026-12-08T05:32:00.000Z"
+  },
+  {
+    "title": "croc 11.7.2",
+    "link": "https://www.computerbase.de/downloads/office/dateitransfer/croc/",
+    "pubDate": "2026-12-08T05:31:00.000Z"
+  },
+  {
+    "title": "OpenShot 4.3.0",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/openshot/",
+    "pubDate": "2026-12-08T05:28:00.000Z"
+  },
+  {
     "title": "Slack 4.53.304 (Win 11)",
     "link": "https://www.computerbase.de/downloads/kommunikation/slack/",
     "pubDate": "2026-12-07T20:59:00.000Z"
@@ -13,11 +53,6 @@
     "title": "Slack 4.53.304 Beta (Linux)",
     "link": "https://www.computerbase.de/downloads/kommunikation/slack/",
     "pubDate": "2026-12-07T20:57:00.000Z"
-  },
-  {
-    "title": "ZenTimings 143.789",
-    "link": "https://www.computerbase.de/downloads/systemtools/zentimings/",
-    "pubDate": "2026-12-07T20:56:00.000Z"
   },
   {
     "title": "Mozilla Firefox 163.0 Beta 1",
@@ -145,11 +180,6 @@
     "pubDate": "2026-12-05T14:17:00.000Z"
   },
   {
-    "title": "croc 11.6.9",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/croc/",
-    "pubDate": "2026-12-05T11:23:00.000Z"
-  },
-  {
     "title": "Iriun Webcam 2.9.10",
     "link": "https://www.computerbase.de/downloads/audio-und-video/iriun-webcam/",
     "pubDate": "2026-12-05T10:51:00.000Z"
@@ -218,35 +248,5 @@
     "title": "GitHub Desktop 3.7.2",
     "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/github-desktop/",
     "pubDate": "2026-12-04T17:15:00.000Z"
-  },
-  {
-    "title": "Adobe AIR SDK 51.5.1.2",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/adobe-air-sdk/",
-    "pubDate": "2026-12-04T17:14:00.000Z"
-  },
-  {
-    "title": "WhatsApp 2.26.48.23 (macOS)",
-    "link": "https://www.computerbase.de/downloads/kommunikation/whatsapp/",
-    "pubDate": "2026-12-04T17:12:00.000Z"
-  },
-  {
-    "title": "HWiNFO 8.61 Build 6135 Beta",
-    "link": "https://www.computerbase.de/downloads/systemtools/hwinfo/",
-    "pubDate": "2026-12-04T17:11:00.000Z"
-  },
-  {
-    "title": "Wing FTP Server 8.2.9",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/wing-ftp-server/",
-    "pubDate": "2026-12-04T17:09:00.000Z"
-  },
-  {
-    "title": "Ventoy 1.1.19",
-    "link": "https://www.computerbase.de/downloads/systemtools/festplatten/ventoy/",
-    "pubDate": "2026-12-04T17:08:00.000Z"
-  },
-  {
-    "title": "HFS – HTTP File Server 3.4.3",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/hfs-http-file-server/",
-    "pubDate": "2026-12-04T17:07:00.000Z"
   }
 ]
