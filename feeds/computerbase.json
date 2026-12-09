@@ -1,5 +1,35 @@
 [
   {
+    "title": "Adobe Acrobat Reader DC (26.003.22210)",
+    "link": "https://www.computerbase.de/downloads/office/pdf/adobe-acrobat-reader/",
+    "pubDate": "2026-12-08T20:16:00.000Z"
+  },
+  {
+    "title": "Windows Package Manager (Winget) 1.30.320 RC",
+    "link": "https://www.computerbase.de/downloads/systemtools/windows-package-manager/",
+    "pubDate": "2026-12-08T20:15:00.000Z"
+  },
+  {
+    "title": "Media Player Classic Home Cinema 2.8.6",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/media-player-classic-home-cinema/",
+    "pubDate": "2026-12-08T20:04:00.000Z"
+  },
+  {
+    "title": "Paint.NET 5.2.1",
+    "link": "https://www.computerbase.de/downloads/foto-und-grafik/paint.net/",
+    "pubDate": "2026-12-08T20:03:00.000Z"
+  },
+  {
+    "title": "Tor Browser 16.0.4",
+    "link": "https://www.computerbase.de/downloads/browser/tor-browser/",
+    "pubDate": "2026-12-08T20:02:00.000Z"
+  },
+  {
+    "title": "Windows 11 Kumulatives Update 24H2/25H2/26H2 (Build 26300.10248) KB5135566 (Win 11)",
+    "link": "https://www.computerbase.de/downloads/betriebssysteme/windows-11-kumulatives-update/",
+    "pubDate": "2026-12-08T20:00:00.000Z"
+  },
+  {
     "title": "Windows 11 Kumulatives Update 26H1 (Build 28000.3779) KB5135564 (Win 11)",
     "link": "https://www.computerbase.de/downloads/betriebssysteme/windows-11-kumulatives-update/",
     "pubDate": "2026-12-08T19:59:00.000Z"
@@ -218,35 +248,5 @@
     "title": "Slack 4.53.304 Beta (Linux)",
     "link": "https://www.computerbase.de/downloads/kommunikation/slack/",
     "pubDate": "2026-12-07T20:57:00.000Z"
-  },
-  {
-    "title": "Mozilla Firefox 163.0 Beta 1",
-    "link": "https://www.computerbase.de/downloads/browser/mozilla-firefox/",
-    "pubDate": "2026-12-07T19:33:00.000Z"
-  },
-  {
-    "title": "GitHub Desktop 3.7.3 Beta 2",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/github-desktop/",
-    "pubDate": "2026-12-07T18:01:00.000Z"
-  },
-  {
-    "title": "WS_FTP Professional 13.0.2",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/ws-ftp-professional/",
-    "pubDate": "2026-12-07T16:01:00.000Z"
-  },
-  {
-    "title": "Screenpresso 2.4.7 (Win 11)",
-    "link": "https://www.computerbase.de/downloads/foto-und-grafik/screenpresso/",
-    "pubDate": "2026-12-07T16:01:00.000Z"
-  },
-  {
-    "title": "Opera 142.0.6098.9",
-    "link": "https://www.computerbase.de/downloads/browser/opera/",
-    "pubDate": "2026-12-07T15:59:00.000Z"
-  },
-  {
-    "title": "TeamViewer 15.84.7",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/teamviewer/",
-    "pubDate": "2026-12-07T15:58:00.000Z"
   }
 ]
