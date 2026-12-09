@@ -1,13 +1,133 @@
 [
   {
+    "title": "AnyDesk 9.8.2 (macOS)",
+    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/anydesk/",
+    "pubDate": "2026-12-09T15:59:00.000Z"
+  },
+  {
+    "title": "Malwarebytes 5.31.0.4441 (macOS)",
+    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/malwarebytes/",
+    "pubDate": "2026-12-09T15:57:00.000Z"
+  },
+  {
+    "title": "Visual Studio Code (VS Code) 1.150.0",
+    "link": "https://www.computerbase.de/downloads/office/editoren/visual-studio-code/",
+    "pubDate": "2026-12-09T15:56:00.000Z"
+  },
+  {
+    "title": "Mozilla Firefox 163.0 Beta 2",
+    "link": "https://www.computerbase.de/downloads/browser/mozilla-firefox/",
+    "pubDate": "2026-12-09T15:55:00.000Z"
+  },
+  {
+    "title": "WhatsApp 2.26.49.16 (macOS)",
+    "link": "https://www.computerbase.de/downloads/kommunikation/whatsapp/",
+    "pubDate": "2026-12-09T15:54:00.000Z"
+  },
+  {
+    "title": "LibreWolf 162.0-1",
+    "link": "https://www.computerbase.de/downloads/browser/librewolf/",
+    "pubDate": "2026-12-09T15:53:00.000Z"
+  },
+  {
+    "title": "Vivaldi 8.3 Build 4191.55",
+    "link": "https://www.computerbase.de/downloads/browser/vivaldi/",
+    "pubDate": "2026-12-09T15:53:00.000Z"
+  },
+  {
+    "title": "Clonezilla 3.3.5-7 Stable (Debian)",
+    "link": "https://www.computerbase.de/downloads/sicherheit/backup/clonezilla/",
+    "pubDate": "2026-12-09T06:29:00.000Z"
+  },
+  {
+    "title": "Clonezilla 20261203-stonking Alternative (Ubuntu)",
+    "link": "https://www.computerbase.de/downloads/sicherheit/backup/clonezilla/",
+    "pubDate": "2026-12-09T06:28:00.000Z"
+  },
+  {
+    "title": "SyncBackFree 12.2.20.0",
+    "link": "https://www.computerbase.de/downloads/sicherheit/backup/syncbackfree/",
+    "pubDate": "2026-12-09T06:15:00.000Z"
+  },
+  {
+    "title": "Microsoft .NET Windows Desktop Runtime 11.0.1",
+    "link": "https://www.computerbase.de/downloads/systemtools/microsoft-.net/",
+    "pubDate": "2026-12-09T06:12:00.000Z"
+  },
+  {
+    "title": "Microsoft .NET Windows Desktop Runtime 10.0.16",
+    "link": "https://www.computerbase.de/downloads/systemtools/microsoft-.net/",
+    "pubDate": "2026-12-09T06:11:00.000Z"
+  },
+  {
+    "title": "Visual Studio 2017 v15.9.86",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/visual-studio-2017/",
+    "pubDate": "2026-12-09T06:07:00.000Z"
+  },
+  {
+    "title": "Visual Studio 2019 v16.11.64",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/visual-studio-2019/",
+    "pubDate": "2026-12-09T06:06:00.000Z"
+  },
+  {
+    "title": "Visual Studio 2022 v17.14.46",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/visual-studio-2022/",
+    "pubDate": "2026-12-09T06:06:00.000Z"
+  },
+  {
+    "title": "Visual Studio 2026 v18.14.12504.191 Insider",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/visual-studio-2026/",
+    "pubDate": "2026-12-09T06:05:00.000Z"
+  },
+  {
+    "title": "Visual Studio 2026 v18.13.0",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/visual-studio-2026/",
+    "pubDate": "2026-12-09T06:04:00.000Z"
+  },
+  {
+    "title": "Blizzard Battle.net 2.54.1.18107",
+    "link": "https://www.computerbase.de/downloads/games/blizzard-battle.net/",
+    "pubDate": "2026-12-09T06:02:00.000Z"
+  },
+  {
+    "title": "Windows Package Manager (Winget) 1.30.320",
+    "link": "https://www.computerbase.de/downloads/systemtools/windows-package-manager/",
+    "pubDate": "2026-12-09T06:01:00.000Z"
+  },
+  {
+    "title": "RustDesk 1.5.5",
+    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/rustdesk/",
+    "pubDate": "2026-12-09T06:00:00.000Z"
+  },
+  {
+    "title": "SoftPerfect Network Scanner 26.12",
+    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/softperfect-network-scanner/",
+    "pubDate": "2026-12-09T05:59:00.000Z"
+  },
+  {
+    "title": "Google Chrome 159.0.8154.58/.59",
+    "link": "https://www.computerbase.de/downloads/browser/google-chrome/",
+    "pubDate": "2026-12-09T05:57:00.000Z"
+  },
+  {
+    "title": "Telegram Desktop 7.5.2",
+    "link": "https://www.computerbase.de/downloads/kommunikation/telegram-desktop/",
+    "pubDate": "2026-12-09T05:56:00.000Z"
+  },
+  {
+    "title": "K-Lite Codec Pack Update 20.2.8",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/k-lite-codec-pack/",
+    "pubDate": "2026-12-09T05:56:00.000Z"
+  },
+  {
+    "title": "foobar2000 v2.26.4 preview 2026-12-08",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/foobar2000/",
+    "pubDate": "2026-12-09T05:53:00.000Z"
+  },
+  {
     "title": "Adobe Acrobat Reader DC (26.003.22210)",
     "link": "https://www.computerbase.de/downloads/office/pdf/adobe-acrobat-reader/",
     "pubDate": "2026-12-08T20:16:00.000Z"
-  },
-  {
-    "title": "Windows Package Manager (Winget) 1.30.320 RC",
-    "link": "https://www.computerbase.de/downloads/systemtools/windows-package-manager/",
-    "pubDate": "2026-12-08T20:15:00.000Z"
   },
   {
     "title": "Media Player Classic Home Cinema 2.8.6",
@@ -95,11 +215,6 @@
     "pubDate": "2026-12-08T19:34:00.000Z"
   },
   {
-    "title": "Visual Studio Code (VS Code) 1.149.1",
-    "link": "https://www.computerbase.de/downloads/office/editoren/visual-studio-code/",
-    "pubDate": "2026-12-08T19:33:00.000Z"
-  },
-  {
     "title": "The Bat! Voyager 12.4.2",
     "link": "https://www.computerbase.de/downloads/kommunikation/the-bat/",
     "pubDate": "2026-12-08T19:33:00.000Z"
@@ -133,120 +248,5 @@
     "title": "Blender 5.3.1",
     "link": "https://www.computerbase.de/downloads/foto-und-grafik/blender/",
     "pubDate": "2026-12-08T16:10:00.000Z"
-  },
-  {
-    "title": "mIRC 7.86.1386 Beta",
-    "link": "https://www.computerbase.de/downloads/kommunikation/mirc/",
-    "pubDate": "2026-12-08T16:08:00.000Z"
-  },
-  {
-    "title": "eM Client 11.0.1841.0",
-    "link": "https://www.computerbase.de/downloads/kommunikation/em-client/",
-    "pubDate": "2026-12-08T16:05:00.000Z"
-  },
-  {
-    "title": "Evernote 11.46.5",
-    "link": "https://www.computerbase.de/downloads/office/evernote/",
-    "pubDate": "2026-12-08T16:04:00.000Z"
-  },
-  {
-    "title": "AIMP 6.00 Build 3100 RC 2",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/aimp/",
-    "pubDate": "2026-12-08T16:02:00.000Z"
-  },
-  {
-    "title": "Syncthing 2.2.0",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/syncthing/",
-    "pubDate": "2026-12-08T16:01:00.000Z"
-  },
-  {
-    "title": "Mozilla Firefox 162.0",
-    "link": "https://www.computerbase.de/downloads/browser/mozilla-firefox/",
-    "pubDate": "2026-12-08T16:00:00.000Z"
-  },
-  {
-    "title": "Mozilla Firefox 153.9.0 ESR",
-    "link": "https://www.computerbase.de/downloads/browser/mozilla-firefox/",
-    "pubDate": "2026-12-08T15:59:00.000Z"
-  },
-  {
-    "title": "Mozilla Firefox 115.47.0 ESR",
-    "link": "https://www.computerbase.de/downloads/browser/mozilla-firefox/",
-    "pubDate": "2026-12-08T15:58:00.000Z"
-  },
-  {
-    "title": "AIDA64 v8.50.8612 Beta",
-    "link": "https://www.computerbase.de/downloads/systemtools/aida64/",
-    "pubDate": "2026-12-08T15:57:00.000Z"
-  },
-  {
-    "title": "Betterbird 153.9.0esr-bb15",
-    "link": "https://www.computerbase.de/downloads/kommunikation/betterbird/",
-    "pubDate": "2026-12-08T15:54:00.000Z"
-  },
-  {
-    "title": "Python 3.15.3",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/python/",
-    "pubDate": "2026-12-08T15:52:00.000Z"
-  },
-  {
-    "title": "Python 3.14.11",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/python/",
-    "pubDate": "2026-12-08T15:51:00.000Z"
-  },
-  {
-    "title": "Intel Wireless Wi-Fi-Treiber 24.90.0",
-    "link": "https://www.computerbase.de/downloads/treiber/netzwerk/intel-wireless-wi-fi-treiber/",
-    "pubDate": "2026-12-08T05:49:00.000Z"
-  },
-  {
-    "title": "Wise Registry Cleaner 12.0.2",
-    "link": "https://www.computerbase.de/downloads/systemtools/wise-registry-cleaner/",
-    "pubDate": "2026-12-08T05:47:00.000Z"
-  },
-  {
-    "title": "Intel Wireless Bluetooth-Treiber 24.90.0",
-    "link": "https://www.computerbase.de/downloads/treiber/netzwerk/intel-wireless-bluetooth-treiber/",
-    "pubDate": "2026-12-08T05:45:00.000Z"
-  },
-  {
-    "title": "Fan Control V288",
-    "link": "https://www.computerbase.de/downloads/systemtools/fan-control/",
-    "pubDate": "2026-12-08T05:43:00.000Z"
-  },
-  {
-    "title": "Mozilla Thunderbird 163.0 Beta 1",
-    "link": "https://www.computerbase.de/downloads/kommunikation/mozilla-thunderbird/",
-    "pubDate": "2026-12-08T05:33:00.000Z"
-  },
-  {
-    "title": "ZenTimings 143.791",
-    "link": "https://www.computerbase.de/downloads/systemtools/zentimings/",
-    "pubDate": "2026-12-08T05:32:00.000Z"
-  },
-  {
-    "title": "croc 11.7.2",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/croc/",
-    "pubDate": "2026-12-08T05:31:00.000Z"
-  },
-  {
-    "title": "OpenShot 4.3.0",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/openshot/",
-    "pubDate": "2026-12-08T05:28:00.000Z"
-  },
-  {
-    "title": "Slack 4.53.304 (Win 11)",
-    "link": "https://www.computerbase.de/downloads/kommunikation/slack/",
-    "pubDate": "2026-12-07T20:59:00.000Z"
-  },
-  {
-    "title": "Slack 4.53.304 (macOS)",
-    "link": "https://www.computerbase.de/downloads/kommunikation/slack/",
-    "pubDate": "2026-12-07T20:58:00.000Z"
-  },
-  {
-    "title": "Slack 4.53.304 Beta (Linux)",
-    "link": "https://www.computerbase.de/downloads/kommunikation/slack/",
-    "pubDate": "2026-12-07T20:57:00.000Z"
   }
 ]

@@ -1,5 +1,45 @@
 [
     {
+        "title": "Super Productivity 20.3.2",
+        "link": "https://www.gratissoftwaresite.nl/downloads/super-productivity-taken-plannen-workflow-projectbeheer",
+        "pubDate": "9 december 2026"
+    },
+    {
+        "title": "RapidRaw 1.7.3",
+        "link": "https://www.gratissoftwaresite.nl/downloads/rapidraw-fotobewerking-beheer-workflow",
+        "pubDate": "9 december 2026"
+    },
+    {
+        "title": "Paint.NET 5.2.1",
+        "link": "https://www.gratissoftwaresite.nl/downloads/PaintNET-fotobewerking-afbeelding",
+        "pubDate": "9 december 2026"
+    },
+    {
+        "title": "Mullvad Browser 16.0.4",
+        "link": "https://www.gratissoftwaresite.nl/downloads/mullvad-browser-privacy",
+        "pubDate": "9 december 2026"
+    },
+    {
+        "title": "Tor Browser 16.0.4",
+        "link": "https://www.gratissoftwaresite.nl/downloads/tor-browser-internet-web-anoniem-surfen-ip-verbergen",
+        "pubDate": "9 december 2026"
+    },
+    {
+        "title": "Transmission 4.1.5",
+        "link": "https://www.gratissoftwaresite.nl/downloads/transmission-bestanden-delen-bittorrent-p2p-downloaden",
+        "pubDate": "9 december 2026"
+    },
+    {
+        "title": "Thunderbird 162.0 Release...",
+        "link": "https://www.gratissoftwaresite.nl/downloads/thunderbird-mailprogramma-pop3-imap",
+        "pubDate": "9 december 2026"
+    },
+    {
+        "title": "Google Chrome 159.0.8154.58/59",
+        "link": "https://www.gratissoftwaresite.nl/downloads/google-chrome-internet-web-browser",
+        "pubDate": "9 december 2026"
+    },
+    {
         "title": "Firefox 162.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/firefox-internet-web-browser",
         "pubDate": "8 december 2026"
@@ -155,11 +195,6 @@
         "pubDate": "2 december 2026"
     },
     {
-        "title": "Google Chrome 158.0.8127.107/108",
-        "link": "https://www.gratissoftwaresite.nl/downloads/google-chrome-internet-web-browser",
-        "pubDate": "2 december 2026"
-    },
-    {
         "title": "Vivaldi 8.3.4191.52",
         "link": "https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser",
         "pubDate": "2 december 2026"
@@ -210,11 +245,6 @@
         "pubDate": "1 december 2026"
     },
     {
-        "title": "RapidRaw 1.7.2",
-        "link": "https://www.gratissoftwaresite.nl/downloads/rapidraw-fotobewerking-beheer-workflow",
-        "pubDate": "1 december 2026"
-    },
-    {
         "title": "Zen Browser 1.25b",
         "link": "https://www.gratissoftwaresite.nl/downloads/zen-browser-web-internet",
         "pubDate": "30 november 2026"
@@ -240,11 +270,6 @@
         "pubDate": "29 november 2026"
     },
     {
-        "title": "Super Productivity 20.2.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/super-productivity-taken-plannen-workflow-projectbeheer",
-        "pubDate": "29 november 2026"
-    },
-    {
         "title": "PrivaZer 5.0.1",
         "link": "https://www.gratissoftwaresite.nl/downloads/privazer-pc-opruimen-cleaner",
         "pubDate": "28 november 2026"
@@ -267,11 +292,6 @@
     {
         "title": "CloneZilla 3.5.3-3",
         "link": "https://www.gratissoftwaresite.nl/downloads/clonezilla-backup-kloon-image-data-transfer-pc",
-        "pubDate": "27 november 2026"
-    },
-    {
-        "title": "Tor Browser 16.0.3",
-        "link": "https://www.gratissoftwaresite.nl/downloads/tor-browser-internet-web-anoniem-surfen-ip-verbergen",
         "pubDate": "27 november 2026"
     },
     {
@@ -308,11 +328,6 @@
         "title": "LocalSend 1.19.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/localsend-bestandsoverdracht-apparaten-airdrop",
         "pubDate": "26 november 2026"
-    },
-    {
-        "title": "Thunderbird 161.0 Release...",
-        "link": "https://www.gratissoftwaresite.nl/downloads/thunderbird-mailprogramma-pop3-imap",
-        "pubDate": "25 november 2026"
     },
     {
         "title": "OBS Studio 33.0.3",
@@ -372,11 +387,6 @@
     {
         "title": "WinScript 2.29.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/winscript-tweaks-werktuigen-optimalisatie",
-        "pubDate": "19 november 2026"
-    },
-    {
-        "title": "Mullvad Browser 16.0.2",
-        "link": "https://www.gratissoftwaresite.nl/downloads/mullvad-browser-privacy",
         "pubDate": "19 november 2026"
     },
     {
@@ -477,16 +487,6 @@
     {
         "title": "WinSCP 6.7.1",
         "link": "https://www.gratissoftwaresite.nl/downloads/winscp-ftp-sftp-webdav-amazon-s3-website-beheer",
-        "pubDate": "12 november 2026"
-    },
-    {
-        "title": "AVG Anti-Virus Free 26.10",
-        "link": "https://www.gratissoftwaresite.nl/downloads/avg-anti-virus-free-virusscanner",
-        "pubDate": "12 november 2026"
-    },
-    {
-        "title": "Avast Free Antivirus 26.11",
-        "link": "https://www.gratissoftwaresite.nl/downloads/avast-free-anti-virus-virusscanner",
         "pubDate": "12 november 2026"
     }
 ]

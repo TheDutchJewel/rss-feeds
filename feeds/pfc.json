@@ -1,5 +1,30 @@
 [
   {
+    "title": "[UPDATE] PolyHostInterface v3.5.13",
+    "link": "https://www.portablefreeware.com/?id=3149&ts=1796830537",
+    "pubDate": "Wed, 09 Dec 2026 15:35:37 +0000"
+  },
+  {
+    "title": "[UPDATE] ExifToolGUI v6.3.13",
+    "link": "https://www.portablefreeware.com/?id=1450&ts=1796814515",
+    "pubDate": "Wed, 09 Dec 2026 11:08:35 +0000"
+  },
+  {
+    "title": "[UPDATE] RIOT (Radical Image Optimization Tool) v2026.12",
+    "link": "https://www.portablefreeware.com/?id=1821&ts=1796813739",
+    "pubDate": "Wed, 09 Dec 2026 10:55:39 +0000"
+  },
+  {
+    "title": "[UPDATE] QuickImageComment v5.04",
+    "link": "https://www.portablefreeware.com/?id=2818&ts=1796813094",
+    "pubDate": "Wed, 09 Dec 2026 10:44:54 +0000"
+  },
+  {
+    "title": "[UPDATE] Blank And Secure v8.58",
+    "link": "https://www.portablefreeware.com/?id=1691&ts=1796798892",
+    "pubDate": "Wed, 09 Dec 2026 06:48:12 +0000"
+  },
+  {
     "title": "[UPDATE] Tor Browser v16.0.4",
     "link": "https://www.portablefreeware.com/?id=2392&ts=1796743535",
     "pubDate": "Tue, 08 Dec 2026 15:25:35 +0000"
@@ -460,11 +485,6 @@
     "pubDate": "Sun, 15 Nov 2026 04:01:40 +0000"
   },
   {
-    "title": "[UPDATE] PolyHostInterface v3.5.9",
-    "link": "https://www.portablefreeware.com/?id=3149&ts=1794659166",
-    "pubDate": "Sat, 14 Nov 2026 12:26:06 +0000"
-  },
-  {
     "title": "[UPDATE] paint.net v5.2",
     "link": "https://www.portablefreeware.com/?id=2904&ts=1794546933",
     "pubDate": "Fri, 13 Nov 2026 05:15:33 +0000"
@@ -478,25 +498,5 @@
     "title": "[UPDATE] Media Player Classic - Home Cinema v2.8.5",
     "link": "https://www.portablefreeware.com/?id=2054&ts=1794546857",
     "pubDate": "Fri, 13 Nov 2026 05:14:17 +0000"
-  },
-  {
-    "title": "[UPDATE] PhraseExpress v18.0.85",
-    "link": "https://www.portablefreeware.com/?id=2208&ts=1794413593",
-    "pubDate": "Wed, 11 Nov 2026 16:13:13 +0000"
-  },
-  {
-    "title": "[UPDATE] Shutter Encoder v20.5",
-    "link": "https://www.portablefreeware.com/?id=3104&ts=1794371864",
-    "pubDate": "Wed, 11 Nov 2026 04:37:44 +0000"
-  },
-  {
-    "title": "[UPDATE] HWiNFO v8.60",
-    "link": "https://www.portablefreeware.com/?id=1715&ts=1794367780",
-    "pubDate": "Wed, 11 Nov 2026 03:29:40 +0000"
-  },
-  {
-    "title": "[UPDATE] PDF-XChange Editor v11.1.2.0",
-    "link": "https://www.portablefreeware.com/?id=2832&ts=1794324880",
-    "pubDate": "Tue, 10 Nov 2026 15:34:40 +0000"
   }
 ]

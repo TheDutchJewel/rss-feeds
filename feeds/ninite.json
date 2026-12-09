@@ -1,5 +1,65 @@
 [
   {
+    "title": "Eclipse updated to 4.42.0.",
+    "link": "https://ninite.com/eclipse/",
+    "pubDate": "Wed, 09 Dec 2026 17:38:37 -0000"
+  },
+  {
+    "title": "Ghostscript updated to 10.08.1.",
+    "link": "https://ninite.com/ghostscript/",
+    "pubDate": "Wed, 09 Dec 2026 17:38:09 -0000"
+  },
+  {
+    "title": "Vivaldi updated to 8.3.4191.55.",
+    "link": "https://ninite.com/vivaldi/",
+    "pubDate": "Wed, 09 Dec 2026 13:41:25 -0000"
+  },
+  {
+    "title": "Visual Studio Code updated to 1.150.0.",
+    "link": "https://ninite.com/vscode/",
+    "pubDate": "Wed, 09 Dec 2026 12:14:29 -0000"
+  },
+  {
+    "title": "Dropbox updated to 282.4.9012.",
+    "link": "https://ninite.com/dropbox/",
+    "pubDate": "Wed, 09 Dec 2026 11:12:55 -0000"
+  },
+  {
+    "title": "Spotify updated to 1.3.13.2972.",
+    "link": "https://ninite.com/spotify/",
+    "pubDate": "Wed, 09 Dec 2026 10:53:39 -0000"
+  },
+  {
+    "title": "AVG updated to 26.12.11299.3960.",
+    "link": "https://ninite.com/avg/",
+    "pubDate": "Wed, 09 Dec 2026 10:30:31 -0000"
+  },
+  {
+    "title": "Avast updated to 26.12.11299.3957.",
+    "link": "https://ninite.com/avast/",
+    "pubDate": "Wed, 09 Dec 2026 10:30:13 -0000"
+  },
+  {
+    "title": "Node.js 22 updated to 22.24.0.",
+    "link": "https://ninite.com/node.js22/",
+    "pubDate": "Wed, 09 Dec 2026 10:29:40 -0000"
+  },
+  {
+    "title": "Grammarly updated to 1.2.323.2022.",
+    "link": "https://ninite.com/grammarly/",
+    "pubDate": "Wed, 09 Dec 2026 10:01:50 -0000"
+  },
+  {
+    "title": "Node.js 24 updated to 24.24.0.",
+    "link": "https://ninite.com/node.js24/",
+    "pubDate": "Wed, 09 Dec 2026 09:28:11 -0000"
+  },
+  {
+    "title": "Node.js 26 updated to 26.15.0.",
+    "link": "https://ninite.com/node.js26/",
+    "pubDate": "Wed, 09 Dec 2026 09:27:03 -0000"
+  },
+  {
     "title": "Cursor updated to 3.33.38.",
     "link": "https://ninite.com/cursor/",
     "pubDate": "Wed, 09 Dec 2026 02:58:35 -0000"
@@ -203,60 +263,5 @@
     "title": "Teams updated to 26304.1215.5447.8183.",
     "link": "https://ninite.com/teams/",
     "pubDate": "Sat, 05 Dec 2026 01:21:13 -0000"
-  },
-  {
-    "title": "Claude updated to 18.35363.2.",
-    "link": "https://ninite.com/claude/",
-    "pubDate": "Fri, 04 Dec 2026 23:45:09 -0000"
-  },
-  {
-    "title": "OneDrive updated to 26.213.1101.0009.",
-    "link": "https://ninite.com/onedrive/",
-    "pubDate": "Fri, 04 Dec 2026 21:11:22 -0000"
-  },
-  {
-    "title": "PrusaSlicer updated to 2.9.7.",
-    "link": "https://ninite.com/prusaslicer/",
-    "pubDate": "Fri, 04 Dec 2026 16:38:43 -0000"
-  },
-  {
-    "title": "MiKTeX updated to 25.12.",
-    "link": "https://ninite.com/miktex/",
-    "pubDate": "Fri, 04 Dec 2026 16:38:14 -0000"
-  },
-  {
-    "title": "FreeCAD updated to 1.1.4.",
-    "link": "https://ninite.com/freecad/",
-    "pubDate": "Fri, 04 Dec 2026 16:37:40 -0000"
-  },
-  {
-    "title": "Cursor updated to 3.33.23.",
-    "link": "https://ninite.com/cursor/",
-    "pubDate": "Fri, 04 Dec 2026 15:17:11 -0000"
-  },
-  {
-    "title": "Edge WebView2 updated to 158.0.4370.61.",
-    "link": "https://ninite.com/edgewebview2/",
-    "pubDate": "Fri, 04 Dec 2026 15:15:43 -0000"
-  },
-  {
-    "title": "Telegram updated to 7.5.1.",
-    "link": "https://ninite.com/telegram/",
-    "pubDate": "Fri, 04 Dec 2026 15:10:32 -0000"
-  },
-  {
-    "title": "GitHub Desktop updated to 3.7.2.",
-    "link": "https://ninite.com/githubdesktop/",
-    "pubDate": "Fri, 04 Dec 2026 09:50:24 -0000"
-  },
-  {
-    "title": "Tailscale updated to 1.106.4.",
-    "link": "https://ninite.com/tailscale/",
-    "pubDate": "Fri, 04 Dec 2026 06:08:09 -0000"
-  },
-  {
-    "title": "Discord updated to 1.0.9271.",
-    "link": "https://ninite.com/discord/",
-    "pubDate": "Fri, 04 Dec 2026 00:25:29 -0000"
   }
 ]
