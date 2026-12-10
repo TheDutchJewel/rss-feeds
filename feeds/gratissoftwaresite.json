@@ -1,5 +1,20 @@
 [
     {
+        "title": "Avast Free Antivirus 26.12",
+        "link": "https://www.gratissoftwaresite.nl/downloads/avast-free-anti-virus-virusscanner",
+        "pubDate": "10 december 2026"
+    },
+    {
+        "title": "AVG Anti-Virus Free 26.12",
+        "link": "https://www.gratissoftwaresite.nl/downloads/avg-anti-virus-free-virusscanner",
+        "pubDate": "10 december 2026"
+    },
+    {
+        "title": "UniGetUI 2027.1.0.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/unigetui-software-update-controle-verwijderen",
+        "pubDate": "10 december 2026"
+    },
+    {
         "title": "Super Productivity 20.3.2",
         "link": "https://www.gratissoftwaresite.nl/downloads/super-productivity-taken-plannen-workflow-projectbeheer",
         "pubDate": "9 december 2026"
@@ -172,11 +187,6 @@
     {
         "title": "LibreWolf 161.0.1-1",
         "link": "https://www.gratissoftwaresite.nl/downloads/librewolf-web-browser-privacy",
-        "pubDate": "3 december 2026"
-    },
-    {
-        "title": "UniGetUI 26.3.6",
-        "link": "https://www.gratissoftwaresite.nl/downloads/unigetui-software-update-controle-verwijderen",
         "pubDate": "3 december 2026"
     },
     {
@@ -477,16 +487,6 @@
     {
         "title": "HWiNFO 8.60",
         "link": "https://www.gratissoftwaresite.nl/downloads/hwinfo-werktuigen-systeeminformatie",
-        "pubDate": "12 november 2026"
-    },
-    {
-        "title": "Proton Mail Web",
-        "link": "https://www.gratissoftwaresite.nl/downloads/protonmail-beveiliging-versleuteling-end-to-end-encryption-anoniem-ip-webmail-e-mail",
-        "pubDate": "12 november 2026"
-    },
-    {
-        "title": "WinSCP 6.7.1",
-        "link": "https://www.gratissoftwaresite.nl/downloads/winscp-ftp-sftp-webdav-amazon-s3-website-beheer",
         "pubDate": "12 november 2026"
     }
 ]

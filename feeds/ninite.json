@@ -1,5 +1,35 @@
 [
   {
+    "title": "Claude updated to 18.57950.2.",
+    "link": "https://ninite.com/claude/",
+    "pubDate": "Thu, 10 Dec 2026 00:51:45 -0000"
+  },
+  {
+    "title": "Brave updated to 1.101.63.",
+    "link": "https://ninite.com/brave/",
+    "pubDate": "Wed, 09 Dec 2026 23:03:34 -0000"
+  },
+  {
+    "title": "Discord updated to 1.0.9272.",
+    "link": "https://ninite.com/discord/",
+    "pubDate": "Wed, 09 Dec 2026 22:18:26 -0000"
+  },
+  {
+    "title": "GitHub Desktop updated to 4.0.0.",
+    "link": "https://ninite.com/githubdesktop/",
+    "pubDate": "Wed, 09 Dec 2026 19:13:05 -0000"
+  },
+  {
+    "title": "Claude updated to 18.57950.1.",
+    "link": "https://ninite.com/claude/",
+    "pubDate": "Wed, 09 Dec 2026 19:09:43 -0000"
+  },
+  {
+    "title": "Evernote updated to 11.46.6.",
+    "link": "https://ninite.com/evernote/",
+    "pubDate": "Wed, 09 Dec 2026 18:34:03 -0000"
+  },
+  {
     "title": "Eclipse updated to 4.42.0.",
     "link": "https://ninite.com/eclipse/",
     "pubDate": "Wed, 09 Dec 2026 17:38:37 -0000"
@@ -223,45 +253,5 @@
     "title": "balenaEtcher updated to 2.1.9.",
     "link": "https://ninite.com/balenaetcher/",
     "pubDate": "Sat, 05 Dec 2026 21:17:27 -0000"
-  },
-  {
-    "title": "Shotcut updated to 26.11.15.",
-    "link": "https://ninite.com/shotcut/",
-    "pubDate": "Sat, 05 Dec 2026 21:16:59 -0000"
-  },
-  {
-    "title": "Parsec updated to 150-104a.",
-    "link": "https://ninite.com/parsec/",
-    "pubDate": "Sat, 05 Dec 2026 21:16:32 -0000"
-  },
-  {
-    "title": "CPU-Z updated to 3.02.1.",
-    "link": "https://ninite.com/cpuz/",
-    "pubDate": "Sat, 05 Dec 2026 21:16:03 -0000"
-  },
-  {
-    "title": "FreeCAD updated to 26.3.",
-    "link": "https://ninite.com/freecad/",
-    "pubDate": "Sat, 05 Dec 2026 19:25:38 -0000"
-  },
-  {
-    "title": "PeaZip updated to 11.5.0.",
-    "link": "https://ninite.com/peazip/",
-    "pubDate": "Sat, 05 Dec 2026 19:23:51 -0000"
-  },
-  {
-    "title": "Google Earth updated to 7.3.7.1463.",
-    "link": "https://ninite.com/googleearth/",
-    "pubDate": "Sat, 05 Dec 2026 18:41:01 -0000"
-  },
-  {
-    "title": "ChatGPT updated to 26.1201.5006.",
-    "link": "https://ninite.com/chatgpt/",
-    "pubDate": "Sat, 05 Dec 2026 06:41:41 -0000"
-  },
-  {
-    "title": "Teams updated to 26304.1215.5447.8183.",
-    "link": "https://ninite.com/teams/",
-    "pubDate": "Sat, 05 Dec 2026 01:21:13 -0000"
   }
 ]

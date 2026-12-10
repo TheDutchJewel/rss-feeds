@@ -1,5 +1,140 @@
 [
   {
+    "title": "Discord 1.0.9272",
+    "link": "https://www.computerbase.de/downloads/kommunikation/discord/",
+    "pubDate": "2026-12-10T05:54:00.000Z"
+  },
+  {
+    "title": "Discord 0.0.426 (macOS)",
+    "link": "https://www.computerbase.de/downloads/kommunikation/discord/",
+    "pubDate": "2026-12-10T05:53:00.000Z"
+  },
+  {
+    "title": "Discord 1.0.173 (Linux)",
+    "link": "https://www.computerbase.de/downloads/kommunikation/discord/",
+    "pubDate": "2026-12-10T05:53:00.000Z"
+  },
+  {
+    "title": "EditPad Lite 8.6.2",
+    "link": "https://www.computerbase.de/downloads/office/editoren/editpad-lite/",
+    "pubDate": "2026-12-10T05:52:00.000Z"
+  },
+  {
+    "title": "Autoruns 14.31",
+    "link": "https://www.computerbase.de/downloads/systemtools/autoruns/",
+    "pubDate": "2026-12-10T05:50:00.000Z"
+  },
+  {
+    "title": "Process Explorer 17.22",
+    "link": "https://www.computerbase.de/downloads/systemtools/process-explorer/",
+    "pubDate": "2026-12-10T05:49:00.000Z"
+  },
+  {
+    "title": "Process Monitor 4.2",
+    "link": "https://www.computerbase.de/downloads/systemtools/process-monitor/",
+    "pubDate": "2026-12-10T05:49:00.000Z"
+  },
+  {
+    "title": "Windows Sysinternals 2026-12-09",
+    "link": "https://www.computerbase.de/downloads/systemtools/sysinternals/",
+    "pubDate": "2026-12-10T05:48:00.000Z"
+  },
+  {
+    "title": "Google Chrome 160.0.8195.19 Beta",
+    "link": "https://www.computerbase.de/downloads/browser/google-chrome/",
+    "pubDate": "2026-12-09T20:19:00.000Z"
+  },
+  {
+    "title": "UniGetUI 2027.1.0",
+    "link": "https://www.computerbase.de/downloads/systemtools/unigetui/",
+    "pubDate": "2026-12-09T20:17:00.000Z"
+  },
+  {
+    "title": "Cinebench 2026.1.5",
+    "link": "https://www.computerbase.de/downloads/benchmarks/cinebench/",
+    "pubDate": "2026-12-09T19:26:00.000Z"
+  },
+  {
+    "title": "Evernote 11.46.6",
+    "link": "https://www.computerbase.de/downloads/office/evernote/",
+    "pubDate": "2026-12-09T19:18:00.000Z"
+  },
+  {
+    "title": "BetterTouchTool 6.1229 (macOS)",
+    "link": "https://www.computerbase.de/downloads/systemtools/bettertouchtool/",
+    "pubDate": "2026-12-09T19:17:00.000Z"
+  },
+  {
+    "title": "Avast Free Antivirus 26.12.11299",
+    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/avast-free-antivirus/",
+    "pubDate": "2026-12-09T19:16:00.000Z"
+  },
+  {
+    "title": "AVG AntiVirus Free 26.12.11299",
+    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/avg-antivirus-free/",
+    "pubDate": "2026-12-09T19:16:00.000Z"
+  },
+  {
+    "title": "Send Anywhere 24.6.3 (macOS)",
+    "link": "https://www.computerbase.de/downloads/office/dateitransfer/send-anywhere/",
+    "pubDate": "2026-12-09T19:15:00.000Z"
+  },
+  {
+    "title": "CCleaner 7.15.1626",
+    "link": "https://www.computerbase.de/downloads/systemtools/ccleaner/",
+    "pubDate": "2026-12-09T19:14:00.000Z"
+  },
+  {
+    "title": "Spotify 1.3.13.2972",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/spotify/",
+    "pubDate": "2026-12-09T19:13:00.000Z"
+  },
+  {
+    "title": "Ubisoft Connect 175.4.0.13459",
+    "link": "https://www.computerbase.de/downloads/games/ubisoft-connect/",
+    "pubDate": "2026-12-09T19:13:00.000Z"
+  },
+  {
+    "title": "Viber für Desktop 29.9.0.0",
+    "link": "https://www.computerbase.de/downloads/kommunikation/viber-fuer-desktop/",
+    "pubDate": "2026-12-09T19:12:00.000Z"
+  },
+  {
+    "title": "Apache HTTP Server 2.4.72 (Linux)",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/apache-http-server/",
+    "pubDate": "2026-12-09T19:11:00.000Z"
+  },
+  {
+    "title": "Epic Games Launcher 0.132.0 Preview",
+    "link": "https://www.computerbase.de/downloads/games/epic-games-launcher/",
+    "pubDate": "2026-12-09T19:09:00.000Z"
+  },
+  {
+    "title": "Playnite 10.67",
+    "link": "https://www.computerbase.de/downloads/games/playnite/",
+    "pubDate": "2026-12-09T19:09:00.000Z"
+  },
+  {
+    "title": "Mozilla Thunderbird 163.0 Beta 2",
+    "link": "https://www.computerbase.de/downloads/kommunikation/mozilla-thunderbird/",
+    "pubDate": "2026-12-09T19:06:00.000Z"
+  },
+  {
+    "title": "GitHub Desktop 4.0.0",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/github-desktop/",
+    "pubDate": "2026-12-09T19:05:00.000Z"
+  },
+  {
+    "title": "1Password 8.12.50-18 Beta",
+    "link": "https://www.computerbase.de/downloads/sicherheit/passwortmanager/1password/",
+    "pubDate": "2026-12-09T19:02:00.000Z"
+  },
+  {
+    "title": "Brave 1.101.63",
+    "link": "https://www.computerbase.de/downloads/browser/brave/",
+    "pubDate": "2026-12-09T19:01:00.000Z"
+  },
+  {
     "title": "AnyDesk 9.8.2 (macOS)",
     "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/anydesk/",
     "pubDate": "2026-12-09T15:59:00.000Z"
@@ -113,140 +248,5 @@
     "title": "Telegram Desktop 7.5.2",
     "link": "https://www.computerbase.de/downloads/kommunikation/telegram-desktop/",
     "pubDate": "2026-12-09T05:56:00.000Z"
-  },
-  {
-    "title": "K-Lite Codec Pack Update 20.2.8",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/k-lite-codec-pack/",
-    "pubDate": "2026-12-09T05:56:00.000Z"
-  },
-  {
-    "title": "foobar2000 v2.26.4 preview 2026-12-08",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/foobar2000/",
-    "pubDate": "2026-12-09T05:53:00.000Z"
-  },
-  {
-    "title": "Adobe Acrobat Reader DC (26.003.22210)",
-    "link": "https://www.computerbase.de/downloads/office/pdf/adobe-acrobat-reader/",
-    "pubDate": "2026-12-08T20:16:00.000Z"
-  },
-  {
-    "title": "Media Player Classic Home Cinema 2.8.6",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/media-player-classic-home-cinema/",
-    "pubDate": "2026-12-08T20:04:00.000Z"
-  },
-  {
-    "title": "Paint.NET 5.2.1",
-    "link": "https://www.computerbase.de/downloads/foto-und-grafik/paint.net/",
-    "pubDate": "2026-12-08T20:03:00.000Z"
-  },
-  {
-    "title": "Tor Browser 16.0.4",
-    "link": "https://www.computerbase.de/downloads/browser/tor-browser/",
-    "pubDate": "2026-12-08T20:02:00.000Z"
-  },
-  {
-    "title": "Windows 11 Kumulatives Update 24H2/25H2/26H2 (Build 26300.10248) KB5135566 (Win 11)",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/windows-11-kumulatives-update/",
-    "pubDate": "2026-12-08T20:00:00.000Z"
-  },
-  {
-    "title": "Windows 11 Kumulatives Update 26H1 (Build 28000.3779) KB5135564 (Win 11)",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/windows-11-kumulatives-update/",
-    "pubDate": "2026-12-08T19:59:00.000Z"
-  },
-  {
-    "title": "Windows 10 Kumulatives Update 21H2/22H2 (Build 19045.7940) KB5134642 (Win 10)",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/windows-10-kumulatives-update/",
-    "pubDate": "2026-12-08T19:50:00.000Z"
-  },
-  {
-    "title": "Windows 10 Kumulatives Update 1809 (Build 17763.9623) KB5134640 (Win 10)",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/windows-10-kumulatives-update/",
-    "pubDate": "2026-12-08T19:49:00.000Z"
-  },
-  {
-    "title": "Windows 10 Kumulatives Update 1607 (Build 14393.9782) KB5134786 (Win 10)",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/windows-10-kumulatives-update/",
-    "pubDate": "2026-12-08T19:48:00.000Z"
-  },
-  {
-    "title": "Dropbox 282.4.9012",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/dropbox/",
-    "pubDate": "2026-12-08T19:45:00.000Z"
-  },
-  {
-    "title": "Dropbox 283.3.6184 Beta",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/dropbox/",
-    "pubDate": "2026-12-08T19:44:00.000Z"
-  },
-  {
-    "title": "Microsoft Teams 26304.1215.5447.8183",
-    "link": "https://www.computerbase.de/downloads/kommunikation/microsoft-teams/",
-    "pubDate": "2026-12-08T19:43:00.000Z"
-  },
-  {
-    "title": "Hotspot Shield 12.19.1",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/hotspot-shield/",
-    "pubDate": "2026-12-08T19:41:00.000Z"
-  },
-  {
-    "title": "EA-App 13.841.1.6343",
-    "link": "https://www.computerbase.de/downloads/games/ea-app/",
-    "pubDate": "2026-12-08T19:41:00.000Z"
-  },
-  {
-    "title": "Rockstar Games Launcher 1.0.111.3191",
-    "link": "https://www.computerbase.de/downloads/games/rockstar-games-launcher/",
-    "pubDate": "2026-12-08T19:37:00.000Z"
-  },
-  {
-    "title": "Epic Games Launcher 0.131.0 Preview",
-    "link": "https://www.computerbase.de/downloads/games/epic-games-launcher/",
-    "pubDate": "2026-12-08T19:36:00.000Z"
-  },
-  {
-    "title": "Microsoft Windows-Tool zum Entfernen bösartiger Software 5.148",
-    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/microsoft-anti-viren-tool/",
-    "pubDate": "2026-12-08T19:36:00.000Z"
-  },
-  {
-    "title": "The Bat! 12.4.2",
-    "link": "https://www.computerbase.de/downloads/kommunikation/the-bat/",
-    "pubDate": "2026-12-08T19:34:00.000Z"
-  },
-  {
-    "title": "The Bat! Voyager 12.4.2",
-    "link": "https://www.computerbase.de/downloads/kommunikation/the-bat/",
-    "pubDate": "2026-12-08T19:33:00.000Z"
-  },
-  {
-    "title": "Mozilla Thunderbird 162.0",
-    "link": "https://www.computerbase.de/downloads/kommunikation/mozilla-thunderbird/",
-    "pubDate": "2026-12-08T19:32:00.000Z"
-  },
-  {
-    "title": "Trellix Stinger 26.12.50.1",
-    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/mcafee-labs-stinger/",
-    "pubDate": "2026-12-08T19:32:00.000Z"
-  },
-  {
-    "title": "Mozilla Thunderbird 153.9.0esr",
-    "link": "https://www.computerbase.de/downloads/kommunikation/mozilla-thunderbird/",
-    "pubDate": "2026-12-08T19:31:00.000Z"
-  },
-  {
-    "title": "FileZilla Server 1.13.1",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/filezilla-server/",
-    "pubDate": "2026-12-08T16:16:00.000Z"
-  },
-  {
-    "title": "Eclipse SDK 4.42",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/eclipse-sdk/",
-    "pubDate": "2026-12-08T16:12:00.000Z"
-  },
-  {
-    "title": "Blender 5.3.1",
-    "link": "https://www.computerbase.de/downloads/foto-und-grafik/blender/",
-    "pubDate": "2026-12-08T16:10:00.000Z"
   }
 ]
