@@ -1,5 +1,15 @@
 [
   {
+    "title": "TeamViewer Portable 15.84.8 (pc control, screen sharing) Released",
+    "link": "https://portableapps.com/news/2026-12-10--teamviewer-portable-15.84.8-released",
+    "pubDate": "Thu, 10 Dec 2026 23:19:28 +0000"
+  },
+  {
+    "title": "Mozilla Firefox, Portable Edition Stable 162.0 (web browser) Released",
+    "link": "https://portableapps.com/news/2026-12-10--firefox-portable-162.0-released",
+    "pubDate": "Thu, 10 Dec 2026 15:45:04 +0000"
+  },
+  {
     "title": "TeamViewer Portable 15.84.7 (pc control, screen sharing) Released",
     "link": "https://portableapps.com/news/2026-12-08--teamviewer-portable-15.84.7-released",
     "pubDate": "Tue, 08 Dec 2026 05:45:02 +0000"
@@ -63,15 +73,5 @@
     "title": "Google Chrome Portable 161 Dev (web browser) Released",
     "link": "https://portableapps.com/news/2026-12-05--google-chrome-portable-161-dev-released",
     "pubDate": "Sun, 06 Dec 2026 00:33:05 +0000"
-  },
-  {
-    "title": "Chromium Portable 158.0.8127.108 (web browser) Released",
-    "link": "https://portableapps.com/news/2026-12-05--chromium-portable-158.0.8127.108-released",
-    "pubDate": "Sat, 05 Dec 2026 21:13:45 +0000"
-  },
-  {
-    "title": "Google Chrome Portable 160 Beta (web browser) Released",
-    "link": "https://portableapps.com/news/2026-12-05--google-chrome-portable-160-beta-released",
-    "pubDate": "Sat, 05 Dec 2026 19:17:50 +0000"
   }
 ]

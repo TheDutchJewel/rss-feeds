@@ -1,5 +1,60 @@
 [
     {
+        "title": "Zorin OS Core 18.2",
+        "link": "https://www.gratissoftwaresite.nl/downloads/zorin-os-besturingssysteem-linux",
+        "pubDate": "10 december 2026"
+    },
+    {
+        "title": "Media Player Classic - HC 2.8.6",
+        "link": "https://www.gratissoftwaresite.nl/downloads/media-player-classic-home-cinema-mediaspeler",
+        "pubDate": "10 december 2026"
+    },
+    {
+        "title": "Opera 142.0.6098.9",
+        "link": "https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser",
+        "pubDate": "10 december 2026"
+    },
+    {
+        "title": "Zen Browser 1.25.1b",
+        "link": "https://www.gratissoftwaresite.nl/downloads/zen-browser-web-internet",
+        "pubDate": "10 december 2026"
+    },
+    {
+        "title": "LibreWolf 162.0-1",
+        "link": "https://www.gratissoftwaresite.nl/downloads/librewolf-web-browser-privacy",
+        "pubDate": "10 december 2026"
+    },
+    {
+        "title": "Vivaldi 8.3.4191.55",
+        "link": "https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser",
+        "pubDate": "10 december 2026"
+    },
+    {
+        "title": "Brave 1.101.63",
+        "link": "https://www.gratissoftwaresite.nl/downloads/brave-web-browser-internet-privacy-beveiliging-schilden-trackers-ads",
+        "pubDate": "10 december 2026"
+    },
+    {
+        "title": "Pale Moon 35.1.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/pale-moon-web-browser-internet",
+        "pubDate": "10 december 2026"
+    },
+    {
+        "title": "SyncBack Free 12.2.20.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/syncback-freeware-backup-reservekopie",
+        "pubDate": "10 december 2026"
+    },
+    {
+        "title": "RustDesk 1.5.5",
+        "link": "https://www.gratissoftwaresite.nl/downloads/rustdesk-pc-hulp-op-afstand-remote-desktop",
+        "pubDate": "10 december 2026"
+    },
+    {
+        "title": "Blender 5.3.1 LTS",
+        "link": "https://www.gratissoftwaresite.nl/downloads/blender-3d-animatie-films",
+        "pubDate": "10 december 2026"
+    },
+    {
         "title": "Avast Free Antivirus 26.12",
         "link": "https://www.gratissoftwaresite.nl/downloads/avast-free-anti-virus-virusscanner",
         "pubDate": "10 december 2026"
@@ -75,11 +130,6 @@
         "pubDate": "8 december 2026"
     },
     {
-        "title": "Brave 1.100.62",
-        "link": "https://www.gratissoftwaresite.nl/downloads/brave-web-browser-internet-privacy-beveiliging-schilden-trackers-ads",
-        "pubDate": "8 december 2026"
-    },
-    {
         "title": "TeamViewer 15.84.7",
         "link": "https://www.gratissoftwaresite.nl/downloads/teamviewer-werktuigen-hulp-op-afstand-remote-desktop",
         "pubDate": "7 december 2026"
@@ -87,11 +137,6 @@
     {
         "title": "balena Etcher 2.1.12",
         "link": "https://www.gratissoftwaresite.nl/downloads/etcher-opstartbare-usb-sd-maken-os-installeren",
-        "pubDate": "7 december 2026"
-    },
-    {
-        "title": "RustDesk 1.5.4",
-        "link": "https://www.gratissoftwaresite.nl/downloads/rustdesk-pc-hulp-op-afstand-remote-desktop",
         "pubDate": "7 december 2026"
     },
     {
@@ -165,11 +210,6 @@
         "pubDate": "4 december 2026"
     },
     {
-        "title": "Opera 141.0.6089.55",
-        "link": "https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser",
-        "pubDate": "3 december 2026"
-    },
-    {
         "title": "DaVinci Resolve 21.2.1",
         "link": "https://www.gratissoftwaresite.nl/downloads/davinci-resolve-videobewerking-editor-kleur-correctie",
         "pubDate": "3 december 2026"
@@ -185,11 +225,6 @@
         "pubDate": "3 december 2026"
     },
     {
-        "title": "LibreWolf 161.0.1-1",
-        "link": "https://www.gratissoftwaresite.nl/downloads/librewolf-web-browser-privacy",
-        "pubDate": "3 december 2026"
-    },
-    {
         "title": "Malwarebytes 5.8.2",
         "link": "https://www.gratissoftwaresite.nl/downloads/malwarebytes-anti-malware-anti-spyware-virussen",
         "pubDate": "3 december 2026"
@@ -202,11 +237,6 @@
     {
         "title": "Adobe Reader 26.003.22182",
         "link": "https://www.gratissoftwaresite.nl/downloads/reader-pdf-bekijken",
-        "pubDate": "2 december 2026"
-    },
-    {
-        "title": "Vivaldi 8.3.4191.52",
-        "link": "https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser",
         "pubDate": "2 december 2026"
     },
     {
@@ -253,11 +283,6 @@
         "title": "Wintoys 3.0.258.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/wintoys-tweaks-optimalisatie-werktuigen-tools",
         "pubDate": "1 december 2026"
-    },
-    {
-        "title": "Zen Browser 1.25b",
-        "link": "https://www.gratissoftwaresite.nl/downloads/zen-browser-web-internet",
-        "pubDate": "30 november 2026"
     },
     {
         "title": "FotoSketcher 4.80",
@@ -463,30 +488,5 @@
         "title": "Euro-Office 9.3.8",
         "link": "https://www.gratissoftwaresite.nl/downloads/euro-office-kantoorpakket",
         "pubDate": "14 november 2026"
-    },
-    {
-        "title": "KNMI 5.5.2/5.5.4",
-        "link": "https://www.gratissoftwaresite.nl/downloads/knmi-weer-app-regen-buien-voorspellingen-waarschuwingen",
-        "pubDate": "13 november 2026"
-    },
-    {
-        "title": "Lightworks 2026.1",
-        "link": "https://www.gratissoftwaresite.nl/downloads/lightworks-videobewerking-conversie",
-        "pubDate": "13 november 2026"
-    },
-    {
-        "title": "VirtualDJ Home 2026 build 9746",
-        "link": "https://www.gratissoftwaresite.nl/downloads/virtualdj-muziek-mp3-mixen-geluidsbewerking-audio-dj-vj",
-        "pubDate": "13 november 2026"
-    },
-    {
-        "title": "LibreOffice 26.8.3",
-        "link": "https://www.gratissoftwaresite.nl/downloads/libreoffice-kantoorpakket-writer-calc-impress-draw-math",
-        "pubDate": "12 november 2026"
-    },
-    {
-        "title": "HWiNFO 8.60",
-        "link": "https://www.gratissoftwaresite.nl/downloads/hwinfo-werktuigen-systeeminformatie",
-        "pubDate": "12 november 2026"
     }
 ]
