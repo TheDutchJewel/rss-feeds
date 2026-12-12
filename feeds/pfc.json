@@ -1,5 +1,15 @@
 [
   {
+    "title": "[UPDATE] BitComet v2.23",
+    "link": "https://www.portablefreeware.com/?id=353&ts=1797011801",
+    "pubDate": "Fri, 11 Dec 2026 17:56:41 +0000"
+  },
+  {
+    "title": "[UPDATE] AutoHotkey v2.0.34",
+    "link": "https://www.portablefreeware.com/?id=217&ts=1797005635",
+    "pubDate": "Fri, 11 Dec 2026 16:13:55 +0000"
+  },
+  {
     "title": "[UPDATE] Vivaldi v8.3.4191.57",
     "link": "https://www.portablefreeware.com/?id=2869&ts=1796998413",
     "pubDate": "Fri, 11 Dec 2026 14:13:33 +0000"
@@ -80,7 +90,7 @@
     "pubDate": "Sun, 06 Dec 2026 15:15:30 +0000"
   },
   {
-    "title": "[UPDATE] Startup Monitor 64 v4.179",
+    "title": "[UPDATE] Startup Monitor 64 v4.184",
     "link": "https://www.portablefreeware.com/?id=3136&ts=1796563213",
     "pubDate": "Sun, 06 Dec 2026 13:20:13 +0000"
   },
@@ -228,11 +238,6 @@
     "title": "[UPDATE] Text Editor Pro v38.1.1",
     "link": "https://www.portablefreeware.com/?id=2706&ts=1795972043",
     "pubDate": "Sun, 29 Nov 2026 17:07:23 +0000"
-  },
-  {
-    "title": "[UPDATE] AutoHotkey v2.0.33",
-    "link": "https://www.portablefreeware.com/?id=217&ts=1795947585",
-    "pubDate": "Sun, 29 Nov 2026 10:19:45 +0000"
   },
   {
     "title": "[NEW] CubicAdventurer v1.07",
@@ -493,10 +498,5 @@
     "title": "[UPDATE] paint.net v5.2",
     "link": "https://www.portablefreeware.com/?id=2904&ts=1794546933",
     "pubDate": "Fri, 13 Nov 2026 05:15:33 +0000"
-  },
-  {
-    "title": "[UPDATE] MACAddressView v1.56",
-    "link": "https://www.portablefreeware.com/?id=1631&ts=1794546900",
-    "pubDate": "Fri, 13 Nov 2026 05:15:00 +0000"
   }
 ]

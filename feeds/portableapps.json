@@ -1,5 +1,20 @@
 [
   {
+    "title": "Mozilla Firefox Developer Edition, Portable 163b1 (web browser) Released",
+    "link": "https://portableapps.com/news/2026-12-11--firefox-portable-developer-163b1-released",
+    "pubDate": "Fri, 11 Dec 2026 19:37:28 +0000"
+  },
+  {
+    "title": "Mozilla Firefox, Portable Edition 163.0 Beta 1 (web browser) Released",
+    "link": "https://portableapps.com/news/2026-12-11--firefox-portable-163.0-beta-1-released",
+    "pubDate": "Fri, 11 Dec 2026 19:32:01 +0000"
+  },
+  {
+    "title": "Google Chrome Portable 159.0.8154.59 Stable (web browser) Released",
+    "link": "https://portableapps.com/news/2026-12-11--google-chrome-portable-159.0.8154.59-released",
+    "pubDate": "Fri, 11 Dec 2026 19:28:31 +0000"
+  },
+  {
     "title": "TeamViewer Portable 15.84.8 (pc control, screen sharing) Released",
     "link": "https://portableapps.com/news/2026-12-10--teamviewer-portable-15.84.8-released",
     "pubDate": "Thu, 10 Dec 2026 23:19:28 +0000"
@@ -58,20 +73,5 @@
     "title": "Attribute Changer Portable 11.51 (modify file/folder attributes) Released",
     "link": "https://portableapps.com/news/2026-12-05--attribute-changer-portable-11.51-released",
     "pubDate": "Sun, 06 Dec 2026 01:24:08 +0000"
-  },
-  {
-    "title": "TeamViewer Portable 15.84.6 (pc control, screen sharing) Released",
-    "link": "https://portableapps.com/news/2026-12-05--teamviewer-portable-15.84.6-released",
-    "pubDate": "Sun, 06 Dec 2026 00:55:48 +0000"
-  },
-  {
-    "title": "LibreWolf Portable 161.0.1-1 (web browser) Released",
-    "link": "https://portableapps.com/news/2026-12-05--librewolf-portable-161.0.1-1-released",
-    "pubDate": "Sun, 06 Dec 2026 00:34:24 +0000"
-  },
-  {
-    "title": "Google Chrome Portable 161 Dev (web browser) Released",
-    "link": "https://portableapps.com/news/2026-12-05--google-chrome-portable-161-dev-released",
-    "pubDate": "Sun, 06 Dec 2026 00:33:05 +0000"
   }
 ]

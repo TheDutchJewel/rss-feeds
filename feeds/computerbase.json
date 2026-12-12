@@ -1,5 +1,35 @@
 [
   {
+    "title": "Nobara Linux 44 2026-12-11",
+    "link": "https://www.computerbase.de/downloads/betriebssysteme/nobara-linux/",
+    "pubDate": "2026-12-11T20:17:00.000Z"
+  },
+  {
+    "title": "TeamSpeak 6.0.0-beta5.3",
+    "link": "https://www.computerbase.de/downloads/kommunikation/teamspeak/",
+    "pubDate": "2026-12-11T19:05:00.000Z"
+  },
+  {
+    "title": "Heroic Games Launcher 3.0.0 Beta 3",
+    "link": "https://www.computerbase.de/downloads/games/heroic-games-launcher/",
+    "pubDate": "2026-12-11T19:03:00.000Z"
+  },
+  {
+    "title": "Epic Games Launcher 0.134.0 Preview",
+    "link": "https://www.computerbase.de/downloads/games/epic-games-launcher/",
+    "pubDate": "2026-12-11T19:02:00.000Z"
+  },
+  {
+    "title": "foobar2000 v2.26.4 preview 2026-12-11",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/foobar2000/",
+    "pubDate": "2026-12-11T19:02:00.000Z"
+  },
+  {
+    "title": "Intel Arc & Xe Grafiktreiber 32.0.101.9261 WHQL",
+    "link": "https://www.computerbase.de/downloads/treiber/grafikkarten/intel-grafiktreiber/",
+    "pubDate": "2026-12-11T16:48:00.000Z"
+  },
+  {
     "title": "Mozilla Firefox 163.0 Beta 3",
     "link": "https://www.computerbase.de/downloads/browser/mozilla-firefox/",
     "pubDate": "2026-12-11T15:39:00.000Z"
@@ -115,11 +145,6 @@
     "pubDate": "2026-12-10T18:44:00.000Z"
   },
   {
-    "title": "Epic Games Launcher 0.133.0 Preview",
-    "link": "https://www.computerbase.de/downloads/games/epic-games-launcher/",
-    "pubDate": "2026-12-10T18:41:00.000Z"
-  },
-  {
     "title": "Box Drive 2.56",
     "link": "https://www.computerbase.de/downloads/office/dateimanager/box-drive/",
     "pubDate": "2026-12-10T18:41:00.000Z"
@@ -205,11 +230,6 @@
     "pubDate": "2026-12-10T16:54:00.000Z"
   },
   {
-    "title": "foobar2000 v2.26.4 preview 2026-12-10",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/foobar2000/",
-    "pubDate": "2026-12-10T16:52:00.000Z"
-  },
-  {
     "title": "Geek Uninstaller 1.6.1.201",
     "link": "https://www.computerbase.de/downloads/systemtools/geek-uninstaller/",
     "pubDate": "2026-12-10T16:51:00.000Z"
@@ -228,25 +248,5 @@
     "title": "Process Explorer 17.22",
     "link": "https://www.computerbase.de/downloads/systemtools/process-explorer/",
     "pubDate": "2026-12-10T05:49:00.000Z"
-  },
-  {
-    "title": "Google Chrome 160.0.8195.19 Beta",
-    "link": "https://www.computerbase.de/downloads/browser/google-chrome/",
-    "pubDate": "2026-12-09T20:19:00.000Z"
-  },
-  {
-    "title": "UniGetUI 2027.1.0",
-    "link": "https://www.computerbase.de/downloads/systemtools/unigetui/",
-    "pubDate": "2026-12-09T20:17:00.000Z"
-  },
-  {
-    "title": "Cinebench 2026.1.5",
-    "link": "https://www.computerbase.de/downloads/benchmarks/cinebench/",
-    "pubDate": "2026-12-09T19:26:00.000Z"
-  },
-  {
-    "title": "Evernote 11.46.6",
-    "link": "https://www.computerbase.de/downloads/office/evernote/",
-    "pubDate": "2026-12-09T19:18:00.000Z"
   }
 ]
