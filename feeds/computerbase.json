@@ -1,5 +1,75 @@
 [
   {
+    "title": "mp3Tag 3.37.1 Beta 6",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/mp3tag/",
+    "pubDate": "2026-12-12T21:07:00.000Z"
+  },
+  {
+    "title": "Viddly 7.3.1",
+    "link": "https://www.computerbase.de/downloads/office/dateitransfer/viddly/",
+    "pubDate": "2026-12-12T20:58:00.000Z"
+  },
+  {
+    "title": "Fan Control V289",
+    "link": "https://www.computerbase.de/downloads/systemtools/fan-control/",
+    "pubDate": "2026-12-12T20:58:00.000Z"
+  },
+  {
+    "title": "Windows 11 Kumulatives Update 24H2/25H2/26H2 (Build 26300.10253) KB5143899 OOB (Win 11)",
+    "link": "https://www.computerbase.de/downloads/betriebssysteme/windows-11-kumulatives-update/",
+    "pubDate": "2026-12-12T18:34:00.000Z"
+  },
+  {
+    "title": "Windows 11 Kumulatives Update 26H1 (Build 28000.3784) KB5143901 OOB (Win 11)",
+    "link": "https://www.computerbase.de/downloads/betriebssysteme/windows-11-kumulatives-update/",
+    "pubDate": "2026-12-12T18:33:00.000Z"
+  },
+  {
+    "title": "Dropbox 283.3.6202 Beta",
+    "link": "https://www.computerbase.de/downloads/office/dateimanager/dropbox/",
+    "pubDate": "2026-12-12T18:31:00.000Z"
+  },
+  {
+    "title": "HyperSnap 10.5.7",
+    "link": "https://www.computerbase.de/downloads/foto-und-grafik/hypersnap/",
+    "pubDate": "2026-12-12T17:55:00.000Z"
+  },
+  {
+    "title": "Windows 11 Media Creation Tool 26H2 (Build 26300.10251)",
+    "link": "https://www.computerbase.de/downloads/betriebssysteme/windows-11-media-creation-tool/",
+    "pubDate": "2026-12-12T14:50:00.000Z"
+  },
+  {
+    "title": "LocalSend 1.19.1",
+    "link": "https://www.computerbase.de/downloads/office/dateitransfer/localsend/",
+    "pubDate": "2026-12-12T14:46:00.000Z"
+  },
+  {
+    "title": "Adobe AIR Runtime 51.5.1.2",
+    "link": "https://www.computerbase.de/downloads/systemtools/adobe-air-runtime/",
+    "pubDate": "2026-12-12T13:18:00.000Z"
+  },
+  {
+    "title": "FreeBSD 15.2",
+    "link": "https://www.computerbase.de/downloads/betriebssysteme/freebsd/",
+    "pubDate": "2026-12-12T09:47:00.000Z"
+  },
+  {
+    "title": "Avast Free Antivirus 26.12.11261 Beta",
+    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/avast-free-antivirus/",
+    "pubDate": "2026-12-12T09:46:00.000Z"
+  },
+  {
+    "title": "scrcpy 5.1",
+    "link": "https://www.computerbase.de/downloads/office/scrcpy/",
+    "pubDate": "2026-12-12T09:46:00.000Z"
+  },
+  {
+    "title": "Bandizip 8.01 Beta 4",
+    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
+    "pubDate": "2026-12-12T09:45:00.000Z"
+  },
+  {
     "title": "Nobara Linux 44 2026-12-11",
     "link": "https://www.computerbase.de/downloads/betriebssysteme/nobara-linux/",
     "pubDate": "2026-12-11T20:17:00.000Z"
@@ -35,11 +105,6 @@
     "pubDate": "2026-12-11T15:39:00.000Z"
   },
   {
-    "title": "Viddly 7.3.0",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/viddly/",
-    "pubDate": "2026-12-11T15:16:00.000Z"
-  },
-  {
     "title": "MSI Center 2.0.77.0",
     "link": "https://www.computerbase.de/downloads/systemtools/msi-center/",
     "pubDate": "2026-12-11T15:15:00.000Z"
@@ -48,11 +113,6 @@
     "title": "Opera GX 142.0.6098.36 Early Access",
     "link": "https://www.computerbase.de/downloads/browser/opera-gx/",
     "pubDate": "2026-12-11T15:14:00.000Z"
-  },
-  {
-    "title": "Bandizip 8.01 Beta 2",
-    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
-    "pubDate": "2026-12-11T15:13:00.000Z"
   },
   {
     "title": "WhatsApp 2.26.49.22 (macOS)",
@@ -68,16 +128,6 @@
     "title": "Asus GPU Tweak III v2.2.4.3",
     "link": "https://www.computerbase.de/downloads/systemtools/grafikkarten/asus-gpu-tweak/",
     "pubDate": "2026-12-11T15:11:00.000Z"
-  },
-  {
-    "title": "Windows 11 Kumulatives Update 24H2/25H2/26H2 (Build 26300.10251) KB5143579 OOB (Win 11)",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/windows-11-kumulatives-update/",
-    "pubDate": "2026-12-11T06:22:00.000Z"
-  },
-  {
-    "title": "Windows 11 Kumulatives Update 26H1 (Build 28000.3782) KB5143578 OOB (Win 11)",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/windows-11-kumulatives-update/",
-    "pubDate": "2026-12-11T06:19:00.000Z"
   },
   {
     "title": "Windows 10 Kumulatives Update 21H2/22H2 (Build 19045.7944) KB5143583 OOB (Win 10)",
@@ -198,55 +248,5 @@
     "title": "HWiNFO 8.61 Build 6140 Beta",
     "link": "https://www.computerbase.de/downloads/systemtools/hwinfo/",
     "pubDate": "2026-12-10T17:08:00.000Z"
-  },
-  {
-    "title": "Opera 142.0.6098.32",
-    "link": "https://www.computerbase.de/downloads/browser/opera/",
-    "pubDate": "2026-12-10T17:06:00.000Z"
-  },
-  {
-    "title": "Carbon Copy Cloner 7.2.3 (macOS)",
-    "link": "https://www.computerbase.de/downloads/sicherheit/backup/carbon-copy-cloner/",
-    "pubDate": "2026-12-10T17:05:00.000Z"
-  },
-  {
-    "title": "XMPlay 4.1.0.20 Beta",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/xmplay/",
-    "pubDate": "2026-12-10T17:04:00.000Z"
-  },
-  {
-    "title": "Nextcloud Server 35.0.4 (Linux)",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/nextcloud/",
-    "pubDate": "2026-12-10T16:56:00.000Z"
-  },
-  {
-    "title": "jv16 PowerTools 9.0.0.1583",
-    "link": "https://www.computerbase.de/downloads/systemtools/jv16-powertools/",
-    "pubDate": "2026-12-10T16:55:00.000Z"
-  },
-  {
-    "title": "Vivaldi 8.3 Build 4191.57",
-    "link": "https://www.computerbase.de/downloads/browser/vivaldi/",
-    "pubDate": "2026-12-10T16:54:00.000Z"
-  },
-  {
-    "title": "Geek Uninstaller 1.6.1.201",
-    "link": "https://www.computerbase.de/downloads/systemtools/geek-uninstaller/",
-    "pubDate": "2026-12-10T16:51:00.000Z"
-  },
-  {
-    "title": "EditPad Lite 8.6.2",
-    "link": "https://www.computerbase.de/downloads/office/editoren/editpad-lite/",
-    "pubDate": "2026-12-10T05:52:00.000Z"
-  },
-  {
-    "title": "Autoruns 14.31",
-    "link": "https://www.computerbase.de/downloads/systemtools/autoruns/",
-    "pubDate": "2026-12-10T05:50:00.000Z"
-  },
-  {
-    "title": "Process Explorer 17.22",
-    "link": "https://www.computerbase.de/downloads/systemtools/process-explorer/",
-    "pubDate": "2026-12-10T05:49:00.000Z"
   }
 ]

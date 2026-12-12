@@ -1,5 +1,20 @@
 [
   {
+    "title": "ChatGPT updated to 26.1209.4107.",
+    "link": "https://ninite.com/chatgpt/",
+    "pubDate": "Sat, 12 Dec 2026 23:31:22 -0000"
+  },
+  {
+    "title": "OneDrive updated to 26.218.1108.0006.",
+    "link": "https://ninite.com/onedrive/",
+    "pubDate": "Sat, 12 Dec 2026 22:46:23 -0000"
+  },
+  {
+    "title": "PDF-XChange Editor updated to 11.1.2.0.",
+    "link": "https://ninite.com/pdfxchangeeditor/",
+    "pubDate": "Sat, 12 Dec 2026 17:23:23 -0000"
+  },
+  {
     "title": "ChatGPT updated to 26.1209.2770.",
     "link": "https://ninite.com/chatgpt/",
     "pubDate": "Sat, 12 Dec 2026 07:09:51 -0000"
@@ -193,60 +208,5 @@
     "title": "Cursor updated to 3.33.36.",
     "link": "https://ninite.com/cursor/",
     "pubDate": "Wed, 09 Dec 2026 00:22:46 -0000"
-  },
-  {
-    "title": "ASP.NET Core Runtime x64 10 updated to 10.0.16.36719.",
-    "link": "https://ninite.com/aspnetx10/",
-    "pubDate": "Tue, 08 Dec 2026 22:05:00 -0000"
-  },
-  {
-    "title": ".NET Desktop Runtime x64 10 updated to 10.0.16.50000.",
-    "link": "https://ninite.com/.netx10/",
-    "pubDate": "Tue, 08 Dec 2026 21:49:47 -0000"
-  },
-  {
-    "title": "ASP.NET Core Runtime arm64 10 updated to 10.0.16.36719.",
-    "link": "https://ninite.com/aspneta10/",
-    "pubDate": "Tue, 08 Dec 2026 21:48:27 -0000"
-  },
-  {
-    "title": "Telegram updated to 7.5.2.",
-    "link": "https://ninite.com/telegram/",
-    "pubDate": "Tue, 08 Dec 2026 21:29:01 -0000"
-  },
-  {
-    "title": ".NET Desktop Runtime arm64 10 updated to 10.0.16.50000.",
-    "link": "https://ninite.com/.neta10/",
-    "pubDate": "Tue, 08 Dec 2026 21:04:48 -0000"
-  },
-  {
-    "title": "balenaEtcher updated to 2.1.12.",
-    "link": "https://ninite.com/balenaetcher/",
-    "pubDate": "Tue, 08 Dec 2026 20:58:24 -0000"
-  },
-  {
-    "title": ".NET Desktop Runtime 10 updated to 10.0.16.50000.",
-    "link": "https://ninite.com/.net10/",
-    "pubDate": "Tue, 08 Dec 2026 20:48:37 -0000"
-  },
-  {
-    "title": "ASP.NET Core Runtime 10 updated to 10.0.16.36719.",
-    "link": "https://ninite.com/aspnet10/",
-    "pubDate": "Tue, 08 Dec 2026 20:47:28 -0000"
-  },
-  {
-    "title": "Paint.NET updated to 5.201.9838.33063.",
-    "link": "https://ninite.com/paint.net/",
-    "pubDate": "Tue, 08 Dec 2026 20:46:56 -0000"
-  },
-  {
-    "title": "Blender updated to 5.3.1.",
-    "link": "https://ninite.com/blender/",
-    "pubDate": "Tue, 08 Dec 2026 20:46:25 -0000"
-  },
-  {
-    "title": "Chrome updated to 159.0.8154.59.",
-    "link": "https://ninite.com/chrome/",
-    "pubDate": "Tue, 08 Dec 2026 20:28:21 -0000"
   }
 ]
