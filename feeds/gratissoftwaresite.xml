@@ -5,6 +5,18 @@
     <link>https://www.gratissoftwaresite.nl/downloads/nieuwe-updates</link>
     <description>Nieuwste software-updates van GratisSoftwareSite</description>
     <item>
+      <title>LocalSend 1.19.1</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/localsend-bestandsoverdracht-apparaten-airdrop</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/localsend-bestandsoverdracht-apparaten-airdrop</guid>
+      <pubDate>13 december 2026</pubDate>
+    </item>
+    <item>
+      <title>Double Commander 1.2.12</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/doublecommander-bestanden-beheer-verkenner-vensters-werktuigen</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/doublecommander-bestanden-beheer-verkenner-vensters-werktuigen</guid>
+      <pubDate>13 december 2026</pubDate>
+    </item>
+    <item>
       <title>CloneZilla 3.5.3-7</title>
       <link>https://www.gratissoftwaresite.nl/downloads/clonezilla-backup-kloon-image-data-transfer-pc</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/clonezilla-backup-kloon-image-data-transfer-pc</guid>
@@ -473,12 +485,6 @@
       <pubDate>26 november 2026</pubDate>
     </item>
     <item>
-      <title>LocalSend 1.19.0</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/localsend-bestandsoverdracht-apparaten-airdrop</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/localsend-bestandsoverdracht-apparaten-airdrop</guid>
-      <pubDate>26 november 2026</pubDate>
-    </item>
-    <item>
       <title>OBS Studio 33.0.3</title>
       <link>https://www.gratissoftwaresite.nl/downloads/obs-studio-schermopnamen-opnemen-streamen-video-webcam</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/obs-studio-schermopnamen-opnemen-streamen-video-webcam</guid>
@@ -585,12 +591,6 @@
       <link>https://www.gratissoftwaresite.nl/downloads/nextcloud-office-kantoorpakket</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/nextcloud-office-kantoorpakket</guid>
       <pubDate>16 november 2026</pubDate>
-    </item>
-    <item>
-      <title>HomeBank 5.10.4</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/homebank-boekhouding-financieel</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/homebank-boekhouding-financieel</guid>
-      <pubDate>15 november 2026</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,10 @@
 [
   {
+    "title": "ChatGPT updated to 26.1209.5187.",
+    "link": "https://ninite.com/chatgpt/",
+    "pubDate": "Sun, 13 Dec 2026 07:31:32 -0000"
+  },
+  {
     "title": "ChatGPT updated to 26.1209.4107.",
     "link": "https://ninite.com/chatgpt/",
     "pubDate": "Sat, 12 Dec 2026 23:31:22 -0000"
@@ -203,10 +208,5 @@
     "title": "RustDesk updated to 1.5.5.",
     "link": "https://ninite.com/rustdesk/",
     "pubDate": "Wed, 09 Dec 2026 02:11:59 -0000"
-  },
-  {
-    "title": "Cursor updated to 3.33.36.",
-    "link": "https://ninite.com/cursor/",
-    "pubDate": "Wed, 09 Dec 2026 00:22:46 -0000"
   }
 ]

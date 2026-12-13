@@ -1,5 +1,20 @@
 [
   {
+    "title": "Tunnelblick 10.1 Beta 6 (macOS)",
+    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/tunnelblick/",
+    "pubDate": "2026-12-13T08:49:00.000Z"
+  },
+  {
+    "title": "MediaMonkey 2027.0.0.3536 Beta",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/mediamonkey/",
+    "pubDate": "2026-12-13T08:49:00.000Z"
+  },
+  {
+    "title": "Bandizip 8.01 Beta 7",
+    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
+    "pubDate": "2026-12-13T08:48:00.000Z"
+  },
+  {
     "title": "mp3Tag 3.37.1 Beta 6",
     "link": "https://www.computerbase.de/downloads/audio-und-video/mp3tag/",
     "pubDate": "2026-12-12T21:07:00.000Z"
@@ -63,11 +78,6 @@
     "title": "scrcpy 5.1",
     "link": "https://www.computerbase.de/downloads/office/scrcpy/",
     "pubDate": "2026-12-12T09:46:00.000Z"
-  },
-  {
-    "title": "Bandizip 8.01 Beta 4",
-    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
-    "pubDate": "2026-12-12T09:45:00.000Z"
   },
   {
     "title": "Nobara Linux 44 2026-12-11",
@@ -138,11 +148,6 @@
     "title": "Microsoft Edge 159.0.4402.55",
     "link": "https://www.computerbase.de/downloads/browser/microsoft-edge/",
     "pubDate": "2026-12-11T06:08:00.000Z"
-  },
-  {
-    "title": "Tunnelblick 10.1 Beta 5 (macOS)",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/tunnelblick/",
-    "pubDate": "2026-12-11T06:06:00.000Z"
   },
   {
     "title": "FrostWire 7.2.0",
@@ -243,10 +248,5 @@
     "title": "TeamViewer Host 15.84.8",
     "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/teamviewer/",
     "pubDate": "2026-12-10T17:09:00.000Z"
-  },
-  {
-    "title": "HWiNFO 8.61 Build 6140 Beta",
-    "link": "https://www.computerbase.de/downloads/systemtools/hwinfo/",
-    "pubDate": "2026-12-10T17:08:00.000Z"
   }
 ]
