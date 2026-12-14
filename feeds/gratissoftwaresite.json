@@ -1,5 +1,25 @@
 [
     {
+        "title": "O&O ShutUp10 3.8.1146",
+        "link": "https://www.gratissoftwaresite.nl/downloads/oo-shutup10-privacy-extra-beveiliging-phone-home",
+        "pubDate": "14 december 2026"
+    },
+    {
+        "title": "Chasys Photo 5.44.01",
+        "link": "https://www.gratissoftwaresite.nl/downloads/chasys-draw-image-editing-suite-tekenen-fotobewerking-batch-conversie-raw",
+        "pubDate": "14 december 2026"
+    },
+    {
+        "title": "WinScript 3.0.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/winscript-tweaks-werktuigen-optimalisatie",
+        "pubDate": "14 december 2026"
+    },
+    {
+        "title": "7-Zip Next 1.7.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/7-zip-next-compressie",
+        "pubDate": "14 december 2026"
+    },
+    {
         "title": "LocalSend 1.19.1",
         "link": "https://www.gratissoftwaresite.nl/downloads/localsend-bestandsoverdracht-apparaten-airdrop",
         "pubDate": "13 december 2026"
@@ -445,11 +465,6 @@
         "pubDate": "19 november 2026"
     },
     {
-        "title": "WinScript 2.29.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/winscript-tweaks-werktuigen-optimalisatie",
-        "pubDate": "19 november 2026"
-    },
-    {
         "title": "Java 8 update 513",
         "link": "https://www.gratissoftwaresite.nl/downloads/java-jre-plugin",
         "pubDate": "18 november 2026"
@@ -468,25 +483,5 @@
         "title": "Shotcut 26.11.15",
         "link": "https://www.gratissoftwaresite.nl/downloads/shotcut-videobewerking-editor-tijdlijn-key-frames",
         "pubDate": "17 november 2026"
-    },
-    {
-        "title": "foobar2000 2.26.3",
-        "link": "https://www.gratissoftwaresite.nl/downloads/foobar2000-muziekspeler-mp3",
-        "pubDate": "17 november 2026"
-    },
-    {
-        "title": "Franz 6.11.3",
-        "link": "https://www.gratissoftwaresite.nl/downloads/franz-chat-instant-messenger-whatsapp-facebook-skype-hangouts-telegram",
-        "pubDate": "16 november 2026"
-    },
-    {
-        "title": "FileZilla 3.72.1",
-        "link": "https://www.gratissoftwaresite.nl/downloads/filezilla-ftp-client-website-beheer",
-        "pubDate": "16 november 2026"
-    },
-    {
-        "title": "Nextcloud Office 9.3.8",
-        "link": "https://www.gratissoftwaresite.nl/downloads/nextcloud-office-kantoorpakket",
-        "pubDate": "16 november 2026"
     }
 ]

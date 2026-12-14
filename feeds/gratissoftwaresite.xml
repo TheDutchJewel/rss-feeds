@@ -5,6 +5,30 @@
     <link>https://www.gratissoftwaresite.nl/downloads/nieuwe-updates</link>
     <description>Nieuwste software-updates van GratisSoftwareSite</description>
     <item>
+      <title>OO ShutUp10 3.8.1146</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/oo-shutup10-privacy-extra-beveiliging-phone-home</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/oo-shutup10-privacy-extra-beveiliging-phone-home</guid>
+      <pubDate>14 december 2026</pubDate>
+    </item>
+    <item>
+      <title>Chasys Photo 5.44.01</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/chasys-draw-image-editing-suite-tekenen-fotobewerking-batch-conversie-raw</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/chasys-draw-image-editing-suite-tekenen-fotobewerking-batch-conversie-raw</guid>
+      <pubDate>14 december 2026</pubDate>
+    </item>
+    <item>
+      <title>WinScript 3.0.0</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/winscript-tweaks-werktuigen-optimalisatie</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/winscript-tweaks-werktuigen-optimalisatie</guid>
+      <pubDate>14 december 2026</pubDate>
+    </item>
+    <item>
+      <title>7-Zip Next 1.7.0</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/7-zip-next-compressie</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/7-zip-next-compressie</guid>
+      <pubDate>14 december 2026</pubDate>
+    </item>
+    <item>
       <title>LocalSend 1.19.1</title>
       <link>https://www.gratissoftwaresite.nl/downloads/localsend-bestandsoverdracht-apparaten-airdrop</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/localsend-bestandsoverdracht-apparaten-airdrop</guid>
@@ -539,12 +563,6 @@
       <pubDate>19 november 2026</pubDate>
     </item>
     <item>
-      <title>WinScript 2.29.0</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/winscript-tweaks-werktuigen-optimalisatie</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/winscript-tweaks-werktuigen-optimalisatie</guid>
-      <pubDate>19 november 2026</pubDate>
-    </item>
-    <item>
       <title>Java 8 update 513</title>
       <link>https://www.gratissoftwaresite.nl/downloads/java-jre-plugin</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/java-jre-plugin</guid>
@@ -567,30 +585,6 @@
       <link>https://www.gratissoftwaresite.nl/downloads/shotcut-videobewerking-editor-tijdlijn-key-frames</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/shotcut-videobewerking-editor-tijdlijn-key-frames</guid>
       <pubDate>17 november 2026</pubDate>
-    </item>
-    <item>
-      <title>foobar2000 2.26.3</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/foobar2000-muziekspeler-mp3</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/foobar2000-muziekspeler-mp3</guid>
-      <pubDate>17 november 2026</pubDate>
-    </item>
-    <item>
-      <title>Franz 6.11.3</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/franz-chat-instant-messenger-whatsapp-facebook-skype-hangouts-telegram</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/franz-chat-instant-messenger-whatsapp-facebook-skype-hangouts-telegram</guid>
-      <pubDate>16 november 2026</pubDate>
-    </item>
-    <item>
-      <title>FileZilla 3.72.1</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/filezilla-ftp-client-website-beheer</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/filezilla-ftp-client-website-beheer</guid>
-      <pubDate>16 november 2026</pubDate>
-    </item>
-    <item>
-      <title>Nextcloud Office 9.3.8</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/nextcloud-office-kantoorpakket</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/nextcloud-office-kantoorpakket</guid>
-      <pubDate>16 november 2026</pubDate>
     </item>
   </channel>
 </rss>
