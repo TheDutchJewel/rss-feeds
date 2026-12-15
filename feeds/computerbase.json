@@ -1,5 +1,100 @@
 [
   {
+    "title": "FotoSketcher Studio 4.90 Beta 1",
+    "link": "https://www.computerbase.de/downloads/foto-und-grafik/fotosketcher/",
+    "pubDate": "2026-12-15T06:14:00.000Z"
+  },
+  {
+    "title": "MiniTool MovieMaker Free 9.1",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/minitool-moviemaker/",
+    "pubDate": "2026-12-15T06:12:00.000Z"
+  },
+  {
+    "title": "Everything 1.5.0.1426 Beta",
+    "link": "https://www.computerbase.de/downloads/office/dateimanager/everything/",
+    "pubDate": "2026-12-15T05:55:00.000Z"
+  },
+  {
+    "title": "Visual Studio 2017 v15.9.87",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/visual-studio-2017/",
+    "pubDate": "2026-12-14T21:38:00.000Z"
+  },
+  {
+    "title": "Visual Studio 2019 v16.11.65",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/visual-studio-2019/",
+    "pubDate": "2026-12-14T21:38:00.000Z"
+  },
+  {
+    "title": "Visual Studio 2022 v17.14.47",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/visual-studio-2022/",
+    "pubDate": "2026-12-14T21:37:00.000Z"
+  },
+  {
+    "title": "Visual Studio 2026 v18.13.1",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/visual-studio-2026/",
+    "pubDate": "2026-12-14T21:36:00.000Z"
+  },
+  {
+    "title": "Telegram Desktop 7.5.3",
+    "link": "https://www.computerbase.de/downloads/kommunikation/telegram-desktop/",
+    "pubDate": "2026-12-14T19:23:00.000Z"
+  },
+  {
+    "title": "Google Drive for desktop 135.0.1",
+    "link": "https://www.computerbase.de/downloads/office/dateimanager/google-drive/",
+    "pubDate": "2026-12-14T19:21:00.000Z"
+  },
+  {
+    "title": "Google Drive for desktop 135.0.1 ARM64-Beta (Win 11)",
+    "link": "https://www.computerbase.de/downloads/office/dateimanager/google-drive/",
+    "pubDate": "2026-12-14T19:21:00.000Z"
+  },
+  {
+    "title": "Viber für Desktop 29.9.2.0",
+    "link": "https://www.computerbase.de/downloads/kommunikation/viber-fuer-desktop/",
+    "pubDate": "2026-12-14T19:20:00.000Z"
+  },
+  {
+    "title": "Sandboxie Plus 1.19.2",
+    "link": "https://www.computerbase.de/downloads/sicherheit/sandboxie/",
+    "pubDate": "2026-12-14T18:40:00.000Z"
+  },
+  {
+    "title": "Sandboxie Classic 5.74.2",
+    "link": "https://www.computerbase.de/downloads/sicherheit/sandboxie/",
+    "pubDate": "2026-12-14T18:39:00.000Z"
+  },
+  {
+    "title": "Trellix Stinger 26.12.51.1",
+    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/mcafee-labs-stinger/",
+    "pubDate": "2026-12-14T18:38:00.000Z"
+  },
+  {
+    "title": "HyperSnap 10.5.8",
+    "link": "https://www.computerbase.de/downloads/foto-und-grafik/hypersnap/",
+    "pubDate": "2026-12-14T18:37:00.000Z"
+  },
+  {
+    "title": "croc 11.7.3",
+    "link": "https://www.computerbase.de/downloads/office/dateitransfer/croc/",
+    "pubDate": "2026-12-14T18:36:00.000Z"
+  },
+  {
+    "title": "Mozilla Thunderbird 163.0 Beta 3",
+    "link": "https://www.computerbase.de/downloads/kommunikation/mozilla-thunderbird/",
+    "pubDate": "2026-12-14T18:36:00.000Z"
+  },
+  {
+    "title": "Epic Games Launcher 0.135.0 Preview",
+    "link": "https://www.computerbase.de/downloads/games/epic-games-launcher/",
+    "pubDate": "2026-12-14T18:35:00.000Z"
+  },
+  {
+    "title": "K-Lite Codec Pack Update 20.2.9",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/k-lite-codec-pack/",
+    "pubDate": "2026-12-14T18:35:00.000Z"
+  },
+  {
     "title": "Adobe Creative Cloud 6.11.1.1.9",
     "link": "https://www.computerbase.de/downloads/foto-und-grafik/adobe-creative-cloud/",
     "pubDate": "2026-12-14T16:16:00.000Z"
@@ -145,11 +240,6 @@
     "pubDate": "2026-12-12T18:31:00.000Z"
   },
   {
-    "title": "HyperSnap 10.5.7",
-    "link": "https://www.computerbase.de/downloads/foto-und-grafik/hypersnap/",
-    "pubDate": "2026-12-12T17:55:00.000Z"
-  },
-  {
     "title": "Windows 11 Media Creation Tool 26H2 (Build 26300.10251)",
     "link": "https://www.computerbase.de/downloads/betriebssysteme/windows-11-media-creation-tool/",
     "pubDate": "2026-12-12T14:50:00.000Z"
@@ -158,95 +248,5 @@
     "title": "LocalSend 1.19.1",
     "link": "https://www.computerbase.de/downloads/office/dateitransfer/localsend/",
     "pubDate": "2026-12-12T14:46:00.000Z"
-  },
-  {
-    "title": "Adobe AIR Runtime 51.5.1.2",
-    "link": "https://www.computerbase.de/downloads/systemtools/adobe-air-runtime/",
-    "pubDate": "2026-12-12T13:18:00.000Z"
-  },
-  {
-    "title": "FreeBSD 15.2",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/freebsd/",
-    "pubDate": "2026-12-12T09:47:00.000Z"
-  },
-  {
-    "title": "Avast Free Antivirus 26.12.11261 Beta",
-    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/avast-free-antivirus/",
-    "pubDate": "2026-12-12T09:46:00.000Z"
-  },
-  {
-    "title": "scrcpy 5.1",
-    "link": "https://www.computerbase.de/downloads/office/scrcpy/",
-    "pubDate": "2026-12-12T09:46:00.000Z"
-  },
-  {
-    "title": "Nobara Linux 44 2026-12-11",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/nobara-linux/",
-    "pubDate": "2026-12-11T20:17:00.000Z"
-  },
-  {
-    "title": "TeamSpeak 6.0.0-beta5.3",
-    "link": "https://www.computerbase.de/downloads/kommunikation/teamspeak/",
-    "pubDate": "2026-12-11T19:05:00.000Z"
-  },
-  {
-    "title": "Heroic Games Launcher 3.0.0 Beta 3",
-    "link": "https://www.computerbase.de/downloads/games/heroic-games-launcher/",
-    "pubDate": "2026-12-11T19:03:00.000Z"
-  },
-  {
-    "title": "Epic Games Launcher 0.134.0 Preview",
-    "link": "https://www.computerbase.de/downloads/games/epic-games-launcher/",
-    "pubDate": "2026-12-11T19:02:00.000Z"
-  },
-  {
-    "title": "Intel Arc & Xe Grafiktreiber 32.0.101.9261 WHQL",
-    "link": "https://www.computerbase.de/downloads/treiber/grafikkarten/intel-grafiktreiber/",
-    "pubDate": "2026-12-11T16:48:00.000Z"
-  },
-  {
-    "title": "MSI Center 2.0.77.0",
-    "link": "https://www.computerbase.de/downloads/systemtools/msi-center/",
-    "pubDate": "2026-12-11T15:15:00.000Z"
-  },
-  {
-    "title": "Opera GX 142.0.6098.36 Early Access",
-    "link": "https://www.computerbase.de/downloads/browser/opera-gx/",
-    "pubDate": "2026-12-11T15:14:00.000Z"
-  },
-  {
-    "title": "Asus GPU Tweak III v2.2.4.3",
-    "link": "https://www.computerbase.de/downloads/systemtools/grafikkarten/asus-gpu-tweak/",
-    "pubDate": "2026-12-11T15:11:00.000Z"
-  },
-  {
-    "title": "Windows 10 Kumulatives Update 21H2/22H2 (Build 19045.7944) KB5143583 OOB (Win 10)",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/windows-10-kumulatives-update/",
-    "pubDate": "2026-12-11T06:13:00.000Z"
-  },
-  {
-    "title": "Microsoft Edge 159.0.4402.55",
-    "link": "https://www.computerbase.de/downloads/browser/microsoft-edge/",
-    "pubDate": "2026-12-11T06:08:00.000Z"
-  },
-  {
-    "title": "FrostWire 7.2.0",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/frostwire/",
-    "pubDate": "2026-12-11T06:02:00.000Z"
-  },
-  {
-    "title": "Signal 8.38.0",
-    "link": "https://www.computerbase.de/downloads/kommunikation/signal/",
-    "pubDate": "2026-12-11T06:01:00.000Z"
-  },
-  {
-    "title": "Bitwarden 2026.11.1",
-    "link": "https://www.computerbase.de/downloads/sicherheit/passwortmanager/bitwarden/",
-    "pubDate": "2026-12-11T06:00:00.000Z"
-  },
-  {
-    "title": "Java SE Development Kit 29.0 Build 2 Dev",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/java-se-development-kit/",
-    "pubDate": "2026-12-11T05:59:00.000Z"
   }
 ]

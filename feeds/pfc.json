@@ -1,5 +1,25 @@
 [
   {
+    "title": "[UPDATE] Registry Finder v2.64",
+    "link": "https://www.portablefreeware.com/?id=2676&ts=1797313282",
+    "pubDate": "Tue, 15 Dec 2026 05:41:22 +0000"
+  },
+  {
+    "title": "[UPDATE] Imagine v2.8.3",
+    "link": "https://www.portablefreeware.com/?id=1819&ts=1797313253",
+    "pubDate": "Tue, 15 Dec 2026 05:40:53 +0000"
+  },
+  {
+    "title": "[UPDATE] Sandboxie Plus v1.19.2",
+    "link": "https://www.portablefreeware.com/?id=3129&ts=1797272663",
+    "pubDate": "Mon, 14 Dec 2026 18:24:23 +0000"
+  },
+  {
+    "title": "[UPDATE] TreeSheets 2.25.0",
+    "link": "https://www.portablefreeware.com/?id=2741&ts=1797269678",
+    "pubDate": "Mon, 14 Dec 2026 17:34:38 +0000"
+  },
+  {
     "title": "[UPDATE] Google Chrome Portable v159.0.8154.59",
     "link": "https://www.portablefreeware.com/?id=2074&ts=1797261139",
     "pubDate": "Mon, 14 Dec 2026 15:12:19 +0000"
@@ -20,7 +40,7 @@
     "pubDate": "Sun, 13 Dec 2026 17:37:40 +0000"
   },
   {
-    "title": "[NEW] Orbit Launcher v1.4.3",
+    "title": "[NEW] Orbit Launcher v1.5.0",
     "link": "https://www.portablefreeware.com/?id=3155&ts=1797150962",
     "pubDate": "Sun, 13 Dec 2026 08:36:02 +0000"
   },
@@ -70,7 +90,7 @@
     "pubDate": "Fri, 11 Dec 2026 14:13:33 +0000"
   },
   {
-    "title": "[UPDATE] MeinPlatz v8.81",
+    "title": "[UPDATE] MeinPlatz v8.88",
     "link": "https://www.portablefreeware.com/?id=2239&ts=1796961685",
     "pubDate": "Fri, 11 Dec 2026 04:01:25 +0000"
   },
@@ -260,11 +280,6 @@
     "pubDate": "Sun, 29 Nov 2026 17:10:15 +0000"
   },
   {
-    "title": "[UPDATE] TreeSheets 2.24.15",
-    "link": "https://www.portablefreeware.com/?id=2741&ts=1795972147",
-    "pubDate": "Sun, 29 Nov 2026 17:09:07 +0000"
-  },
-  {
     "title": "[UPDATE] Text Editor Pro v38.1.1",
     "link": "https://www.portablefreeware.com/?id=2706&ts=1795972043",
     "pubDate": "Sun, 29 Nov 2026 17:07:23 +0000"
@@ -283,11 +298,6 @@
     "title": "[UPDATE] DesktopOK v12.88",
     "link": "https://www.portablefreeware.com/?id=1692&ts=1795943717",
     "pubDate": "Sun, 29 Nov 2026 09:15:17 +0000"
-  },
-  {
-    "title": "[UPDATE] Imagine v2.8.2",
-    "link": "https://www.portablefreeware.com/?id=1819&ts=1795857903",
-    "pubDate": "Sat, 28 Nov 2026 09:25:03 +0000"
   },
   {
     "title": "[UPDATE] ScummVM v2026.4.0",
@@ -378,11 +388,6 @@
     "title": "[UPDATE] Windows System Control Center v10.0.5.2",
     "link": "https://www.portablefreeware.com/?id=1666&ts=1795280249",
     "pubDate": "Sat, 21 Nov 2026 16:57:29 +0000"
-  },
-  {
-    "title": "[UPDATE] Sandboxie Plus v1.19.1",
-    "link": "https://www.portablefreeware.com/?id=3129&ts=1795280163",
-    "pubDate": "Sat, 21 Nov 2026 16:56:03 +0000"
   },
   {
     "title": "[UPDATE] OBS Studio v33.0.3",
@@ -493,10 +498,5 @@
     "title": "[UPDATE] CrystalDiskInfo v9.9.5",
     "link": "https://www.portablefreeware.com/?id=1441&ts=1794761084",
     "pubDate": "Sun, 15 Nov 2026 16:44:44 +0000"
-  },
-  {
-    "title": "[UPDATE] WinPing v2.92",
-    "link": "https://www.portablefreeware.com/?id=2199&ts=1794715383",
-    "pubDate": "Sun, 15 Nov 2026 04:03:03 +0000"
   }
 ]
