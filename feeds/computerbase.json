@@ -1,5 +1,80 @@
 [
   {
+    "title": "ACDSee Photo Studio für Mac 27.0.1.3560 (macOS)",
+    "link": "https://www.computerbase.de/downloads/foto-und-grafik/acdsee/",
+    "pubDate": "2026-12-16T19:53:00.000Z"
+  },
+  {
+    "title": "Adobe AIR Runtime 51.5.1.3",
+    "link": "https://www.computerbase.de/downloads/systemtools/adobe-air-runtime/",
+    "pubDate": "2026-12-16T19:50:00.000Z"
+  },
+  {
+    "title": "Visual Studio 2026 v18.13.2",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/visual-studio-2026/",
+    "pubDate": "2026-12-16T19:50:00.000Z"
+  },
+  {
+    "title": "Visual Studio 2026 v18.14.12515.351 Insider",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/visual-studio-2026/",
+    "pubDate": "2026-12-16T19:50:00.000Z"
+  },
+  {
+    "title": "Brave 1.101.66",
+    "link": "https://www.computerbase.de/downloads/browser/brave/",
+    "pubDate": "2026-12-16T19:48:00.000Z"
+  },
+  {
+    "title": "Discord 1.0.9274",
+    "link": "https://www.computerbase.de/downloads/kommunikation/discord/",
+    "pubDate": "2026-12-16T18:46:00.000Z"
+  },
+  {
+    "title": "Discord 0.0.428 (macOS)",
+    "link": "https://www.computerbase.de/downloads/kommunikation/discord/",
+    "pubDate": "2026-12-16T18:45:00.000Z"
+  },
+  {
+    "title": "Discord 1.0.175 (Linux)",
+    "link": "https://www.computerbase.de/downloads/kommunikation/discord/",
+    "pubDate": "2026-12-16T18:44:00.000Z"
+  },
+  {
+    "title": "GitHub Desktop 4.0.1",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/github-desktop/",
+    "pubDate": "2026-12-16T18:44:00.000Z"
+  },
+  {
+    "title": "Affinity 3.3.4",
+    "link": "https://www.computerbase.de/downloads/foto-und-grafik/affinity/",
+    "pubDate": "2026-12-16T18:43:00.000Z"
+  },
+  {
+    "title": "Linux Mint 27 „Adrien“",
+    "link": "https://www.computerbase.de/downloads/betriebssysteme/linux-mint/",
+    "pubDate": "2026-12-16T18:40:00.000Z"
+  },
+  {
+    "title": "Google Chrome 161.0.8219.4 Beta",
+    "link": "https://www.computerbase.de/downloads/browser/google-chrome/",
+    "pubDate": "2026-12-16T18:36:00.000Z"
+  },
+  {
+    "title": "Epic Games Launcher 0.137.0 Preview",
+    "link": "https://www.computerbase.de/downloads/games/epic-games-launcher/",
+    "pubDate": "2026-12-16T18:35:00.000Z"
+  },
+  {
+    "title": "OpenHashTab 3.2.0",
+    "link": "https://www.computerbase.de/downloads/systemtools/openhashtab/",
+    "pubDate": "2026-12-16T18:32:00.000Z"
+  },
+  {
+    "title": "Turtle Beach Swarm II 1.0.0.67",
+    "link": "https://www.computerbase.de/downloads/treiber/eingabegeraete/turtle-beach-swarm-ii/",
+    "pubDate": "2026-12-16T18:18:00.000Z"
+  },
+  {
     "title": "Duplicati 2.4.2.1 Beta",
     "link": "https://www.computerbase.de/downloads/sicherheit/backup/duplicati/",
     "pubDate": "2026-12-16T16:24:00.000Z"
@@ -100,11 +175,6 @@
     "pubDate": "2026-12-16T05:24:00.000Z"
   },
   {
-    "title": "Epic Games Launcher 0.136.1 Preview",
-    "link": "https://www.computerbase.de/downloads/games/epic-games-launcher/",
-    "pubDate": "2026-12-16T05:23:00.000Z"
-  },
-  {
     "title": "ShareMouse for Windows 7.0.33",
     "link": "https://www.computerbase.de/downloads/treiber/eingabegeraete/sharemouse/",
     "pubDate": "2026-12-16T05:23:00.000Z"
@@ -178,75 +248,5 @@
     "title": "Blender 4.5.18 LTS",
     "link": "https://www.computerbase.de/downloads/foto-und-grafik/blender/",
     "pubDate": "2026-12-15T15:51:00.000Z"
-  },
-  {
-    "title": "TeamViewer 15.85.3",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/teamviewer/",
-    "pubDate": "2026-12-15T15:37:00.000Z"
-  },
-  {
-    "title": "TeamViewer QuickSupport 15.85.3",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/teamviewer/",
-    "pubDate": "2026-12-15T15:36:00.000Z"
-  },
-  {
-    "title": "TeamViewer Host 15.85.3",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/teamviewer/",
-    "pubDate": "2026-12-15T15:35:00.000Z"
-  },
-  {
-    "title": "Element 1.12.37",
-    "link": "https://www.computerbase.de/downloads/kommunikation/element/",
-    "pubDate": "2026-12-15T15:23:00.000Z"
-  },
-  {
-    "title": "DaVinci Resolve 21.2.2",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/davinci-resolve/",
-    "pubDate": "2026-12-15T15:20:00.000Z"
-  },
-  {
-    "title": "Malwarebytes 5.31.1.4442 (macOS)",
-    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/malwarebytes/",
-    "pubDate": "2026-12-15T15:02:00.000Z"
-  },
-  {
-    "title": "Oracle VM VirtualBox 7.2.24",
-    "link": "https://www.computerbase.de/downloads/systemtools/oracle-vm-virtualbox/",
-    "pubDate": "2026-12-15T15:02:00.000Z"
-  },
-  {
-    "title": "Mozilla Firefox 162.0.1",
-    "link": "https://www.computerbase.de/downloads/browser/mozilla-firefox/",
-    "pubDate": "2026-12-15T14:59:00.000Z"
-  },
-  {
-    "title": "FydeOS 23.2 Chromatic Cadence",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/fydeos/",
-    "pubDate": "2026-12-15T14:59:00.000Z"
-  },
-  {
-    "title": "Ocenaudio 3.22.4",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/ocenaudio/",
-    "pubDate": "2026-12-15T14:58:00.000Z"
-  },
-  {
-    "title": "Adobe AIR SDK 51.5.1.3",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/adobe-air-sdk/",
-    "pubDate": "2026-12-15T14:58:00.000Z"
-  },
-  {
-    "title": "1Password 8.12.50",
-    "link": "https://www.computerbase.de/downloads/sicherheit/passwortmanager/1password/",
-    "pubDate": "2026-12-15T14:57:00.000Z"
-  },
-  {
-    "title": "FreeFileSync 14.14",
-    "link": "https://www.computerbase.de/downloads/sicherheit/backup/freefilesync/",
-    "pubDate": "2026-12-15T13:56:00.000Z"
-  },
-  {
-    "title": "ProtonVPN 4.22.0 (Linux)",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/protonvpn/",
-    "pubDate": "2026-12-15T13:56:00.000Z"
   }
 ]
