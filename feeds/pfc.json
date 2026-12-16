@@ -1,5 +1,25 @@
 [
   {
+    "title": "[UPDATE] ChromePass v1.64",
+    "link": "https://www.portablefreeware.com/?id=2001&ts=1797394426",
+    "pubDate": "Wed, 16 Dec 2026 04:13:46 +0000"
+  },
+  {
+    "title": "[UPDATE] Data Crow v5.4",
+    "link": "https://www.portablefreeware.com/?id=1865&ts=1797358394",
+    "pubDate": "Tue, 15 Dec 2026 18:13:14 +0000"
+  },
+  {
+    "title": "[UPDATE] Windows System Control Center v10.0.5.4",
+    "link": "https://www.portablefreeware.com/?id=1666&ts=1797358347",
+    "pubDate": "Tue, 15 Dec 2026 18:12:27 +0000"
+  },
+  {
+    "title": "[UPDATE] ocenaudio v3.22.4",
+    "link": "https://www.portablefreeware.com/?id=2799&ts=1797358288",
+    "pubDate": "Tue, 15 Dec 2026 18:11:28 +0000"
+  },
+  {
     "title": "[UPDATE] Registry Finder v2.64",
     "link": "https://www.portablefreeware.com/?id=2676&ts=1797313282",
     "pubDate": "Tue, 15 Dec 2026 05:41:22 +0000"
@@ -40,7 +60,7 @@
     "pubDate": "Sun, 13 Dec 2026 17:37:40 +0000"
   },
   {
-    "title": "[NEW] Orbit Launcher v1.5.0",
+    "title": "[NEW] Orbit Launcher v1.5.1",
     "link": "https://www.portablefreeware.com/?id=3155&ts=1797150962",
     "pubDate": "Sun, 13 Dec 2026 08:36:02 +0000"
   },
@@ -65,7 +85,7 @@
     "pubDate": "Sat, 12 Dec 2026 15:31:39 +0000"
   },
   {
-    "title": "[UPDATE] CudaText 1.242.0.0",
+    "title": "[UPDATE] CudaText 1.242.1.2",
     "link": "https://www.portablefreeware.com/?id=2890&ts=1797089041",
     "pubDate": "Sat, 12 Dec 2026 15:24:01 +0000"
   },
@@ -168,11 +188,6 @@
     "title": "[UPDATE] HeidiSQL v12.23",
     "link": "https://www.portablefreeware.com/?id=1809&ts=1796490736",
     "pubDate": "Sat, 05 Dec 2026 17:12:16 +0000"
-  },
-  {
-    "title": "[UPDATE] Data Crow v5.3.1",
-    "link": "https://www.portablefreeware.com/?id=1865&ts=1796484009",
-    "pubDate": "Sat, 05 Dec 2026 15:20:09 +0000"
   },
   {
     "title": "[UPDATE] PicPick v7.7.1",
@@ -340,11 +355,6 @@
     "pubDate": "Wed, 25 Nov 2026 04:06:02 +0000"
   },
   {
-    "title": "[UPDATE] ocenaudio v3.22.3",
-    "link": "https://www.portablefreeware.com/?id=2799&ts=1795541553",
-    "pubDate": "Tue, 24 Nov 2026 17:32:33 +0000"
-  },
-  {
     "title": "[UPDATE] ChromeCacheView v2.55",
     "link": "https://www.portablefreeware.com/?id=1593&ts=1795494822",
     "pubDate": "Tue, 24 Nov 2026 04:33:42 +0000"
@@ -383,11 +393,6 @@
     "title": "[UPDATE] Audacious Portable v4.6.2",
     "link": "https://www.portablefreeware.com/?id=3093&ts=1795364916",
     "pubDate": "Sun, 22 Nov 2026 16:28:36 +0000"
-  },
-  {
-    "title": "[UPDATE] Windows System Control Center v10.0.5.2",
-    "link": "https://www.portablefreeware.com/?id=1666&ts=1795280249",
-    "pubDate": "Sat, 21 Nov 2026 16:57:29 +0000"
   },
   {
     "title": "[UPDATE] OBS Studio v33.0.3",
@@ -493,10 +498,5 @@
     "title": "[UPDATE] PortableApps.com Platform v30.6.2",
     "link": "https://www.portablefreeware.com/?id=1056&ts=1794803486",
     "pubDate": "Mon, 16 Nov 2026 04:31:26 +0000"
-  },
-  {
-    "title": "[UPDATE] CrystalDiskInfo v9.9.5",
-    "link": "https://www.portablefreeware.com/?id=1441&ts=1794761084",
-    "pubDate": "Sun, 15 Nov 2026 16:44:44 +0000"
   }
 ]

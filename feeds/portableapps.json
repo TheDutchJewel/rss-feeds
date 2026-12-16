@@ -1,5 +1,45 @@
 [
   {
+    "title": "LibreWolf Portable 162.0.1-1 (web browser) Released",
+    "link": "https://portableapps.com/news/2026-12-15--librewolf-portable-162.0.1-1-released",
+    "pubDate": "Wed, 16 Dec 2026 04:17:25 +0000"
+  },
+  {
+    "title": "GPG Plugin Portable 2.5.25 (GnuPG encrypt and sign utility) Released",
+    "link": "https://portableapps.com/news/2026-12-15--gpg-plugin-portable-2.5.25-released",
+    "pubDate": "Wed, 16 Dec 2026 04:15:54 +0000"
+  },
+  {
+    "title": "Ghostscript Portable 10.08.1 (postscript and PDF interpreter) Released",
+    "link": "https://portableapps.com/news/2026-12-15--ghostscript-portable-10.08.1-released",
+    "pubDate": "Wed, 16 Dec 2026 04:14:27 +0000"
+  },
+  {
+    "title": "Google Chrome Portable 159.0.8154.108 Stable (web browser) Released",
+    "link": "https://portableapps.com/news/2026-12-15--google-chrome-portable-159.0.8154.108-released",
+    "pubDate": "Wed, 16 Dec 2026 02:28:52 +0000"
+  },
+  {
+    "title": "Telegram Desktop Portable 7.5.3 (secure instant messaging) Released",
+    "link": "https://portableapps.com/news/2026-12-15--telegram-desktop-portable-7.5.3-released",
+    "pubDate": "Wed, 16 Dec 2026 02:26:32 +0000"
+  },
+  {
+    "title": "Chromium Portable 159.0.8154.59 (web browser) Released",
+    "link": "https://portableapps.com/news/2026-12-15--chromium-portable-159.0.8154.59-released",
+    "pubDate": "Wed, 16 Dec 2026 01:38:07 +0000"
+  },
+  {
+    "title": "Mozilla Firefox, Portable Edition Stable 162.0.1 (web browser) Released",
+    "link": "https://portableapps.com/news/2026-12-15--firefox-portable-162.0.1-released",
+    "pubDate": "Wed, 16 Dec 2026 01:35:47 +0000"
+  },
+  {
+    "title": "Mozilla Firefox, Portable Edition Legacy 115.47.0 (web browser) Released",
+    "link": "https://portableapps.com/news/2026-12-15--firefox-portable-legacy-115.47.0-released",
+    "pubDate": "Wed, 16 Dec 2026 01:28:43 +0000"
+  },
+  {
     "title": "Mozilla Firefox, Portable Edition Nightly 164 (web browser) Released",
     "link": "https://portableapps.com/news/2026-12-14--firefox-portable-nightly-164-released",
     "pubDate": "Tue, 15 Dec 2026 02:12:10 +0000"
@@ -33,45 +73,5 @@
     "title": "Mozilla Firefox, Portable Edition 163.0 Beta 1 (web browser) Released",
     "link": "https://portableapps.com/news/2026-12-11--firefox-portable-163.0-beta-1-released",
     "pubDate": "Fri, 11 Dec 2026 19:32:01 +0000"
-  },
-  {
-    "title": "Google Chrome Portable 159.0.8154.59 Stable (web browser) Released",
-    "link": "https://portableapps.com/news/2026-12-11--google-chrome-portable-159.0.8154.59-released",
-    "pubDate": "Fri, 11 Dec 2026 19:28:31 +0000"
-  },
-  {
-    "title": "TeamViewer Portable 15.84.8 (pc control, screen sharing) Released",
-    "link": "https://portableapps.com/news/2026-12-10--teamviewer-portable-15.84.8-released",
-    "pubDate": "Thu, 10 Dec 2026 23:19:28 +0000"
-  },
-  {
-    "title": "Mozilla Firefox, Portable Edition Stable 162.0 (web browser) Released",
-    "link": "https://portableapps.com/news/2026-12-10--firefox-portable-162.0-released",
-    "pubDate": "Thu, 10 Dec 2026 15:45:04 +0000"
-  },
-  {
-    "title": "TeamViewer Portable 15.84.7 (pc control, screen sharing) Released",
-    "link": "https://portableapps.com/news/2026-12-08--teamviewer-portable-15.84.7-released",
-    "pubDate": "Tue, 08 Dec 2026 05:45:02 +0000"
-  },
-  {
-    "title": "New: CamStudio wcap Portable 3.3.0 (screen recorder) Released",
-    "link": "https://portableapps.com/news/2026-12-07--camstudio-wcap-portable-3.3.0-released",
-    "pubDate": "Mon, 07 Dec 2026 21:50:39 +0000"
-  },
-  {
-    "title": "Whalebird Portable 6.3.1 (Mastodon, Pleroma, and Misskey social media client) Released",
-    "link": "https://portableapps.com/news/2026-12-07--whalebird-portable-6.3.1-released",
-    "pubDate": "Mon, 07 Dec 2026 05:28:45 +0000"
-  },
-  {
-    "title": "Telegram Desktop Portable 7.5.1 (secure instant messaging) Released",
-    "link": "https://portableapps.com/news/2026-12-06--telegram-desktop-portable-7.5.1-released",
-    "pubDate": "Mon, 07 Dec 2026 04:00:49 +0000"
-  },
-  {
-    "title": "Supermium Portable 150.0.7871.289 R3.50 (web browser with legacy support) Released",
-    "link": "https://portableapps.com/news/2026-12-06--supermium-portable-150.0.7871.289_R3.50-released",
-    "pubDate": "Mon, 07 Dec 2026 03:59:24 +0000"
   }
 ]
