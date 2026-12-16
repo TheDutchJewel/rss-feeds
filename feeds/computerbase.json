@@ -1,5 +1,90 @@
 [
   {
+    "title": "Duplicati 2.4.2.1 Beta",
+    "link": "https://www.computerbase.de/downloads/sicherheit/backup/duplicati/",
+    "pubDate": "2026-12-16T16:24:00.000Z"
+  },
+  {
+    "title": "Rainmeter 5.0.0",
+    "link": "https://www.computerbase.de/downloads/systemtools/rainmeter/",
+    "pubDate": "2026-12-16T16:18:00.000Z"
+  },
+  {
+    "title": "Tunnelblick 10.1 Beta 7 (macOS)",
+    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/tunnelblick/",
+    "pubDate": "2026-12-16T16:15:00.000Z"
+  },
+  {
+    "title": "AMD Adrenalin Radeon-Treiber 26.12.1 (WHQL)",
+    "link": "https://www.computerbase.de/downloads/treiber/grafikkarten/amd-adrenalin-treiber/",
+    "pubDate": "2026-12-16T16:13:00.000Z"
+  },
+  {
+    "title": "Opera 142.0.6098.45",
+    "link": "https://www.computerbase.de/downloads/browser/opera/",
+    "pubDate": "2026-12-16T16:08:00.000Z"
+  },
+  {
+    "title": "OnyX 5.1.4 (macOS)",
+    "link": "https://www.computerbase.de/downloads/systemtools/onyx/",
+    "pubDate": "2026-12-16T16:08:00.000Z"
+  },
+  {
+    "title": "Memtest86+ 9.20",
+    "link": "https://www.computerbase.de/downloads/systemtools/memtest86-plus/",
+    "pubDate": "2026-12-16T16:06:00.000Z"
+  },
+  {
+    "title": "Bandizip 8.01",
+    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
+    "pubDate": "2026-12-16T16:04:00.000Z"
+  },
+  {
+    "title": "ChromeOS Flex 1.0.5",
+    "link": "https://www.computerbase.de/downloads/betriebssysteme/chromeos-flex/",
+    "pubDate": "2026-12-16T16:03:00.000Z"
+  },
+  {
+    "title": "WizTree 4.35",
+    "link": "https://www.computerbase.de/downloads/office/dateimanager/wiztree/",
+    "pubDate": "2026-12-16T16:03:00.000Z"
+  },
+  {
+    "title": "WhatsApp 2.27.1.19 (macOS)",
+    "link": "https://www.computerbase.de/downloads/kommunikation/whatsapp/",
+    "pubDate": "2026-12-16T16:02:00.000Z"
+  },
+  {
+    "title": "HyperSnap 10.5.9",
+    "link": "https://www.computerbase.de/downloads/foto-und-grafik/hypersnap/",
+    "pubDate": "2026-12-16T16:00:00.000Z"
+  },
+  {
+    "title": "croc 11.7.4",
+    "link": "https://www.computerbase.de/downloads/office/dateitransfer/croc/",
+    "pubDate": "2026-12-16T16:00:00.000Z"
+  },
+  {
+    "title": "SteelSeries GG 126.0.0",
+    "link": "https://www.computerbase.de/downloads/treiber/eingabegeraete/steelseries-gg/",
+    "pubDate": "2026-12-16T15:59:00.000Z"
+  },
+  {
+    "title": "Mozilla Firefox 163.0 Beta 5",
+    "link": "https://www.computerbase.de/downloads/browser/mozilla-firefox/",
+    "pubDate": "2026-12-16T15:58:00.000Z"
+  },
+  {
+    "title": "Mozilla Thunderbird 163.0 Beta 4",
+    "link": "https://www.computerbase.de/downloads/kommunikation/mozilla-thunderbird/",
+    "pubDate": "2026-12-16T15:57:00.000Z"
+  },
+  {
+    "title": "Vivaldi 8.3 Build 4191.59",
+    "link": "https://www.computerbase.de/downloads/browser/vivaldi/",
+    "pubDate": "2026-12-16T15:56:00.000Z"
+  },
+  {
     "title": "AIDA64 v8.50.8619 Beta",
     "link": "https://www.computerbase.de/downloads/systemtools/aida64/",
     "pubDate": "2026-12-16T05:27:00.000Z"
@@ -33,11 +118,6 @@
     "title": "Bazzite 45.20261216",
     "link": "https://www.computerbase.de/downloads/betriebssysteme/bazzite/",
     "pubDate": "2026-12-16T05:21:00.000Z"
-  },
-  {
-    "title": "Bandizip 8.01 Beta 11",
-    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
-    "pubDate": "2026-12-16T05:20:00.000Z"
   },
   {
     "title": "Gigabyte Control Center 26.12.14.01",
@@ -168,85 +248,5 @@
     "title": "ProtonVPN 4.22.0 (Linux)",
     "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/protonvpn/",
     "pubDate": "2026-12-15T13:56:00.000Z"
-  },
-  {
-    "title": "Geekbench 7.1.2",
-    "link": "https://www.computerbase.de/downloads/benchmarks/geekbench/",
-    "pubDate": "2026-12-15T13:56:00.000Z"
-  },
-  {
-    "title": "Visual Studio Code (VS Code) 1.151.0",
-    "link": "https://www.computerbase.de/downloads/office/editoren/visual-studio-code/",
-    "pubDate": "2026-12-15T13:55:00.000Z"
-  },
-  {
-    "title": "Geekbench 6.7.3",
-    "link": "https://www.computerbase.de/downloads/benchmarks/geekbench/",
-    "pubDate": "2026-12-15T13:55:00.000Z"
-  },
-  {
-    "title": "FotoSketcher Studio 4.90 Beta 1",
-    "link": "https://www.computerbase.de/downloads/foto-und-grafik/fotosketcher/",
-    "pubDate": "2026-12-15T06:14:00.000Z"
-  },
-  {
-    "title": "MiniTool MovieMaker Free 9.1",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/minitool-moviemaker/",
-    "pubDate": "2026-12-15T06:12:00.000Z"
-  },
-  {
-    "title": "Everything 1.5.0.1426 Beta",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/everything/",
-    "pubDate": "2026-12-15T05:55:00.000Z"
-  },
-  {
-    "title": "Visual Studio 2017 v15.9.87",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/visual-studio-2017/",
-    "pubDate": "2026-12-14T21:38:00.000Z"
-  },
-  {
-    "title": "Visual Studio 2019 v16.11.65",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/visual-studio-2019/",
-    "pubDate": "2026-12-14T21:38:00.000Z"
-  },
-  {
-    "title": "Visual Studio 2022 v17.14.47",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/visual-studio-2022/",
-    "pubDate": "2026-12-14T21:37:00.000Z"
-  },
-  {
-    "title": "Visual Studio 2026 v18.13.1",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/visual-studio-2026/",
-    "pubDate": "2026-12-14T21:36:00.000Z"
-  },
-  {
-    "title": "Telegram Desktop 7.5.3",
-    "link": "https://www.computerbase.de/downloads/kommunikation/telegram-desktop/",
-    "pubDate": "2026-12-14T19:23:00.000Z"
-  },
-  {
-    "title": "Google Drive for desktop 135.0.1",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/google-drive/",
-    "pubDate": "2026-12-14T19:21:00.000Z"
-  },
-  {
-    "title": "Google Drive for desktop 135.0.1 ARM64-Beta (Win 11)",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/google-drive/",
-    "pubDate": "2026-12-14T19:21:00.000Z"
-  },
-  {
-    "title": "Viber für Desktop 29.9.2.0",
-    "link": "https://www.computerbase.de/downloads/kommunikation/viber-fuer-desktop/",
-    "pubDate": "2026-12-14T19:20:00.000Z"
-  },
-  {
-    "title": "Sandboxie Plus 1.19.2",
-    "link": "https://www.computerbase.de/downloads/sicherheit/sandboxie/",
-    "pubDate": "2026-12-14T18:40:00.000Z"
-  },
-  {
-    "title": "Sandboxie Classic 5.74.2",
-    "link": "https://www.computerbase.de/downloads/sicherheit/sandboxie/",
-    "pubDate": "2026-12-14T18:39:00.000Z"
   }
 ]

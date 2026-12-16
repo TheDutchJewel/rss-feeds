@@ -1,5 +1,15 @@
 [
   {
+    "title": "[UPDATE] PhraseExpress v18.0.91",
+    "link": "https://www.portablefreeware.com/?id=2208&ts=1797433293",
+    "pubDate": "Wed, 16 Dec 2026 15:01:33 +0000"
+  },
+  {
+    "title": "[UPDATE] Executor v2.5.4",
+    "link": "https://www.portablefreeware.com/?id=1308&ts=1797433224",
+    "pubDate": "Wed, 16 Dec 2026 15:00:24 +0000"
+  },
+  {
     "title": "[UPDATE] ChromePass v1.64",
     "link": "https://www.portablefreeware.com/?id=2001&ts=1797394426",
     "pubDate": "Wed, 16 Dec 2026 04:13:46 +0000"
@@ -85,7 +95,7 @@
     "pubDate": "Sat, 12 Dec 2026 15:31:39 +0000"
   },
   {
-    "title": "[UPDATE] CudaText 1.242.1.2",
+    "title": "[UPDATE] CudaText 1.242.1.4",
     "link": "https://www.portablefreeware.com/?id=2890&ts=1797089041",
     "pubDate": "Sat, 12 Dec 2026 15:24:01 +0000"
   },
@@ -105,7 +115,7 @@
     "pubDate": "Fri, 11 Dec 2026 16:13:55 +0000"
   },
   {
-    "title": "[UPDATE] Vivaldi v8.3.4191.57",
+    "title": "[UPDATE] Vivaldi v8.3.4191.59",
     "link": "https://www.portablefreeware.com/?id=2869&ts=1796998413",
     "pubDate": "Fri, 11 Dec 2026 14:13:33 +0000"
   },
@@ -370,11 +380,6 @@
     "pubDate": "Mon, 23 Nov 2026 17:06:02 +0000"
   },
   {
-    "title": "[UPDATE] Executor v2.5.3",
-    "link": "https://www.portablefreeware.com/?id=1308&ts=1795453193",
-    "pubDate": "Mon, 23 Nov 2026 16:59:53 +0000"
-  },
-  {
     "title": "[UPDATE] Quick Clipboard Editor v3.4.3.0",
     "link": "https://www.portablefreeware.com/?id=3091&ts=1795453121",
     "pubDate": "Mon, 23 Nov 2026 16:58:41 +0000"
@@ -493,10 +498,5 @@
     "title": "[UPDATE] FileZilla v3.72.1",
     "link": "https://www.portablefreeware.com/?id=9&ts=1794847502",
     "pubDate": "Mon, 16 Nov 2026 16:45:02 +0000"
-  },
-  {
-    "title": "[UPDATE] PortableApps.com Platform v30.6.2",
-    "link": "https://www.portablefreeware.com/?id=1056&ts=1794803486",
-    "pubDate": "Mon, 16 Nov 2026 04:31:26 +0000"
   }
 ]

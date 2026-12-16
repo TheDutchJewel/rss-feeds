@@ -1,5 +1,35 @@
 [
     {
+        "title": "Vivaldi 8.3.4191.59",
+        "link": "https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser",
+        "pubDate": "16 december 2026"
+    },
+    {
+        "title": "Microsoft Edge 159.0.4402.56",
+        "link": "https://www.gratissoftwaresite.nl/downloads/edge-internet-browser-ie-opvolger",
+        "pubDate": "16 december 2026"
+    },
+    {
+        "title": "Google Chrome 159.0.8154.107/108",
+        "link": "https://www.gratissoftwaresite.nl/downloads/google-chrome-internet-web-browser",
+        "pubDate": "16 december 2026"
+    },
+    {
+        "title": "LibreWolf 162.0.1-1",
+        "link": "https://www.gratissoftwaresite.nl/downloads/librewolf-web-browser-privacy",
+        "pubDate": "16 december 2026"
+    },
+    {
+        "title": "O&O AppBuster 4.0.1046",
+        "link": "https://www.gratissoftwaresite.nl/downloads/o-o-appbuster-software-verwijderen-deinstalleren",
+        "pubDate": "16 december 2026"
+    },
+    {
+        "title": "Clementine 1.4.10",
+        "link": "https://www.gratissoftwaresite.nl/downloads/clementine-audio-muziekspeler-online",
+        "pubDate": "16 december 2026"
+    },
+    {
         "title": "FreeFileSync 14.14",
         "link": "https://www.gratissoftwaresite.nl/downloads/freefilesync-backup-synchronisatie",
         "pubDate": "16 december 2026"
@@ -120,11 +150,6 @@
         "pubDate": "11 december 2026"
     },
     {
-        "title": "Clementine 1.4.9",
-        "link": "https://www.gratissoftwaresite.nl/downloads/clementine-audio-muziekspeler-online",
-        "pubDate": "11 december 2026"
-    },
-    {
         "title": "Opera 142.0.6098.32",
         "link": "https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser",
         "pubDate": "11 december 2026"
@@ -142,11 +167,6 @@
     {
         "title": "FrostWire 7.2.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/frostwire-bestanden-muziek-film-mp3-downloaden",
-        "pubDate": "11 december 2026"
-    },
-    {
-        "title": "Vivaldi 8.3.4191.57",
-        "link": "https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser",
         "pubDate": "11 december 2026"
     },
     {
@@ -187,11 +207,6 @@
     {
         "title": "Media Player Classic - HC 2.8.6",
         "link": "https://www.gratissoftwaresite.nl/downloads/media-player-classic-home-cinema-mediaspeler",
-        "pubDate": "10 december 2026"
-    },
-    {
-        "title": "LibreWolf 162.0-1",
-        "link": "https://www.gratissoftwaresite.nl/downloads/librewolf-web-browser-privacy",
         "pubDate": "10 december 2026"
     },
     {
@@ -267,11 +282,6 @@
     {
         "title": "Thunderbird 162.0 Release...",
         "link": "https://www.gratissoftwaresite.nl/downloads/thunderbird-mailprogramma-pop3-imap",
-        "pubDate": "9 december 2026"
-    },
-    {
-        "title": "Google Chrome 159.0.8154.58/59",
-        "link": "https://www.gratissoftwaresite.nl/downloads/google-chrome-internet-web-browser",
         "pubDate": "9 december 2026"
     },
     {
@@ -435,11 +445,6 @@
         "pubDate": "27 november 2026"
     },
     {
-        "title": "Microsoft Edge 158.0.4370.45",
-        "link": "https://www.gratissoftwaresite.nl/downloads/edge-internet-browser-ie-opvolger",
-        "pubDate": "27 november 2026"
-    },
-    {
         "title": "Evernote 11.44.6",
         "link": "https://www.gratissoftwaresite.nl/downloads/evernote-online-notitieboek",
         "pubDate": "27 november 2026"
@@ -458,6 +463,11 @@
         "title": "Photoflare 1.7.6",
         "link": "https://www.gratissoftwaresite.nl/downloads/photoflare-fotobewerking-beheer",
         "pubDate": "26 november 2026"
+    },
+    {
+        "title": "HitmanPro.Alert 3.22.1 build 2081",
+        "link": "https://www.gratissoftwaresite.nl/downloads/HitmanPro.Alert-anti-malware-browserbeveiliging-banking-trojans",
+        "pubDate": "24 november 2026"
     },
     {
         "title": "OBS Studio 33.0.3",
@@ -483,15 +493,5 @@
         "title": "Audacious 4.6.2",
         "link": "https://www.gratissoftwaresite.nl/downloads/audacious-muziekspeler-cd-audio-mp3",
         "pubDate": "22 november 2026"
-    },
-    {
-        "title": "Debian 13.8.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/debian-besturingssysteem",
-        "pubDate": "22 november 2026"
-    },
-    {
-        "title": "Joplin 3.7.24",
-        "link": "https://www.gratissoftwaresite.nl/downloads/joplin-notitie-blok-aantekeningen-takenlijst-sync",
-        "pubDate": "20 november 2026"
     }
 ]

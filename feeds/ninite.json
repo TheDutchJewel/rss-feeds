@@ -1,5 +1,35 @@
 [
   {
+    "title": "GitHub Desktop updated to 4.0.1.",
+    "link": "https://ninite.com/githubdesktop/",
+    "pubDate": "Wed, 16 Dec 2026 17:27:13 -0000"
+  },
+  {
+    "title": "Vivaldi updated to 8.3.4191.59.",
+    "link": "https://ninite.com/vivaldi/",
+    "pubDate": "Wed, 16 Dec 2026 15:53:56 -0000"
+  },
+  {
+    "title": "WinRAR updated to 7.30.",
+    "link": "https://ninite.com/winrar/",
+    "pubDate": "Wed, 16 Dec 2026 14:54:23 -0000"
+  },
+  {
+    "title": "WizTree updated to 4.35.",
+    "link": "https://ninite.com/wiztree/",
+    "pubDate": "Wed, 16 Dec 2026 13:25:14 -0000"
+  },
+  {
+    "title": "Grammarly updated to 1.2.325.2024.",
+    "link": "https://ninite.com/grammarly/",
+    "pubDate": "Wed, 16 Dec 2026 10:54:51 -0000"
+  },
+  {
+    "title": "Opera Chromium updated to 142.0.6098.45.",
+    "link": "https://ninite.com/operaChromium/",
+    "pubDate": "Wed, 16 Dec 2026 09:40:39 -0000"
+  },
+  {
     "title": "Oracle VirtualBox updated to 7.2.24.",
     "link": "https://ninite.com/virtualbox/",
     "pubDate": "Wed, 16 Dec 2026 04:39:47 -0000"
@@ -178,30 +208,5 @@
     "title": "TeamViewer 15 updated to 15.84.8.",
     "link": "https://ninite.com/teamviewer15/",
     "pubDate": "Thu, 10 Dec 2026 13:43:30 -0000"
-  },
-  {
-    "title": "Opera Chromium updated to 142.0.6098.32.",
-    "link": "https://ninite.com/operaChromium/",
-    "pubDate": "Thu, 10 Dec 2026 12:48:57 -0000"
-  },
-  {
-    "title": "Vivaldi updated to 8.3.4191.57.",
-    "link": "https://ninite.com/vivaldi/",
-    "pubDate": "Thu, 10 Dec 2026 12:19:12 -0000"
-  },
-  {
-    "title": "Cursor updated to 3.34.8.",
-    "link": "https://ninite.com/cursor/",
-    "pubDate": "Thu, 10 Dec 2026 11:18:38 -0000"
-  },
-  {
-    "title": "Claude updated to 18.57950.2.",
-    "link": "https://ninite.com/claude/",
-    "pubDate": "Thu, 10 Dec 2026 00:51:45 -0000"
-  },
-  {
-    "title": "Brave updated to 1.101.63.",
-    "link": "https://ninite.com/brave/",
-    "pubDate": "Wed, 09 Dec 2026 23:03:34 -0000"
   }
 ]
