@@ -1,5 +1,30 @@
 [
   {
+    "title": "Steam 2026-12-16",
+    "link": "https://www.computerbase.de/downloads/games/steam/",
+    "pubDate": "2026-12-17T05:26:00.000Z"
+  },
+  {
+    "title": "Wireshark 5.0.1",
+    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/wireshark/",
+    "pubDate": "2026-12-17T05:22:00.000Z"
+  },
+  {
+    "title": "Wireshark 4.6.11",
+    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/wireshark/",
+    "pubDate": "2026-12-17T05:21:00.000Z"
+  },
+  {
+    "title": "MemTest86 Free 12.0 Build 1010",
+    "link": "https://www.computerbase.de/downloads/systemtools/memtest86/",
+    "pubDate": "2026-12-17T05:17:00.000Z"
+  },
+  {
+    "title": "FotoSketcher Studio 4.90 Beta 2",
+    "link": "https://www.computerbase.de/downloads/foto-und-grafik/fotosketcher/",
+    "pubDate": "2026-12-17T05:14:00.000Z"
+  },
+  {
     "title": "ACDSee Photo Studio für Mac 27.0.1.3560 (macOS)",
     "link": "https://www.computerbase.de/downloads/foto-und-grafik/acdsee/",
     "pubDate": "2026-12-16T19:53:00.000Z"
@@ -223,30 +248,5 @@
     "title": "Windows Sysinternals 2026-12-15",
     "link": "https://www.computerbase.de/downloads/systemtools/sysinternals/",
     "pubDate": "2026-12-15T20:12:00.000Z"
-  },
-  {
-    "title": "Universal USB Installer 2.0.4.1",
-    "link": "https://www.computerbase.de/downloads/systemtools/festplatten/universal-usb-installer/",
-    "pubDate": "2026-12-15T20:11:00.000Z"
-  },
-  {
-    "title": "Mailspring 2.0.2",
-    "link": "https://www.computerbase.de/downloads/kommunikation/mailspring/",
-    "pubDate": "2026-12-15T20:03:00.000Z"
-  },
-  {
-    "title": "SmartFTP 10.0 Build 3340",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/smartftp/",
-    "pubDate": "2026-12-15T19:45:00.000Z"
-  },
-  {
-    "title": "Blender 5.2.6 LTS",
-    "link": "https://www.computerbase.de/downloads/foto-und-grafik/blender/",
-    "pubDate": "2026-12-15T15:53:00.000Z"
-  },
-  {
-    "title": "Blender 4.5.18 LTS",
-    "link": "https://www.computerbase.de/downloads/foto-und-grafik/blender/",
-    "pubDate": "2026-12-15T15:51:00.000Z"
   }
 ]
