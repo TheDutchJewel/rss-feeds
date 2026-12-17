@@ -1,5 +1,25 @@
 [
   {
+    "title": "[UPDATE] FastCopy v5.12.1",
+    "link": "https://www.portablefreeware.com/?id=1437&ts=1797526165",
+    "pubDate": "Thu, 17 Dec 2026 16:49:25 +0000"
+  },
+  {
+    "title": "[UPDATE] WizTree v4.35",
+    "link": "https://www.portablefreeware.com/?id=2360&ts=1797523435",
+    "pubDate": "Thu, 17 Dec 2026 16:03:55 +0000"
+  },
+  {
+    "title": "[UPDATE] ProduKey v1.98",
+    "link": "https://www.portablefreeware.com/?id=544&ts=1797523365",
+    "pubDate": "Thu, 17 Dec 2026 16:02:45 +0000"
+  },
+  {
+    "title": "[UPDATE] Rainmeter v5.0.0.5385",
+    "link": "https://www.portablefreeware.com/?id=586&ts=1797523078",
+    "pubDate": "Thu, 17 Dec 2026 15:57:58 +0000"
+  },
+  {
     "title": "[UPDATE] PhraseExpress v18.0.91",
     "link": "https://www.portablefreeware.com/?id=2208&ts=1797433293",
     "pubDate": "Wed, 16 Dec 2026 15:01:33 +0000"
@@ -55,7 +75,7 @@
     "pubDate": "Mon, 14 Dec 2026 15:12:19 +0000"
   },
   {
-    "title": "[UPDATE] Chromium Portable v158.0.8127.108",
+    "title": "[UPDATE] Chromium Portable v159.0.8154.59",
     "link": "https://www.portablefreeware.com/?id=2169&ts=1797225212",
     "pubDate": "Mon, 14 Dec 2026 05:13:32 +0000"
   },
@@ -478,25 +498,5 @@
     "title": "[UPDATE] Bitvise SSH Client v9.69",
     "link": "https://www.portablefreeware.com/?id=1982&ts=1794997662",
     "pubDate": "Wed, 18 Nov 2026 10:27:42 +0000"
-  },
-  {
-    "title": "[UPDATE] WizTree v4.34",
-    "link": "https://www.portablefreeware.com/?id=2360&ts=1794932778",
-    "pubDate": "Tue, 17 Nov 2026 16:26:18 +0000"
-  },
-  {
-    "title": "[UPDATE] ColorConsole v7.47",
-    "link": "https://www.portablefreeware.com/?id=1960&ts=1794932458",
-    "pubDate": "Tue, 17 Nov 2026 16:20:58 +0000"
-  },
-  {
-    "title": "[UPDATE] Rufus v4.16",
-    "link": "https://www.portablefreeware.com/?id=2253&ts=1794932342",
-    "pubDate": "Tue, 17 Nov 2026 16:19:02 +0000"
-  },
-  {
-    "title": "[UPDATE] FileZilla v3.72.1",
-    "link": "https://www.portablefreeware.com/?id=9&ts=1794847502",
-    "pubDate": "Mon, 16 Nov 2026 16:45:02 +0000"
   }
 ]

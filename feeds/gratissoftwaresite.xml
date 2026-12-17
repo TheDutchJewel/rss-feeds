@@ -5,6 +5,24 @@
     <link>https://www.gratissoftwaresite.nl/downloads/nieuwe-updates</link>
     <description>Nieuwste software-updates van GratisSoftwareSite</description>
     <item>
+      <title>CloneZilla 3.5.3-11</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/clonezilla-backup-kloon-image-data-transfer-pc</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/clonezilla-backup-kloon-image-data-transfer-pc</guid>
+      <pubDate>17 december 2026</pubDate>
+    </item>
+    <item>
+      <title>AnyDesk 9.8.6</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/anydesk-remote-desktop-pc-hulp-op-afstand</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/anydesk-remote-desktop-pc-hulp-op-afstand</guid>
+      <pubDate>17 december 2026</pubDate>
+    </item>
+    <item>
+      <title>Gaia Sky 4.0.2</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/gaia-sky-satellietbeelden-sterrenkaart-planeten</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/gaia-sky-satellietbeelden-sterrenkaart-planeten</guid>
+      <pubDate>17 december 2026</pubDate>
+    </item>
+    <item>
       <title>WizTree 4.35.0</title>
       <link>https://www.gratissoftwaresite.nl/downloads/wiztree-schijfruimte-werktuig-tools</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/wiztree-schijfruimte-werktuig-tools</guid>
@@ -201,12 +219,6 @@
       <link>https://www.gratissoftwaresite.nl/downloads/doublecommander-bestanden-beheer-verkenner-vensters-werktuigen</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/doublecommander-bestanden-beheer-verkenner-vensters-werktuigen</guid>
       <pubDate>13 december 2026</pubDate>
-    </item>
-    <item>
-      <title>CloneZilla 3.5.3-7</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/clonezilla-backup-kloon-image-data-transfer-pc</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/clonezilla-backup-kloon-image-data-transfer-pc</guid>
-      <pubDate>12 december 2026</pubDate>
     </item>
     <item>
       <title>WinSCP 6.7.2</title>
@@ -449,12 +461,6 @@
       <pubDate>4 december 2026</pubDate>
     </item>
     <item>
-      <title>AnyDesk 9.8.5</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/anydesk-remote-desktop-pc-hulp-op-afstand</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/anydesk-remote-desktop-pc-hulp-op-afstand</guid>
-      <pubDate>3 december 2026</pubDate>
-    </item>
-    <item>
       <title>Malwarebytes 5.8.2</title>
       <link>https://www.gratissoftwaresite.nl/downloads/malwarebytes-anti-malware-anti-spyware-virussen</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/malwarebytes-anti-malware-anti-spyware-virussen</guid>
@@ -591,12 +597,6 @@
       <link>https://www.gratissoftwaresite.nl/downloads/pdf-sam-split-merge-pdf-maken-tool</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/pdf-sam-split-merge-pdf-maken-tool</guid>
       <pubDate>24 november 2026</pubDate>
-    </item>
-    <item>
-      <title>Audacious 4.6.2</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/audacious-muziekspeler-cd-audio-mp3</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/audacious-muziekspeler-cd-audio-mp3</guid>
-      <pubDate>22 november 2026</pubDate>
     </item>
   </channel>
 </rss>

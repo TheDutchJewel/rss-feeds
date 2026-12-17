@@ -1,5 +1,20 @@
 [
     {
+        "title": "CloneZilla 3.5.3-11",
+        "link": "https://www.gratissoftwaresite.nl/downloads/clonezilla-backup-kloon-image-data-transfer-pc",
+        "pubDate": "17 december 2026"
+    },
+    {
+        "title": "AnyDesk 9.8.6",
+        "link": "https://www.gratissoftwaresite.nl/downloads/anydesk-remote-desktop-pc-hulp-op-afstand",
+        "pubDate": "17 december 2026"
+    },
+    {
+        "title": "Gaia Sky 4.0.2",
+        "link": "https://www.gratissoftwaresite.nl/downloads/gaia-sky-satellietbeelden-sterrenkaart-planeten",
+        "pubDate": "17 december 2026"
+    },
+    {
         "title": "WizTree 4.35.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/wiztree-schijfruimte-werktuig-tools",
         "pubDate": "17 december 2026"
@@ -163,11 +178,6 @@
         "title": "Double Commander 1.2.12",
         "link": "https://www.gratissoftwaresite.nl/downloads/doublecommander-bestanden-beheer-verkenner-vensters-werktuigen",
         "pubDate": "13 december 2026"
-    },
-    {
-        "title": "CloneZilla 3.5.3-7",
-        "link": "https://www.gratissoftwaresite.nl/downloads/clonezilla-backup-kloon-image-data-transfer-pc",
-        "pubDate": "12 december 2026"
     },
     {
         "title": "WinSCP 6.7.2",
@@ -370,11 +380,6 @@
         "pubDate": "4 december 2026"
     },
     {
-        "title": "AnyDesk 9.8.5",
-        "link": "https://www.gratissoftwaresite.nl/downloads/anydesk-remote-desktop-pc-hulp-op-afstand",
-        "pubDate": "3 december 2026"
-    },
-    {
         "title": "Malwarebytes 5.8.2",
         "link": "https://www.gratissoftwaresite.nl/downloads/malwarebytes-anti-malware-anti-spyware-virussen",
         "pubDate": "3 december 2026"
@@ -488,10 +493,5 @@
         "title": "PDFsam 6.0.11",
         "link": "https://www.gratissoftwaresite.nl/downloads/pdf-sam-split-merge-pdf-maken-tool",
         "pubDate": "24 november 2026"
-    },
-    {
-        "title": "Audacious 4.6.2",
-        "link": "https://www.gratissoftwaresite.nl/downloads/audacious-muziekspeler-cd-audio-mp3",
-        "pubDate": "22 november 2026"
     }
 ]
