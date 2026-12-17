@@ -1,5 +1,190 @@
 [
   {
+    "title": "Glorious Core 2.1.25",
+    "link": "https://www.computerbase.de/downloads/treiber/eingabegeraete/glorious-core/",
+    "pubDate": "2026-12-17T20:23:00.000Z"
+  },
+  {
+    "title": "Google Chrome 159.0.8154.112/.113",
+    "link": "https://www.computerbase.de/downloads/browser/google-chrome/",
+    "pubDate": "2026-12-17T20:22:00.000Z"
+  },
+  {
+    "title": "Signal 8.39.0",
+    "link": "https://www.computerbase.de/downloads/kommunikation/signal/",
+    "pubDate": "2026-12-17T20:22:00.000Z"
+  },
+  {
+    "title": "YUMI Py 1.1.17",
+    "link": "https://www.computerbase.de/downloads/systemtools/festplatten/yumi/",
+    "pubDate": "2026-12-17T20:21:00.000Z"
+  },
+  {
+    "title": "XAMPP 8.6.0-2",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/xampp/",
+    "pubDate": "2026-12-17T20:04:00.000Z"
+  },
+  {
+    "title": "XAMPP 8.5.13-2",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/xampp/",
+    "pubDate": "2026-12-17T20:03:00.000Z"
+  },
+  {
+    "title": "XAMPP 8.4.28-2",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/xampp/",
+    "pubDate": "2026-12-17T20:02:00.000Z"
+  },
+  {
+    "title": "XAMPP 8.3.37-2",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/xampp/",
+    "pubDate": "2026-12-17T20:01:00.000Z"
+  },
+  {
+    "title": "XAMPP 8.2.36-2",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/xampp/",
+    "pubDate": "2026-12-17T20:00:00.000Z"
+  },
+  {
+    "title": "Cinebench 2026.1.6",
+    "link": "https://www.computerbase.de/downloads/benchmarks/cinebench/",
+    "pubDate": "2026-12-17T19:26:00.000Z"
+  },
+  {
+    "title": "Microsoft Power Automate for desktop 2.75.152.26342",
+    "link": "https://www.computerbase.de/downloads/systemtools/microsoft-power-automate-desktop/",
+    "pubDate": "2026-12-17T19:25:00.000Z"
+  },
+  {
+    "title": "Spotify 1.3.14.3042",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/spotify/",
+    "pubDate": "2026-12-17T19:05:00.000Z"
+  },
+  {
+    "title": "EA-App 13.847.2.6362",
+    "link": "https://www.computerbase.de/downloads/games/ea-app/",
+    "pubDate": "2026-12-17T19:05:00.000Z"
+  },
+  {
+    "title": "Clonezilla 3.3.5-11 Stable (Debian)",
+    "link": "https://www.computerbase.de/downloads/sicherheit/backup/clonezilla/",
+    "pubDate": "2026-12-17T19:04:00.000Z"
+  },
+  {
+    "title": "Clonezilla 20261214-stonking Alternative (Ubuntu)",
+    "link": "https://www.computerbase.de/downloads/sicherheit/backup/clonezilla/",
+    "pubDate": "2026-12-17T19:03:00.000Z"
+  },
+  {
+    "title": "UL PCMark 10 v2.3.2932",
+    "link": "https://www.computerbase.de/downloads/benchmarks/pcmark-10/",
+    "pubDate": "2026-12-17T19:03:00.000Z"
+  },
+  {
+    "title": "MediaInfo 26.12",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/mediainfo/",
+    "pubDate": "2026-12-17T19:02:00.000Z"
+  },
+  {
+    "title": "VMware Workstation Pro 26H2",
+    "link": "https://www.computerbase.de/downloads/systemtools/vmware-workstation/",
+    "pubDate": "2026-12-17T18:22:00.000Z"
+  },
+  {
+    "title": "GitHub Desktop 4.0.2 Beta 1",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/github-desktop/",
+    "pubDate": "2026-12-17T18:02:00.000Z"
+  },
+  {
+    "title": "RealVNC Connect Viewer 8.7.0",
+    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/vnc-connect/",
+    "pubDate": "2026-12-17T18:00:00.000Z"
+  },
+  {
+    "title": "eM Client 11.0.1953.0",
+    "link": "https://www.computerbase.de/downloads/kommunikation/em-client/",
+    "pubDate": "2026-12-17T17:58:00.000Z"
+  },
+  {
+    "title": "Blizzard Battle.net 2.54.2.18141",
+    "link": "https://www.computerbase.de/downloads/games/blizzard-battle.net/",
+    "pubDate": "2026-12-17T17:57:00.000Z"
+  },
+  {
+    "title": "Camtasia 2027.0.3 (macOS)",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/camtasia-studio/",
+    "pubDate": "2026-12-17T17:47:00.000Z"
+  },
+  {
+    "title": "Cyberduck 9.7.0.46636",
+    "link": "https://www.computerbase.de/downloads/office/dateitransfer/cyberduck/",
+    "pubDate": "2026-12-17T17:44:00.000Z"
+  },
+  {
+    "title": "Element 1.12.38",
+    "link": "https://www.computerbase.de/downloads/kommunikation/element/",
+    "pubDate": "2026-12-17T17:43:00.000Z"
+  },
+  {
+    "title": "Bandizip 8.02",
+    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
+    "pubDate": "2026-12-17T17:42:00.000Z"
+  },
+  {
+    "title": "Pandoc 3.15",
+    "link": "https://www.computerbase.de/downloads/office/pandoc/",
+    "pubDate": "2026-12-17T17:40:00.000Z"
+  },
+  {
+    "title": "HWiNFO 8.61 Build 6145 Beta",
+    "link": "https://www.computerbase.de/downloads/systemtools/hwinfo/",
+    "pubDate": "2026-12-17T17:39:00.000Z"
+  },
+  {
+    "title": "Opera GX 142.0.6098.52 Early Access",
+    "link": "https://www.computerbase.de/downloads/browser/opera-gx/",
+    "pubDate": "2026-12-17T17:36:00.000Z"
+  },
+  {
+    "title": "Cryptomator 1.20.0",
+    "link": "https://www.computerbase.de/downloads/sicherheit/verschluesselung/cryptomator/",
+    "pubDate": "2026-12-17T17:34:00.000Z"
+  },
+  {
+    "title": "AnyDesk 9.8.6",
+    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/anydesk/",
+    "pubDate": "2026-12-17T17:33:00.000Z"
+  },
+  {
+    "title": "AIDA64 v8.50.8621 Beta",
+    "link": "https://www.computerbase.de/downloads/systemtools/aida64/",
+    "pubDate": "2026-12-17T17:32:00.000Z"
+  },
+  {
+    "title": "PHP 8.6.1",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/php/",
+    "pubDate": "2026-12-17T17:31:00.000Z"
+  },
+  {
+    "title": "PHP 8.5.14",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/php/",
+    "pubDate": "2026-12-17T17:30:00.000Z"
+  },
+  {
+    "title": "PHP 8.4.29",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/php/",
+    "pubDate": "2026-12-17T17:29:00.000Z"
+  },
+  {
+    "title": "PHP 8.3.38",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/php/",
+    "pubDate": "2026-12-17T17:28:00.000Z"
+  },
+  {
+    "title": "PHP 8.2.37",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/php/",
+    "pubDate": "2026-12-17T17:27:00.000Z"
+  },
+  {
     "title": "Steam 2026-12-16",
     "link": "https://www.computerbase.de/downloads/games/steam/",
     "pubDate": "2026-12-17T05:26:00.000Z"
@@ -63,190 +248,5 @@
     "title": "Discord 1.0.175 (Linux)",
     "link": "https://www.computerbase.de/downloads/kommunikation/discord/",
     "pubDate": "2026-12-16T18:44:00.000Z"
-  },
-  {
-    "title": "GitHub Desktop 4.0.1",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/github-desktop/",
-    "pubDate": "2026-12-16T18:44:00.000Z"
-  },
-  {
-    "title": "Affinity 3.3.4",
-    "link": "https://www.computerbase.de/downloads/foto-und-grafik/affinity/",
-    "pubDate": "2026-12-16T18:43:00.000Z"
-  },
-  {
-    "title": "Linux Mint 27 „Adrien“",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/linux-mint/",
-    "pubDate": "2026-12-16T18:40:00.000Z"
-  },
-  {
-    "title": "Google Chrome 161.0.8219.4 Beta",
-    "link": "https://www.computerbase.de/downloads/browser/google-chrome/",
-    "pubDate": "2026-12-16T18:36:00.000Z"
-  },
-  {
-    "title": "Epic Games Launcher 0.137.0 Preview",
-    "link": "https://www.computerbase.de/downloads/games/epic-games-launcher/",
-    "pubDate": "2026-12-16T18:35:00.000Z"
-  },
-  {
-    "title": "OpenHashTab 3.2.0",
-    "link": "https://www.computerbase.de/downloads/systemtools/openhashtab/",
-    "pubDate": "2026-12-16T18:32:00.000Z"
-  },
-  {
-    "title": "Turtle Beach Swarm II 1.0.0.67",
-    "link": "https://www.computerbase.de/downloads/treiber/eingabegeraete/turtle-beach-swarm-ii/",
-    "pubDate": "2026-12-16T18:18:00.000Z"
-  },
-  {
-    "title": "Duplicati 2.4.2.1 Beta",
-    "link": "https://www.computerbase.de/downloads/sicherheit/backup/duplicati/",
-    "pubDate": "2026-12-16T16:24:00.000Z"
-  },
-  {
-    "title": "Rainmeter 5.0.0",
-    "link": "https://www.computerbase.de/downloads/systemtools/rainmeter/",
-    "pubDate": "2026-12-16T16:18:00.000Z"
-  },
-  {
-    "title": "Tunnelblick 10.1 Beta 7 (macOS)",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/tunnelblick/",
-    "pubDate": "2026-12-16T16:15:00.000Z"
-  },
-  {
-    "title": "AMD Adrenalin Radeon-Treiber 26.12.1 (WHQL)",
-    "link": "https://www.computerbase.de/downloads/treiber/grafikkarten/amd-adrenalin-treiber/",
-    "pubDate": "2026-12-16T16:13:00.000Z"
-  },
-  {
-    "title": "Opera 142.0.6098.45",
-    "link": "https://www.computerbase.de/downloads/browser/opera/",
-    "pubDate": "2026-12-16T16:08:00.000Z"
-  },
-  {
-    "title": "OnyX 5.1.4 (macOS)",
-    "link": "https://www.computerbase.de/downloads/systemtools/onyx/",
-    "pubDate": "2026-12-16T16:08:00.000Z"
-  },
-  {
-    "title": "Memtest86+ 9.20",
-    "link": "https://www.computerbase.de/downloads/systemtools/memtest86-plus/",
-    "pubDate": "2026-12-16T16:06:00.000Z"
-  },
-  {
-    "title": "Bandizip 8.01",
-    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
-    "pubDate": "2026-12-16T16:04:00.000Z"
-  },
-  {
-    "title": "ChromeOS Flex 1.0.5",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/chromeos-flex/",
-    "pubDate": "2026-12-16T16:03:00.000Z"
-  },
-  {
-    "title": "WizTree 4.35",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/wiztree/",
-    "pubDate": "2026-12-16T16:03:00.000Z"
-  },
-  {
-    "title": "WhatsApp 2.27.1.19 (macOS)",
-    "link": "https://www.computerbase.de/downloads/kommunikation/whatsapp/",
-    "pubDate": "2026-12-16T16:02:00.000Z"
-  },
-  {
-    "title": "HyperSnap 10.5.9",
-    "link": "https://www.computerbase.de/downloads/foto-und-grafik/hypersnap/",
-    "pubDate": "2026-12-16T16:00:00.000Z"
-  },
-  {
-    "title": "croc 11.7.4",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/croc/",
-    "pubDate": "2026-12-16T16:00:00.000Z"
-  },
-  {
-    "title": "SteelSeries GG 126.0.0",
-    "link": "https://www.computerbase.de/downloads/treiber/eingabegeraete/steelseries-gg/",
-    "pubDate": "2026-12-16T15:59:00.000Z"
-  },
-  {
-    "title": "Mozilla Firefox 163.0 Beta 5",
-    "link": "https://www.computerbase.de/downloads/browser/mozilla-firefox/",
-    "pubDate": "2026-12-16T15:58:00.000Z"
-  },
-  {
-    "title": "Mozilla Thunderbird 163.0 Beta 4",
-    "link": "https://www.computerbase.de/downloads/kommunikation/mozilla-thunderbird/",
-    "pubDate": "2026-12-16T15:57:00.000Z"
-  },
-  {
-    "title": "Vivaldi 8.3 Build 4191.59",
-    "link": "https://www.computerbase.de/downloads/browser/vivaldi/",
-    "pubDate": "2026-12-16T15:56:00.000Z"
-  },
-  {
-    "title": "AIDA64 v8.50.8619 Beta",
-    "link": "https://www.computerbase.de/downloads/systemtools/aida64/",
-    "pubDate": "2026-12-16T05:27:00.000Z"
-  },
-  {
-    "title": "Google Chrome 159.0.8154.107/.108",
-    "link": "https://www.computerbase.de/downloads/browser/google-chrome/",
-    "pubDate": "2026-12-16T05:25:00.000Z"
-  },
-  {
-    "title": "LibreWolf 162.0.1-1",
-    "link": "https://www.computerbase.de/downloads/browser/librewolf/",
-    "pubDate": "2026-12-16T05:24:00.000Z"
-  },
-  {
-    "title": "ShareMouse for Windows 7.0.33",
-    "link": "https://www.computerbase.de/downloads/treiber/eingabegeraete/sharemouse/",
-    "pubDate": "2026-12-16T05:23:00.000Z"
-  },
-  {
-    "title": "ShareMouse for Mac 7.0.33 (macOS)",
-    "link": "https://www.computerbase.de/downloads/treiber/eingabegeraete/sharemouse/",
-    "pubDate": "2026-12-16T05:22:00.000Z"
-  },
-  {
-    "title": "Bazzite 45.20261216",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/bazzite/",
-    "pubDate": "2026-12-16T05:21:00.000Z"
-  },
-  {
-    "title": "Gigabyte Control Center 26.12.14.01",
-    "link": "https://www.computerbase.de/downloads/systemtools/gigabyte-control-center/",
-    "pubDate": "2026-12-16T05:17:00.000Z"
-  },
-  {
-    "title": "CapFrameX 1.9.3",
-    "link": "https://www.computerbase.de/downloads/systemtools/grafikkarten/capframex-tool/",
-    "pubDate": "2026-12-15T21:23:00.000Z"
-  },
-  {
-    "title": "Dropbox 283.4.6223",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/dropbox/",
-    "pubDate": "2026-12-15T20:16:00.000Z"
-  },
-  {
-    "title": "Dropbox 284.3.5233 Beta",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/dropbox/",
-    "pubDate": "2026-12-15T20:16:00.000Z"
-  },
-  {
-    "title": "YUMI exFAT 1.0.4.4",
-    "link": "https://www.computerbase.de/downloads/systemtools/festplatten/yumi/",
-    "pubDate": "2026-12-15T20:14:00.000Z"
-  },
-  {
-    "title": "Nextcloud Client 35.0.6",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/nextcloud/",
-    "pubDate": "2026-12-15T20:13:00.000Z"
-  },
-  {
-    "title": "Windows Sysinternals 2026-12-15",
-    "link": "https://www.computerbase.de/downloads/systemtools/sysinternals/",
-    "pubDate": "2026-12-15T20:12:00.000Z"
   }
 ]
