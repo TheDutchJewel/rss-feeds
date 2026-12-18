@@ -1,11 +1,26 @@
 [
   {
+    "title": "[UPDATE] calibre v9.21",
+    "link": "https://www.portablefreeware.com/?id=2119&ts=1797612292",
+    "pubDate": "Fri, 18 Dec 2026 16:44:52 +0000"
+  },
+  {
+    "title": "[UPDATE] MediaInfo v26.12",
+    "link": "https://www.portablefreeware.com/?id=884&ts=1797612253",
+    "pubDate": "Fri, 18 Dec 2026 16:44:13 +0000"
+  },
+  {
+    "title": "[UPDATE] Telegram Desktop v7.5.3",
+    "link": "https://www.portablefreeware.com/?id=2964&ts=1797605073",
+    "pubDate": "Fri, 18 Dec 2026 14:44:33 +0000"
+  },
+  {
     "title": "[UPDATE] ZoomIt Portable v12.33",
     "link": "https://www.portablefreeware.com/?id=2580&ts=1797568099",
     "pubDate": "Fri, 18 Dec 2026 04:28:19 +0000"
   },
   {
-    "title": "[NEW] XAMPP v8.6.0",
+    "title": "[NEW] XAMPP v8.6.1",
     "link": "https://www.portablefreeware.com/?id=1069&ts=1797560641",
     "pubDate": "Fri, 18 Dec 2026 02:24:01 +0000"
   },
@@ -85,7 +100,7 @@
     "pubDate": "Mon, 14 Dec 2026 15:12:19 +0000"
   },
   {
-    "title": "[UPDATE] Chromium Portable v159.0.8154.59",
+    "title": "[UPDATE] Chromium Portable v159.0.8154.108",
     "link": "https://www.portablefreeware.com/?id=2169&ts=1797225212",
     "pubDate": "Mon, 14 Dec 2026 05:13:32 +0000"
   },
@@ -110,7 +125,7 @@
     "pubDate": "Sun, 13 Dec 2026 05:45:39 +0000"
   },
   {
-    "title": "[UPDATE] Tixati v3.45-1",
+    "title": "[UPDATE] Tixati v3.46-1",
     "link": "https://www.portablefreeware.com/?id=2571&ts=1797089698",
     "pubDate": "Sat, 12 Dec 2026 15:34:58 +0000"
   },
@@ -250,11 +265,6 @@
     "pubDate": "Sat, 05 Dec 2026 02:38:21 +0000"
   },
   {
-    "title": "[UPDATE] calibre v9.20",
-    "link": "https://www.portablefreeware.com/?id=2119&ts=1796438152",
-    "pubDate": "Sat, 05 Dec 2026 02:35:52 +0000"
-  },
-  {
     "title": "[UPDATE] KCleaner v4.0.7",
     "link": "https://www.portablefreeware.com/?id=3030&ts=1796400804",
     "pubDate": "Fri, 04 Dec 2026 16:13:24 +0000"
@@ -273,11 +283,6 @@
     "title": "[UPDATE] PortableApps.com AppCompactor v3.24",
     "link": "https://www.portablefreeware.com/?id=1472&ts=1796360989",
     "pubDate": "Fri, 04 Dec 2026 05:09:49 +0000"
-  },
-  {
-    "title": "[UPDATE] Telegram Desktop v7.5.1",
-    "link": "https://www.portablefreeware.com/?id=2964&ts=1796311011",
-    "pubDate": "Thu, 03 Dec 2026 15:16:51 +0000"
   },
   {
     "title": "[UPDATE] Xelitan Image Viewer v2.6",
@@ -493,10 +498,5 @@
     "title": "[UPDATE] RisohEditor v6.2.4",
     "link": "https://www.portablefreeware.com/?id=3066&ts=1795027255",
     "pubDate": "Wed, 18 Nov 2026 18:40:55 +0000"
-  },
-  {
-    "title": "[UPDATE] qTox v1.18.6",
-    "link": "https://www.portablefreeware.com/?id=2755&ts=1795019088",
-    "pubDate": "Wed, 18 Nov 2026 16:24:48 +0000"
   }
 ]

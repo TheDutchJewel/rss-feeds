@@ -1,5 +1,35 @@
 [
   {
+    "title": "Perplexity Comet updated to 158.0.8127.333.",
+    "link": "https://ninite.com/perplexitycomet/",
+    "pubDate": "Fri, 18 Dec 2026 15:51:55 -0000"
+  },
+  {
+    "title": "Cyberduck updated to 9.7.0.",
+    "link": "https://ninite.com/cyberduck/",
+    "pubDate": "Fri, 18 Dec 2026 15:49:44 -0000"
+  },
+  {
+    "title": "Unity Hub updated to 4.0.3.",
+    "link": "https://ninite.com/unityhub/",
+    "pubDate": "Fri, 18 Dec 2026 12:06:26 -0000"
+  },
+  {
+    "title": "TreeSize Free updated to 4.8.1.",
+    "link": "https://ninite.com/treesizefree/",
+    "pubDate": "Fri, 18 Dec 2026 12:05:59 -0000"
+  },
+  {
+    "title": "ONLYOFFICE Desktop Editors updated to 10.0.0.",
+    "link": "https://ninite.com/onlyoffice/",
+    "pubDate": "Fri, 18 Dec 2026 12:05:33 -0000"
+  },
+  {
+    "title": "GeoGebra Classic updated to 6.0.940.0.",
+    "link": "https://ninite.com/geogebraclassic/",
+    "pubDate": "Fri, 18 Dec 2026 12:05:05 -0000"
+  },
+  {
     "title": "Claude updated to 19.39161.1.",
     "link": "https://ninite.com/claude/",
     "pubDate": "Fri, 18 Dec 2026 08:50:28 -0000"
@@ -213,20 +243,5 @@
     "title": "PDF-XChange Editor updated to 11.1.2.0.",
     "link": "https://ninite.com/pdfxchangeeditor/",
     "pubDate": "Sat, 12 Dec 2026 17:23:23 -0000"
-  },
-  {
-    "title": "ChatGPT updated to 26.1209.2770.",
-    "link": "https://ninite.com/chatgpt/",
-    "pubDate": "Sat, 12 Dec 2026 07:09:51 -0000"
-  },
-  {
-    "title": "Cursor updated to 3.34.14.",
-    "link": "https://ninite.com/cursor/",
-    "pubDate": "Sat, 12 Dec 2026 02:52:49 -0000"
-  },
-  {
-    "title": "Tailscale updated to 1.106.5.",
-    "link": "https://ninite.com/tailscale/",
-    "pubDate": "Fri, 11 Dec 2026 23:33:59 -0000"
   }
 ]
