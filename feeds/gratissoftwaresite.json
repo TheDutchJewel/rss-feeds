@@ -1,5 +1,15 @@
 [
     {
+        "title": "KeePassXC 2.8.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/keepassxc-password-manager-wachtwoordbeheer",
+        "pubDate": "18 december 2026"
+    },
+    {
+        "title": "Media Player Classic - HC 2.8.7",
+        "link": "https://www.gratissoftwaresite.nl/downloads/media-player-classic-home-cinema-mediaspeler",
+        "pubDate": "18 december 2026"
+    },
+    {
         "title": "CloneZilla 3.5.3-11",
         "link": "https://www.gratissoftwaresite.nl/downloads/clonezilla-backup-kloon-image-data-transfer-pc",
         "pubDate": "17 december 2026"
@@ -237,11 +247,6 @@
     {
         "title": "Zorin OS Core 18.2",
         "link": "https://www.gratissoftwaresite.nl/downloads/zorin-os-besturingssysteem-linux",
-        "pubDate": "10 december 2026"
-    },
-    {
-        "title": "Media Player Classic - HC 2.8.6",
-        "link": "https://www.gratissoftwaresite.nl/downloads/media-player-classic-home-cinema-mediaspeler",
         "pubDate": "10 december 2026"
     },
     {
@@ -487,11 +492,6 @@
     {
         "title": "OBS Studio 33.0.3",
         "link": "https://www.gratissoftwaresite.nl/downloads/obs-studio-schermopnamen-opnemen-streamen-video-webcam",
-        "pubDate": "24 november 2026"
-    },
-    {
-        "title": "PDFsam 6.0.11",
-        "link": "https://www.gratissoftwaresite.nl/downloads/pdf-sam-split-merge-pdf-maken-tool",
         "pubDate": "24 november 2026"
     }
 ]

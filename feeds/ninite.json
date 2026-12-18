@@ -1,5 +1,30 @@
 [
   {
+    "title": "Claude updated to 19.39161.1.",
+    "link": "https://ninite.com/claude/",
+    "pubDate": "Fri, 18 Dec 2026 08:50:28 -0000"
+  },
+  {
+    "title": "Edge WebView2 updated to 159.0.4402.70.",
+    "link": "https://ninite.com/edgewebview2/",
+    "pubDate": "Fri, 18 Dec 2026 08:50:13 -0000"
+  },
+  {
+    "title": "K-Lite Codecs updated to 20.3.0.",
+    "link": "https://ninite.com/klitecodecs/",
+    "pubDate": "Fri, 18 Dec 2026 08:49:57 -0000"
+  },
+  {
+    "title": "Bitwarden updated to 2026.11.2.",
+    "link": "https://ninite.com/bitwarden/",
+    "pubDate": "Fri, 18 Dec 2026 08:49:42 -0000"
+  },
+  {
+    "title": "Node.js 26 updated to 26.15.1.",
+    "link": "https://ninite.com/node.js26/",
+    "pubDate": "Fri, 18 Dec 2026 08:49:20 -0000"
+  },
+  {
     "title": "Cursor updated to 3.35.11.",
     "link": "https://ninite.com/cursor/",
     "pubDate": "Fri, 18 Dec 2026 04:04:02 -0000"
@@ -203,10 +228,5 @@
     "title": "Tailscale updated to 1.106.5.",
     "link": "https://ninite.com/tailscale/",
     "pubDate": "Fri, 11 Dec 2026 23:33:59 -0000"
-  },
-  {
-    "title": "Microsoft Copilot updated to 159.0.4402.55.",
-    "link": "https://ninite.com/microsoftcopilot/",
-    "pubDate": "Fri, 11 Dec 2026 17:21:12 -0000"
   }
 ]

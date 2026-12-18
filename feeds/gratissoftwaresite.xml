@@ -5,6 +5,18 @@
     <link>https://www.gratissoftwaresite.nl/downloads/nieuwe-updates</link>
     <description>Nieuwste software-updates van GratisSoftwareSite</description>
     <item>
+      <title>KeePassXC 2.8.0</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/keepassxc-password-manager-wachtwoordbeheer</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/keepassxc-password-manager-wachtwoordbeheer</guid>
+      <pubDate>18 december 2026</pubDate>
+    </item>
+    <item>
+      <title>Media Player Classic - HC 2.8.7</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/media-player-classic-home-cinema-mediaspeler</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/media-player-classic-home-cinema-mediaspeler</guid>
+      <pubDate>18 december 2026</pubDate>
+    </item>
+    <item>
       <title>CloneZilla 3.5.3-11</title>
       <link>https://www.gratissoftwaresite.nl/downloads/clonezilla-backup-kloon-image-data-transfer-pc</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/clonezilla-backup-kloon-image-data-transfer-pc</guid>
@@ -290,12 +302,6 @@
       <title>Zorin OS Core 18.2</title>
       <link>https://www.gratissoftwaresite.nl/downloads/zorin-os-besturingssysteem-linux</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/zorin-os-besturingssysteem-linux</guid>
-      <pubDate>10 december 2026</pubDate>
-    </item>
-    <item>
-      <title>Media Player Classic - HC 2.8.6</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/media-player-classic-home-cinema-mediaspeler</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/media-player-classic-home-cinema-mediaspeler</guid>
       <pubDate>10 december 2026</pubDate>
     </item>
     <item>
@@ -590,12 +596,6 @@
       <title>OBS Studio 33.0.3</title>
       <link>https://www.gratissoftwaresite.nl/downloads/obs-studio-schermopnamen-opnemen-streamen-video-webcam</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/obs-studio-schermopnamen-opnemen-streamen-video-webcam</guid>
-      <pubDate>24 november 2026</pubDate>
-    </item>
-    <item>
-      <title>PDFsam 6.0.11</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/pdf-sam-split-merge-pdf-maken-tool</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/pdf-sam-split-merge-pdf-maken-tool</guid>
       <pubDate>24 november 2026</pubDate>
     </item>
   </channel>
