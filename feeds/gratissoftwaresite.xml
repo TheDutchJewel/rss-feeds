@@ -5,6 +5,12 @@
     <link>https://www.gratissoftwaresite.nl/downloads/nieuwe-updates</link>
     <description>Nieuwste software-updates van GratisSoftwareSite</description>
     <item>
+      <title>Linux Mint 27.0</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/linux-mint-besturingssysteem-windows-vervanger</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/linux-mint-besturingssysteem-windows-vervanger</guid>
+      <pubDate>18 december 2026</pubDate>
+    </item>
+    <item>
       <title>KeePassXC 2.8.0</title>
       <link>https://www.gratissoftwaresite.nl/downloads/keepassxc-password-manager-wachtwoordbeheer</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/keepassxc-password-manager-wachtwoordbeheer</guid>
@@ -590,12 +596,6 @@
       <title>HitmanPro.Alert 3.22.1 build 2081</title>
       <link>https://www.gratissoftwaresite.nl/downloads/HitmanPro.Alert-anti-malware-browserbeveiliging-banking-trojans</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/HitmanPro.Alert-anti-malware-browserbeveiliging-banking-trojans</guid>
-      <pubDate>24 november 2026</pubDate>
-    </item>
-    <item>
-      <title>OBS Studio 33.0.3</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/obs-studio-schermopnamen-opnemen-streamen-video-webcam</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/obs-studio-schermopnamen-opnemen-streamen-video-webcam</guid>
       <pubDate>24 november 2026</pubDate>
     </item>
   </channel>
