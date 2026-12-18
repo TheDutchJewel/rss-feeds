@@ -1,13 +1,63 @@
 [
   {
+    "title": "FileZilla Server 1.13.2",
+    "link": "https://www.computerbase.de/downloads/office/dateitransfer/filezilla-server/",
+    "pubDate": "2026-12-18T20:36:00.000Z"
+  },
+  {
+    "title": "Dropbox 284.3.5266 Beta",
+    "link": "https://www.computerbase.de/downloads/office/dateimanager/dropbox/",
+    "pubDate": "2026-12-18T20:18:00.000Z"
+  },
+  {
+    "title": "LibreOffice 26.8.4 RC1",
+    "link": "https://www.computerbase.de/downloads/office/libreoffice/",
+    "pubDate": "2026-12-18T20:17:00.000Z"
+  },
+  {
+    "title": "Vivaldi 8.3 Build 4191.64",
+    "link": "https://www.computerbase.de/downloads/browser/vivaldi/",
+    "pubDate": "2026-12-18T19:50:00.000Z"
+  },
+  {
+    "title": "Microsoft Edge 159.0.4402.72",
+    "link": "https://www.computerbase.de/downloads/browser/microsoft-edge/",
+    "pubDate": "2026-12-18T19:29:00.000Z"
+  },
+  {
+    "title": "BetterTouchTool 6.1239 (macOS)",
+    "link": "https://www.computerbase.de/downloads/systemtools/bettertouchtool/",
+    "pubDate": "2026-12-18T19:22:00.000Z"
+  },
+  {
+    "title": "Logi Options+ 3.10.1050079",
+    "link": "https://www.computerbase.de/downloads/treiber/eingabegeraete/logi-options/",
+    "pubDate": "2026-12-18T19:19:00.000Z"
+  },
+  {
+    "title": "Intel Netzwerkadapter-Treiber 31.4",
+    "link": "https://www.computerbase.de/downloads/treiber/netzwerk/intel-netzwerkadapter-treiber/",
+    "pubDate": "2026-12-18T19:18:00.000Z"
+  },
+  {
+    "title": "NanaZip 7.0.1935.0",
+    "link": "https://www.computerbase.de/downloads/office/packprogramme/nanazip/",
+    "pubDate": "2026-12-18T19:17:00.000Z"
+  },
+  {
+    "title": "Display Driver Uninstaller (DDU) 18.1.6.4",
+    "link": "https://www.computerbase.de/downloads/treiber/grafikkarten/display-driver-uninstaller-ddu/",
+    "pubDate": "2026-12-18T19:15:00.000Z"
+  },
+  {
+    "title": "Signal 8.39.2",
+    "link": "https://www.computerbase.de/downloads/kommunikation/signal/",
+    "pubDate": "2026-12-18T19:15:00.000Z"
+  },
+  {
     "title": "ImageGlass 10.1.0.1221",
     "link": "https://www.computerbase.de/downloads/foto-und-grafik/imageglass/",
     "pubDate": "2026-12-18T16:15:00.000Z"
-  },
-  {
-    "title": "Dropbox 284.3.5251 Beta",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/dropbox/",
-    "pubDate": "2026-12-18T16:07:00.000Z"
   },
   {
     "title": "Dropbox 283.4.6250",
@@ -40,11 +90,6 @@
     "pubDate": "2026-12-18T15:43:00.000Z"
   },
   {
-    "title": "Signal 8.39.1",
-    "link": "https://www.computerbase.de/downloads/kommunikation/signal/",
-    "pubDate": "2026-12-18T06:10:00.000Z"
-  },
-  {
     "title": "Media Player Classic Home Cinema 2.8.7",
     "link": "https://www.computerbase.de/downloads/audio-und-video/media-player-classic-home-cinema/",
     "pubDate": "2026-12-18T06:09:00.000Z"
@@ -53,11 +98,6 @@
     "title": "Bitwarden 2026.11.2",
     "link": "https://www.computerbase.de/downloads/sicherheit/passwortmanager/bitwarden/",
     "pubDate": "2026-12-18T06:09:00.000Z"
-  },
-  {
-    "title": "Microsoft Edge 159.0.4402.70",
-    "link": "https://www.computerbase.de/downloads/browser/microsoft-edge/",
-    "pubDate": "2026-12-18T06:06:00.000Z"
   },
   {
     "title": "YUMI Py 1.1.18",
@@ -208,45 +248,5 @@
     "title": "HWiNFO 8.61 Build 6145 Beta",
     "link": "https://www.computerbase.de/downloads/systemtools/hwinfo/",
     "pubDate": "2026-12-17T17:39:00.000Z"
-  },
-  {
-    "title": "Opera GX 142.0.6098.52 Early Access",
-    "link": "https://www.computerbase.de/downloads/browser/opera-gx/",
-    "pubDate": "2026-12-17T17:36:00.000Z"
-  },
-  {
-    "title": "Cryptomator 1.20.0",
-    "link": "https://www.computerbase.de/downloads/sicherheit/verschluesselung/cryptomator/",
-    "pubDate": "2026-12-17T17:34:00.000Z"
-  },
-  {
-    "title": "AnyDesk 9.8.6",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/anydesk/",
-    "pubDate": "2026-12-17T17:33:00.000Z"
-  },
-  {
-    "title": "AIDA64 v8.50.8621 Beta",
-    "link": "https://www.computerbase.de/downloads/systemtools/aida64/",
-    "pubDate": "2026-12-17T17:32:00.000Z"
-  },
-  {
-    "title": "PHP 8.6.1",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/php/",
-    "pubDate": "2026-12-17T17:31:00.000Z"
-  },
-  {
-    "title": "PHP 8.5.14",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/php/",
-    "pubDate": "2026-12-17T17:30:00.000Z"
-  },
-  {
-    "title": "PHP 8.4.29",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/php/",
-    "pubDate": "2026-12-17T17:29:00.000Z"
-  },
-  {
-    "title": "PHP 8.3.38",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/php/",
-    "pubDate": "2026-12-17T17:28:00.000Z"
   }
 ]

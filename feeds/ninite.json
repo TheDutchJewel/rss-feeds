@@ -1,5 +1,15 @@
 [
   {
+    "title": "Edge updated to 159.0.4402.72.",
+    "link": "https://ninite.com/edge/",
+    "pubDate": "Fri, 18 Dec 2026 19:49:19 -0000"
+  },
+  {
+    "title": "Vivaldi updated to 8.3.4191.64.",
+    "link": "https://ninite.com/vivaldi/",
+    "pubDate": "Fri, 18 Dec 2026 19:46:47 -0000"
+  },
+  {
     "title": "Perplexity Comet updated to 158.0.8127.333.",
     "link": "https://ninite.com/perplexitycomet/",
     "pubDate": "Fri, 18 Dec 2026 15:51:55 -0000"
@@ -238,10 +248,5 @@
     "title": "OneDrive updated to 26.218.1108.0006.",
     "link": "https://ninite.com/onedrive/",
     "pubDate": "Sat, 12 Dec 2026 22:46:23 -0000"
-  },
-  {
-    "title": "PDF-XChange Editor updated to 11.1.2.0.",
-    "link": "https://ninite.com/pdfxchangeeditor/",
-    "pubDate": "Sat, 12 Dec 2026 17:23:23 -0000"
   }
 ]
