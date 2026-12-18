@@ -1,5 +1,20 @@
 [
   {
+    "title": "Cursor updated to 3.35.11.",
+    "link": "https://ninite.com/cursor/",
+    "pubDate": "Fri, 18 Dec 2026 04:04:02 -0000"
+  },
+  {
+    "title": "Edge updated to 159.0.4402.70.",
+    "link": "https://ninite.com/edge/",
+    "pubDate": "Fri, 18 Dec 2026 01:27:12 -0000"
+  },
+  {
+    "title": "ChatGPT updated to 26.1215.2850.",
+    "link": "https://ninite.com/chatgpt/",
+    "pubDate": "Fri, 18 Dec 2026 00:39:51 -0000"
+  },
+  {
     "title": "Chrome updated to 159.0.8154.113.",
     "link": "https://ninite.com/chrome/",
     "pubDate": "Thu, 17 Dec 2026 20:21:57 -0000"
@@ -193,10 +208,5 @@
     "title": "Microsoft Copilot updated to 159.0.4402.55.",
     "link": "https://ninite.com/microsoftcopilot/",
     "pubDate": "Fri, 11 Dec 2026 17:21:12 -0000"
-  },
-  {
-    "title": "ChatGPT updated to 26.1209.2433.",
-    "link": "https://ninite.com/chatgpt/",
-    "pubDate": "Fri, 11 Dec 2026 10:37:00 -0000"
   }
 ]

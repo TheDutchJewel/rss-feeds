@@ -1,5 +1,25 @@
 [
   {
+    "title": "Chromium Portable 159.0.8154.108 (web browser) Released",
+    "link": "https://portableapps.com/news/2026-12-17--chromium-portable-159.0.8154.108-released",
+    "pubDate": "Fri, 18 Dec 2026 02:12:58 +0000"
+  },
+  {
+    "title": "Autoruns Portable 14.31 (autorun configuration utility) Released",
+    "link": "https://portableapps.com/news/2024-12-17--autoruns-portable-14.31-released",
+    "pubDate": "Fri, 18 Dec 2026 00:46:50 +0000"
+  },
+  {
+    "title": "VLC Media Player Portable 3.0.24 Rev 3 (audio and video player) Released",
+    "link": "https://portableapps.com/news/2026-12-17--vlc-media-player-portable-3.0.24-rev-2-released",
+    "pubDate": "Fri, 18 Dec 2026 00:15:39 +0000"
+  },
+  {
+    "title": "ZoomIt Portable 12.33 (screen zoom and draw for presentations) Released",
+    "link": "https://portableapps.com/news/2026-12-17--zoomit-portable-12.33-released",
+    "pubDate": "Fri, 18 Dec 2026 00:14:02 +0000"
+  },
+  {
     "title": "LibreWolf Portable 162.0.1-1 (web browser) Released",
     "link": "https://portableapps.com/news/2026-12-15--librewolf-portable-162.0.1-1-released",
     "pubDate": "Wed, 16 Dec 2026 04:17:25 +0000"
@@ -53,25 +73,5 @@
     "title": "ZoomIt Portable 12.32 (screen zoom and draw for presentations) Released",
     "link": "https://portableapps.com/news/2026-12-14--zoomit-portable-12.32-released",
     "pubDate": "Tue, 15 Dec 2026 02:02:28 +0000"
-  },
-  {
-    "title": "Process Monitor Portable 4.21 (real-time file, registry and process monitor) Released",
-    "link": "https://portableapps.com/news/2026-12-14--process-monitor-portable-4.21-released",
-    "pubDate": "Tue, 15 Dec 2026 01:57:55 +0000"
-  },
-  {
-    "title": "Process Explorer Portable 17.22 (task manager and process analyzer) Released",
-    "link": "https://portableapps.com/news/2026-12-12--process-explorer-portable-17.22-released",
-    "pubDate": "Sat, 12 Dec 2026 23:36:16 +0000"
-  },
-  {
-    "title": "Mozilla Firefox Developer Edition, Portable 163b1 (web browser) Released",
-    "link": "https://portableapps.com/news/2026-12-11--firefox-portable-developer-163b1-released",
-    "pubDate": "Fri, 11 Dec 2026 19:37:28 +0000"
-  },
-  {
-    "title": "Mozilla Firefox, Portable Edition 163.0 Beta 1 (web browser) Released",
-    "link": "https://portableapps.com/news/2026-12-11--firefox-portable-163.0-beta-1-released",
-    "pubDate": "Fri, 11 Dec 2026 19:32:01 +0000"
   }
 ]
