@@ -1,5 +1,20 @@
 [
   {
+    "title": "Visual Studio Code updated to 1.151.1.",
+    "link": "https://ninite.com/vscode/",
+    "pubDate": "Sat, 19 Dec 2026 03:02:36 -0000"
+  },
+  {
+    "title": "Teams updated to 26334.1708.5530.6563.",
+    "link": "https://ninite.com/teams/",
+    "pubDate": "Sat, 19 Dec 2026 01:11:47 -0000"
+  },
+  {
+    "title": "Claude updated to 19.39161.4.",
+    "link": "https://ninite.com/claude/",
+    "pubDate": "Sat, 19 Dec 2026 00:39:09 -0000"
+  },
+  {
     "title": "Discord updated to 1.0.9275.",
     "link": "https://ninite.com/discord/",
     "pubDate": "Fri, 18 Dec 2026 23:10:20 -0000"
@@ -243,15 +258,5 @@
     "title": "ChatGPT updated to 26.1209.5187.",
     "link": "https://ninite.com/chatgpt/",
     "pubDate": "Sun, 13 Dec 2026 07:31:32 -0000"
-  },
-  {
-    "title": "ChatGPT updated to 26.1209.4107.",
-    "link": "https://ninite.com/chatgpt/",
-    "pubDate": "Sat, 12 Dec 2026 23:31:22 -0000"
-  },
-  {
-    "title": "OneDrive updated to 26.218.1108.0006.",
-    "link": "https://ninite.com/onedrive/",
-    "pubDate": "Sat, 12 Dec 2026 22:46:23 -0000"
   }
 ]

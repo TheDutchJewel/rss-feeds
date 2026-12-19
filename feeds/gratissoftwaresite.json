@@ -1,8 +1,43 @@
 [
     {
+        "title": "Microsoft Edge 159.0.4402.70",
+        "link": "https://www.gratissoftwaresite.nl/downloads/edge-internet-browser-ie-opvolger",
+        "pubDate": "19 december 2026"
+    },
+    {
+        "title": "Vivaldi 8.3.4191.64",
+        "link": "https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser",
+        "pubDate": "19 december 2026"
+    },
+    {
+        "title": "Zen Browser 1.27b",
+        "link": "https://www.gratissoftwaresite.nl/downloads/zen-browser-web-internet",
+        "pubDate": "19 december 2026"
+    },
+    {
+        "title": "Brave 1.101.67",
+        "link": "https://www.gratissoftwaresite.nl/downloads/brave-web-browser-internet-privacy-beveiliging-schilden-trackers-ads",
+        "pubDate": "19 december 2026"
+    },
+    {
+        "title": "Google Chrome 159.0.8154.112/113",
+        "link": "https://www.gratissoftwaresite.nl/downloads/google-chrome-internet-web-browser",
+        "pubDate": "19 december 2026"
+    },
+    {
+        "title": "Bitdefender Antivirus Free 27.0.67.384",
+        "link": "https://www.gratissoftwaresite.nl/downloads/bitdefender-antivirus-free-edition-virusscanner",
+        "pubDate": "19 december 2026"
+    },
+    {
+        "title": "PicPick 7.8.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/picpick-fotobewerking-screenshot",
+        "pubDate": "19 december 2026"
+    },
+    {
         "title": "Linux Mint 27.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/linux-mint-besturingssysteem-windows-vervanger",
-        "pubDate": "18 december 2026"
+        "pubDate": "19 december 2026"
     },
     {
         "title": "KeePassXC 2.8.0",
@@ -53,26 +88,6 @@
         "title": "HopToDesk 1.46.98",
         "link": "https://www.gratissoftwaresite.nl/downloads/hoptodesk-pc-hulp-op-afstand-remote-desktop",
         "pubDate": "17 december 2026"
-    },
-    {
-        "title": "Brave 1.101.66",
-        "link": "https://www.gratissoftwaresite.nl/downloads/brave-web-browser-internet-privacy-beveiliging-schilden-trackers-ads",
-        "pubDate": "17 december 2026"
-    },
-    {
-        "title": "Vivaldi 8.3.4191.59",
-        "link": "https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser",
-        "pubDate": "16 december 2026"
-    },
-    {
-        "title": "Microsoft Edge 159.0.4402.56",
-        "link": "https://www.gratissoftwaresite.nl/downloads/edge-internet-browser-ie-opvolger",
-        "pubDate": "16 december 2026"
-    },
-    {
-        "title": "Google Chrome 159.0.8154.107/108",
-        "link": "https://www.gratissoftwaresite.nl/downloads/google-chrome-internet-web-browser",
-        "pubDate": "16 december 2026"
     },
     {
         "title": "LibreWolf 162.0.1-1",
@@ -225,11 +240,6 @@
         "pubDate": "11 december 2026"
     },
     {
-        "title": "Zen Browser 1.26b",
-        "link": "https://www.gratissoftwaresite.nl/downloads/zen-browser-web-internet",
-        "pubDate": "11 december 2026"
-    },
-    {
         "title": "KillerPDF 1.9.11",
         "link": "https://www.gratissoftwaresite.nl/downloads/killerpdf-bewerken-pdf",
         "pubDate": "11 december 2026"
@@ -365,11 +375,6 @@
         "pubDate": "7 december 2026"
     },
     {
-        "title": "PicPick 7.7.1",
-        "link": "https://www.gratissoftwaresite.nl/downloads/picpick-fotobewerking-screenshot",
-        "pubDate": "5 december 2026"
-    },
-    {
         "title": "Ventoy 1.1.19",
         "link": "https://www.gratissoftwaresite.nl/downloads/ventoy-opstartbare-usb-maken-os-rescue-disk-installeren",
         "pubDate": "4 december 2026"
@@ -488,10 +493,5 @@
         "title": "Photoflare 1.7.6",
         "link": "https://www.gratissoftwaresite.nl/downloads/photoflare-fotobewerking-beheer",
         "pubDate": "26 november 2026"
-    },
-    {
-        "title": "HitmanPro.Alert 3.22.1 build 2081",
-        "link": "https://www.gratissoftwaresite.nl/downloads/HitmanPro.Alert-anti-malware-browserbeveiliging-banking-trojans",
-        "pubDate": "24 november 2026"
     }
 ]
