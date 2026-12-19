@@ -1,6 +1,31 @@
 [
     {
-        "title": "Microsoft Edge 159.0.4402.70",
+        "title": "Trilium 0.108.1",
+        "link": "https://www.gratissoftwaresite.nl/downloads/trilium-notes-notities-aantekeningen",
+        "pubDate": "19 december 2026"
+    },
+    {
+        "title": "Super Productivity 20.4.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/super-productivity-taken-plannen-workflow-projectbeheer",
+        "pubDate": "19 december 2026"
+    },
+    {
+        "title": "RapidRaw 1.7.4",
+        "link": "https://www.gratissoftwaresite.nl/downloads/rapidraw-fotobewerking-beheer-workflow",
+        "pubDate": "19 december 2026"
+    },
+    {
+        "title": "Calibre 9.21.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/calibre-e-book-reader-epub-mobi-pdf",
+        "pubDate": "19 december 2026"
+    },
+    {
+        "title": "Microsoft PC Manager 3.23.7",
+        "link": "https://www.gratissoftwaresite.nl/downloads/pc-manager-cleaner-opschonen-beheer",
+        "pubDate": "19 december 2026"
+    },
+    {
+        "title": "Microsoft Edge 159.0.4402.72",
         "link": "https://www.gratissoftwaresite.nl/downloads/edge-internet-browser-ie-opvolger",
         "pubDate": "19 december 2026"
     },
@@ -265,6 +290,11 @@
         "pubDate": "10 december 2026"
     },
     {
+        "title": "Avast Free Antivirus 26.12",
+        "link": "https://www.gratissoftwaresite.nl/downloads/avast-free-anti-virus-virusscanner",
+        "pubDate": "10 december 2026"
+    },
+    {
         "title": "Pale Moon 35.1.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/pale-moon-web-browser-internet",
         "pubDate": "10 december 2026"
@@ -285,11 +315,6 @@
         "pubDate": "10 december 2026"
     },
     {
-        "title": "Avast Free Antivirus 26.12",
-        "link": "https://www.gratissoftwaresite.nl/downloads/avast-free-anti-virus-virusscanner",
-        "pubDate": "10 december 2026"
-    },
-    {
         "title": "AVG Anti-Virus Free 26.12",
         "link": "https://www.gratissoftwaresite.nl/downloads/avg-anti-virus-free-virusscanner",
         "pubDate": "10 december 2026"
@@ -298,16 +323,6 @@
         "title": "UniGetUI 2027.1.0.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/unigetui-software-update-controle-verwijderen",
         "pubDate": "10 december 2026"
-    },
-    {
-        "title": "Super Productivity 20.3.2",
-        "link": "https://www.gratissoftwaresite.nl/downloads/super-productivity-taken-plannen-workflow-projectbeheer",
-        "pubDate": "9 december 2026"
-    },
-    {
-        "title": "RapidRaw 1.7.3",
-        "link": "https://www.gratissoftwaresite.nl/downloads/rapidraw-fotobewerking-beheer-workflow",
-        "pubDate": "9 december 2026"
     },
     {
         "title": "Paint.NET 5.2.1",
@@ -390,24 +405,9 @@
         "pubDate": "4 december 2026"
     },
     {
-        "title": "Calibre 9.20.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/calibre-e-book-reader-epub-mobi-pdf",
-        "pubDate": "4 december 2026"
-    },
-    {
         "title": "Malwarebytes 5.8.2",
         "link": "https://www.gratissoftwaresite.nl/downloads/malwarebytes-anti-malware-anti-spyware-virussen",
         "pubDate": "3 december 2026"
-    },
-    {
-        "title": "Microsoft PC Manager 3.23.4",
-        "link": "https://www.gratissoftwaresite.nl/downloads/pc-manager-cleaner-opschonen-beheer",
-        "pubDate": "2 december 2026"
-    },
-    {
-        "title": "Trilium 0.108.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/trilium-notes-notities-aantekeningen",
-        "pubDate": "2 december 2026"
     },
     {
         "title": "Simplenote 2.27.2",

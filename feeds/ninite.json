@@ -1,5 +1,20 @@
 [
   {
+    "title": "Microsoft Copilot updated to 159.0.4402.72.",
+    "link": "https://ninite.com/microsoftcopilot/",
+    "pubDate": "Sat, 19 Dec 2026 13:19:35 -0000"
+  },
+  {
+    "title": "WhatsApp updated to 2.2649.103.",
+    "link": "https://ninite.com/whatsapp/",
+    "pubDate": "Sat, 19 Dec 2026 13:19:22 -0000"
+  },
+  {
+    "title": "Edge WebView2 updated to 159.0.4402.72.",
+    "link": "https://ninite.com/edgewebview2/",
+    "pubDate": "Sat, 19 Dec 2026 13:18:43 -0000"
+  },
+  {
     "title": "Visual Studio Code updated to 1.151.1.",
     "link": "https://ninite.com/vscode/",
     "pubDate": "Sat, 19 Dec 2026 03:02:36 -0000"
@@ -253,10 +268,5 @@
     "title": "Grammarly updated to 1.2.324.2023.",
     "link": "https://ninite.com/grammarly/",
     "pubDate": "Mon, 14 Dec 2026 14:29:59 -0000"
-  },
-  {
-    "title": "ChatGPT updated to 26.1209.5187.",
-    "link": "https://ninite.com/chatgpt/",
-    "pubDate": "Sun, 13 Dec 2026 07:31:32 -0000"
   }
 ]
