@@ -1,5 +1,30 @@
 [
   {
+    "title": "Rainmeter 5.0.1",
+    "link": "https://www.computerbase.de/downloads/systemtools/rainmeter/",
+    "pubDate": "2026-12-20T10:14:00.000Z"
+  },
+  {
+    "title": "NetLimiter 5.5.1.0",
+    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/netlimiter/",
+    "pubDate": "2026-12-20T10:13:00.000Z"
+  },
+  {
+    "title": "Internet Download Manager 6.43 Build 21",
+    "link": "https://www.computerbase.de/downloads/office/dateitransfer/internet-download-manager/",
+    "pubDate": "2026-12-20T10:09:00.000Z"
+  },
+  {
+    "title": "Bandizip 8.03",
+    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
+    "pubDate": "2026-12-20T10:09:00.000Z"
+  },
+  {
+    "title": "Bandizip 8.04 Beta 1",
+    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
+    "pubDate": "2026-12-20T10:09:00.000Z"
+  },
+  {
     "title": "Universal USB Installer 2.0.5.1",
     "link": "https://www.computerbase.de/downloads/systemtools/festplatten/universal-usb-installer/",
     "pubDate": "2026-12-19T19:27:00.000Z"
@@ -98,11 +123,6 @@
     "title": "Visual Studio Code (VS Code) 1.151.1",
     "link": "https://www.computerbase.de/downloads/office/editoren/visual-studio-code/",
     "pubDate": "2026-12-19T10:08:00.000Z"
-  },
-  {
-    "title": "Bandizip 8.03 Beta 4",
-    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
-    "pubDate": "2026-12-19T10:07:00.000Z"
   },
   {
     "title": "SystemRescue 13.04",
@@ -228,25 +248,5 @@
     "title": "Java SE Development Kit 29.0 Build 2 Dev",
     "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/java-se-development-kit/",
     "pubDate": "2026-12-18T06:04:00.000Z"
-  },
-  {
-    "title": "calibre 9.21.0",
-    "link": "https://www.computerbase.de/downloads/office/calibre-ebook-management/",
-    "pubDate": "2026-12-18T06:02:00.000Z"
-  },
-  {
-    "title": "Glorious Core 2.1.25",
-    "link": "https://www.computerbase.de/downloads/treiber/eingabegeraete/glorious-core/",
-    "pubDate": "2026-12-17T20:23:00.000Z"
-  },
-  {
-    "title": "Google Chrome 159.0.8154.112/.113",
-    "link": "https://www.computerbase.de/downloads/browser/google-chrome/",
-    "pubDate": "2026-12-17T20:22:00.000Z"
-  },
-  {
-    "title": "XAMPP 8.6.0-2",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/xampp/",
-    "pubDate": "2026-12-17T20:04:00.000Z"
   }
 ]

@@ -1,5 +1,35 @@
 [
     {
+        "title": "EMDB - Eric's Movie DataBase 5.42",
+        "link": "https://www.gratissoftwaresite.nl/downloads/erics-movie-database-emdb-film-serie-imdb-info-video",
+        "pubDate": "20 december 2026"
+    },
+    {
+        "title": "FrostWire 7.2.1",
+        "link": "https://www.gratissoftwaresite.nl/downloads/frostwire-bestanden-muziek-film-mp3-downloaden",
+        "pubDate": "20 december 2026"
+    },
+    {
+        "title": "Subtitle Edit 5.5.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/subtitle-edit-ondertitels-video",
+        "pubDate": "20 december 2026"
+    },
+    {
+        "title": "MusicBee 3.7.9849",
+        "link": "https://www.gratissoftwaresite.nl/downloads/musicbee-muziekspeler-audio-jukebox",
+        "pubDate": "20 december 2026"
+    },
+    {
+        "title": "Mixxx 2.5.7",
+        "link": "https://www.gratissoftwaresite.nl/downloads/mixxx-geluidsbewerking-muziek-mixen-mp3-audio-dj",
+        "pubDate": "20 december 2026"
+    },
+    {
+        "title": "Zen Browser 1.27.1b",
+        "link": "https://www.gratissoftwaresite.nl/downloads/zen-browser-web-internet",
+        "pubDate": "20 december 2026"
+    },
+    {
         "title": "Trilium 0.108.1",
         "link": "https://www.gratissoftwaresite.nl/downloads/trilium-notes-notities-aantekeningen",
         "pubDate": "19 december 2026"
@@ -32,11 +62,6 @@
     {
         "title": "Vivaldi 8.3.4191.64",
         "link": "https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser",
-        "pubDate": "19 december 2026"
-    },
-    {
-        "title": "Zen Browser 1.27b",
-        "link": "https://www.gratissoftwaresite.nl/downloads/zen-browser-web-internet",
         "pubDate": "19 december 2026"
     },
     {
@@ -255,11 +280,6 @@
         "pubDate": "11 december 2026"
     },
     {
-        "title": "FrostWire 7.2.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/frostwire-bestanden-muziek-film-mp3-downloaden",
-        "pubDate": "11 december 2026"
-    },
-    {
         "title": "Adobe Reader 26.003.22210",
         "link": "https://www.gratissoftwaresite.nl/downloads/reader-pdf-bekijken",
         "pubDate": "11 december 2026"
@@ -473,25 +493,5 @@
         "title": "PDF24 Creator 11.36.1",
         "link": "https://www.gratissoftwaresite.nl/downloads/pdf24-creator-tools-pdf-werktuigen-bewerken",
         "pubDate": "27 november 2026"
-    },
-    {
-        "title": "Evernote 11.44.6",
-        "link": "https://www.gratissoftwaresite.nl/downloads/evernote-online-notitieboek",
-        "pubDate": "27 november 2026"
-    },
-    {
-        "title": "qBittorrent 5.3.1",
-        "link": "https://www.gratissoftwaresite.nl/downloads/qbittorrent-bestanden-delen-downloaden-p2p",
-        "pubDate": "27 november 2026"
-    },
-    {
-        "title": "Windscribe 2.25.8",
-        "link": "https://www.gratissoftwaresite.nl/downloads/windscribe-vpn-anoniem-beveiligd-ip-geo",
-        "pubDate": "26 november 2026"
-    },
-    {
-        "title": "Photoflare 1.7.6",
-        "link": "https://www.gratissoftwaresite.nl/downloads/photoflare-fotobewerking-beheer",
-        "pubDate": "26 november 2026"
     }
 ]
