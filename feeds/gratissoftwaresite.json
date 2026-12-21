@@ -1,5 +1,45 @@
 [
     {
+        "title": "draw.io 33.0.6",
+        "link": "https://www.gratissoftwaresite.nl/downloads/draw.io-diagrammen-flowcharts-mindmaps-organigrammen",
+        "pubDate": "21 december 2026"
+    },
+    {
+        "title": "GnuCash 5.18",
+        "link": "https://www.gratissoftwaresite.nl/downloads/gnucash-boekhouding-financieel-administratie",
+        "pubDate": "21 december 2026"
+    },
+    {
+        "title": "Franz 6.13.1",
+        "link": "https://www.gratissoftwaresite.nl/downloads/franz-chat-instant-messenger-whatsapp-facebook-skype-hangouts-telegram",
+        "pubDate": "21 december 2026"
+    },
+    {
+        "title": "IM-Magic Partition Resizer Free 9.0.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/im-magic-partition-resizer-partitiebeheer-os-migratie",
+        "pubDate": "21 december 2026"
+    },
+    {
+        "title": "KillerPDF 2.0.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/killerpdf-bewerken-pdf",
+        "pubDate": "21 december 2026"
+    },
+    {
+        "title": "Joplin 3.7.27",
+        "link": "https://www.gratissoftwaresite.nl/downloads/joplin-notitie-blok-aantekeningen-takenlijst-sync",
+        "pubDate": "21 december 2026"
+    },
+    {
+        "title": "WinScript 3.2.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/winscript-tweaks-werktuigen-optimalisatie",
+        "pubDate": "21 december 2026"
+    },
+    {
+        "title": "HandBrake 1.12.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/handbrake-dvd-en-video-conversie",
+        "pubDate": "21 december 2026"
+    },
+    {
         "title": "EMDB - Eric's Movie DataBase 5.42",
         "link": "https://www.gratissoftwaresite.nl/downloads/erics-movie-database-emdb-film-serie-imdb-info-video",
         "pubDate": "20 december 2026"
@@ -125,11 +165,6 @@
         "pubDate": "17 december 2026"
     },
     {
-        "title": "draw.io 32.8.8",
-        "link": "https://www.gratissoftwaresite.nl/downloads/draw.io-diagrammen-flowcharts-mindmaps-organigrammen",
-        "pubDate": "17 december 2026"
-    },
-    {
         "title": "Opera 142.0.6098.45",
         "link": "https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser",
         "pubDate": "17 december 2026"
@@ -190,11 +225,6 @@
         "pubDate": "16 december 2026"
     },
     {
-        "title": "WinScript 3.1.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/winscript-tweaks-werktuigen-optimalisatie",
-        "pubDate": "16 december 2026"
-    },
-    {
         "title": "Patch My PC Home Updater 5.4.6.2",
         "link": "https://www.gratissoftwaresite.nl/downloads/patch-my-pc-update-controle-checker",
         "pubDate": "16 december 2026"
@@ -202,11 +232,6 @@
     {
         "title": "Firefox 162.0.1",
         "link": "https://www.gratissoftwaresite.nl/downloads/firefox-internet-web-browser",
-        "pubDate": "15 december 2026"
-    },
-    {
-        "title": "IM-Magic Partition Resizer Free 8.7.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/im-magic-partition-resizer-partitiebeheer-os-migratie",
         "pubDate": "15 december 2026"
     },
     {
@@ -282,11 +307,6 @@
     {
         "title": "Adobe Reader 26.003.22210",
         "link": "https://www.gratissoftwaresite.nl/downloads/reader-pdf-bekijken",
-        "pubDate": "11 december 2026"
-    },
-    {
-        "title": "KillerPDF 1.9.11",
-        "link": "https://www.gratissoftwaresite.nl/downloads/killerpdf-bewerken-pdf",
         "pubDate": "11 december 2026"
     },
     {
@@ -473,25 +493,5 @@
         "title": "digiKam 9.2.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/digikam-fotobeheer-fotobewerking-raw-importeren",
         "pubDate": "30 november 2026"
-    },
-    {
-        "title": "Pop!_OS 26.04 LTS",
-        "link": "https://www.gratissoftwaresite.nl/downloads/pop-os-linux-besturingssysteem",
-        "pubDate": "29 november 2026"
-    },
-    {
-        "title": "PrivaZer 5.0.1",
-        "link": "https://www.gratissoftwaresite.nl/downloads/privazer-pc-opruimen-cleaner",
-        "pubDate": "28 november 2026"
-    },
-    {
-        "title": "Proton VPN 5.1.10",
-        "link": "https://www.gratissoftwaresite.nl/downloads/proton-vpn-beveiligde-anonieme-verbinding-privacy-geen-ip",
-        "pubDate": "27 november 2026"
-    },
-    {
-        "title": "PDF24 Creator 11.36.1",
-        "link": "https://www.gratissoftwaresite.nl/downloads/pdf24-creator-tools-pdf-werktuigen-bewerken",
-        "pubDate": "27 november 2026"
     }
 ]
