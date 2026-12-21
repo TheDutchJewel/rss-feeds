@@ -5,6 +5,30 @@
     <link>https://www.gratissoftwaresite.nl/downloads/nieuwe-updates</link>
     <description>Nieuwste software-updates van GratisSoftwareSite</description>
     <item>
+      <title>Firefox 162.0.2</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/firefox-internet-web-browser</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/firefox-internet-web-browser</guid>
+      <pubDate>21 december 2026</pubDate>
+    </item>
+    <item>
+      <title>Darktable 5.8.0</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/darktable-fotobewerking-raw-workflow</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/darktable-fotobewerking-raw-workflow</guid>
+      <pubDate>21 december 2026</pubDate>
+    </item>
+    <item>
+      <title>MX Linux MX-25.4</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/mx-linux-besturingssysteem</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/mx-linux-besturingssysteem</guid>
+      <pubDate>21 december 2026</pubDate>
+    </item>
+    <item>
+      <title>Glary Utilities 6.52.0.56</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/glary-utilities-pc-opruimen-cleaner</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/glary-utilities-pc-opruimen-cleaner</guid>
+      <pubDate>21 december 2026</pubDate>
+    </item>
+    <item>
       <title>draw.io 33.0.6</title>
       <link>https://www.gratissoftwaresite.nl/downloads/draw.io-diagrammen-flowcharts-mindmaps-organigrammen</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/draw.io-diagrammen-flowcharts-mindmaps-organigrammen</guid>
@@ -279,12 +303,6 @@
       <link>https://www.gratissoftwaresite.nl/downloads/patch-my-pc-update-controle-checker</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/patch-my-pc-update-controle-checker</guid>
       <pubDate>16 december 2026</pubDate>
-    </item>
-    <item>
-      <title>Firefox 162.0.1</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/firefox-internet-web-browser</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/firefox-internet-web-browser</guid>
-      <pubDate>15 december 2026</pubDate>
     </item>
     <item>
       <title>DaVinci Resolve 21.2.2</title>
@@ -569,12 +587,6 @@
       <pubDate>2 december 2026</pubDate>
     </item>
     <item>
-      <title>Glary Utilities 6.51.0.55</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/glary-utilities-pc-opruimen-cleaner</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/glary-utilities-pc-opruimen-cleaner</guid>
-      <pubDate>1 december 2026</pubDate>
-    </item>
-    <item>
       <title>Wintoys 3.0.258.0</title>
       <link>https://www.gratissoftwaresite.nl/downloads/wintoys-tweaks-optimalisatie-werktuigen-tools</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/wintoys-tweaks-optimalisatie-werktuigen-tools</guid>
@@ -584,18 +596,6 @@
       <title>FotoSketcher 4.80</title>
       <link>https://www.gratissoftwaresite.nl/downloads/fotosketcher-fotobewerking-effecten-filters</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/fotosketcher-fotobewerking-effecten-filters</guid>
-      <pubDate>30 november 2026</pubDate>
-    </item>
-    <item>
-      <title>Workrave 1.11.6</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/workrave-anti-rsi-tools</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/workrave-anti-rsi-tools</guid>
-      <pubDate>30 november 2026</pubDate>
-    </item>
-    <item>
-      <title>digiKam 9.2.0</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/digikam-fotobeheer-fotobewerking-raw-importeren</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/digikam-fotobeheer-fotobewerking-raw-importeren</guid>
       <pubDate>30 november 2026</pubDate>
     </item>
   </channel>

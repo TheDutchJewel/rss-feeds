@@ -1,5 +1,90 @@
 [
   {
+    "title": "croc 11.7.5",
+    "link": "https://www.computerbase.de/downloads/office/dateitransfer/croc/",
+    "pubDate": "2026-12-21T19:21:00.000Z"
+  },
+  {
+    "title": "Auslogics Disk Defrag Free 13.0.1.1",
+    "link": "https://www.computerbase.de/downloads/systemtools/festplatten/auslogics-disk-defrag/",
+    "pubDate": "2026-12-21T18:34:00.000Z"
+  },
+  {
+    "title": "Microsoft Edge 159.0.4402.78",
+    "link": "https://www.computerbase.de/downloads/browser/microsoft-edge/",
+    "pubDate": "2026-12-21T18:28:00.000Z"
+  },
+  {
+    "title": "mp3Tag 3.37.2",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/mp3tag/",
+    "pubDate": "2026-12-21T16:33:00.000Z"
+  },
+  {
+    "title": "K-Lite Codec Pack 20.3.0",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/k-lite-codec-pack/",
+    "pubDate": "2026-12-21T16:14:00.000Z"
+  },
+  {
+    "title": "Mozilla Firefox 163.0 Beta 7",
+    "link": "https://www.computerbase.de/downloads/browser/mozilla-firefox/",
+    "pubDate": "2026-12-21T16:00:00.000Z"
+  },
+  {
+    "title": "Mozilla Firefox 162.0.2",
+    "link": "https://www.computerbase.de/downloads/browser/mozilla-firefox/",
+    "pubDate": "2026-12-21T14:57:00.000Z"
+  },
+  {
+    "title": "Personal Backup 6.4.16.0",
+    "link": "https://www.computerbase.de/downloads/sicherheit/backup/personal-backup/",
+    "pubDate": "2026-12-21T14:00:00.000Z"
+  },
+  {
+    "title": "Trellix Stinger 26.12.52.1",
+    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/mcafee-labs-stinger/",
+    "pubDate": "2026-12-21T13:10:00.000Z"
+  },
+  {
+    "title": "Threema für Desktop 2.0 Beta 69",
+    "link": "https://www.computerbase.de/downloads/kommunikation/threema-desktop/",
+    "pubDate": "2026-12-21T11:26:00.000Z"
+  },
+  {
+    "title": "FotoSketcher Studio 4.90 RC",
+    "link": "https://www.computerbase.de/downloads/foto-und-grafik/fotosketcher/",
+    "pubDate": "2026-12-21T11:25:00.000Z"
+  },
+  {
+    "title": "AIMP 5.40 Build 2732",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/aimp/",
+    "pubDate": "2026-12-21T11:23:00.000Z"
+  },
+  {
+    "title": "Glary Utilities 6.52.0.56",
+    "link": "https://www.computerbase.de/downloads/systemtools/glary-utilities/",
+    "pubDate": "2026-12-21T11:22:00.000Z"
+  },
+  {
+    "title": "Bandizip 8.04 Beta 3",
+    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
+    "pubDate": "2026-12-21T11:21:00.000Z"
+  },
+  {
+    "title": "TreeSize 9.9.2",
+    "link": "https://www.computerbase.de/downloads/office/dateimanager/treesize/",
+    "pubDate": "2026-12-21T11:21:00.000Z"
+  },
+  {
+    "title": "Linux Kernel 7.4 (Linux)",
+    "link": "https://www.computerbase.de/downloads/betriebssysteme/linux-kernel/",
+    "pubDate": "2026-12-21T11:20:00.000Z"
+  },
+  {
+    "title": "SeaMonkey 2.53.25",
+    "link": "https://www.computerbase.de/downloads/browser/seamonkey/",
+    "pubDate": "2026-12-21T11:19:00.000Z"
+  },
+  {
     "title": "Viddly 7.4.0",
     "link": "https://www.computerbase.de/downloads/office/dateitransfer/viddly/",
     "pubDate": "2026-12-20T22:09:00.000Z"
@@ -61,11 +146,6 @@
   },
   {
     "title": "Bandizip 8.03",
-    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
-    "pubDate": "2026-12-20T10:09:00.000Z"
-  },
-  {
-    "title": "Bandizip 8.04 Beta 1",
     "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
     "pubDate": "2026-12-20T10:09:00.000Z"
   },
@@ -168,85 +248,5 @@
     "title": "SystemRescue 13.04",
     "link": "https://www.computerbase.de/downloads/betriebssysteme/systemrescue/",
     "pubDate": "2026-12-19T10:05:00.000Z"
-  },
-  {
-    "title": "Joplin 3.8.6 Beta",
-    "link": "https://www.computerbase.de/downloads/office/joplin/",
-    "pubDate": "2026-12-18T22:02:00.000Z"
-  },
-  {
-    "title": "PicPick 7.8.0",
-    "link": "https://www.computerbase.de/downloads/foto-und-grafik/picpick/",
-    "pubDate": "2026-12-18T22:01:00.000Z"
-  },
-  {
-    "title": "FileZilla Server 1.13.2",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/filezilla-server/",
-    "pubDate": "2026-12-18T20:36:00.000Z"
-  },
-  {
-    "title": "Dropbox 284.3.5266 Beta",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/dropbox/",
-    "pubDate": "2026-12-18T20:18:00.000Z"
-  },
-  {
-    "title": "LibreOffice 26.8.4 RC1",
-    "link": "https://www.computerbase.de/downloads/office/libreoffice/",
-    "pubDate": "2026-12-18T20:17:00.000Z"
-  },
-  {
-    "title": "Vivaldi 8.3 Build 4191.64",
-    "link": "https://www.computerbase.de/downloads/browser/vivaldi/",
-    "pubDate": "2026-12-18T19:50:00.000Z"
-  },
-  {
-    "title": "Microsoft Edge 159.0.4402.72",
-    "link": "https://www.computerbase.de/downloads/browser/microsoft-edge/",
-    "pubDate": "2026-12-18T19:29:00.000Z"
-  },
-  {
-    "title": "BetterTouchTool 6.1239 (macOS)",
-    "link": "https://www.computerbase.de/downloads/systemtools/bettertouchtool/",
-    "pubDate": "2026-12-18T19:22:00.000Z"
-  },
-  {
-    "title": "Logi Options+ 3.10.1050079",
-    "link": "https://www.computerbase.de/downloads/treiber/eingabegeraete/logi-options/",
-    "pubDate": "2026-12-18T19:19:00.000Z"
-  },
-  {
-    "title": "Intel Netzwerkadapter-Treiber 31.4",
-    "link": "https://www.computerbase.de/downloads/treiber/netzwerk/intel-netzwerkadapter-treiber/",
-    "pubDate": "2026-12-18T19:18:00.000Z"
-  },
-  {
-    "title": "NanaZip 7.0.1935.0",
-    "link": "https://www.computerbase.de/downloads/office/packprogramme/nanazip/",
-    "pubDate": "2026-12-18T19:17:00.000Z"
-  },
-  {
-    "title": "Display Driver Uninstaller (DDU) 18.1.6.4",
-    "link": "https://www.computerbase.de/downloads/treiber/grafikkarten/display-driver-uninstaller-ddu/",
-    "pubDate": "2026-12-18T19:15:00.000Z"
-  },
-  {
-    "title": "ImageGlass 10.1.0.1221",
-    "link": "https://www.computerbase.de/downloads/foto-und-grafik/imageglass/",
-    "pubDate": "2026-12-18T16:15:00.000Z"
-  },
-  {
-    "title": "Dropbox 283.4.6250",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/dropbox/",
-    "pubDate": "2026-12-18T16:06:00.000Z"
-  },
-  {
-    "title": "Audacity 4.1.0 Beta 1",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/audacity/",
-    "pubDate": "2026-12-18T15:51:00.000Z"
-  },
-  {
-    "title": "AIMP 6.00 Build 3103 RC 2",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/aimp/",
-    "pubDate": "2026-12-18T15:49:00.000Z"
   }
 ]

@@ -1,5 +1,25 @@
 [
     {
+        "title": "Firefox 162.0.2",
+        "link": "https://www.gratissoftwaresite.nl/downloads/firefox-internet-web-browser",
+        "pubDate": "21 december 2026"
+    },
+    {
+        "title": "Darktable 5.8.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/darktable-fotobewerking-raw-workflow",
+        "pubDate": "21 december 2026"
+    },
+    {
+        "title": "MX Linux MX-25.4",
+        "link": "https://www.gratissoftwaresite.nl/downloads/mx-linux-besturingssysteem",
+        "pubDate": "21 december 2026"
+    },
+    {
+        "title": "Glary Utilities 6.52.0.56",
+        "link": "https://www.gratissoftwaresite.nl/downloads/glary-utilities-pc-opruimen-cleaner",
+        "pubDate": "21 december 2026"
+    },
+    {
         "title": "draw.io 33.0.6",
         "link": "https://www.gratissoftwaresite.nl/downloads/draw.io-diagrammen-flowcharts-mindmaps-organigrammen",
         "pubDate": "21 december 2026"
@@ -228,11 +248,6 @@
         "title": "Patch My PC Home Updater 5.4.6.2",
         "link": "https://www.gratissoftwaresite.nl/downloads/patch-my-pc-update-controle-checker",
         "pubDate": "16 december 2026"
-    },
-    {
-        "title": "Firefox 162.0.1",
-        "link": "https://www.gratissoftwaresite.nl/downloads/firefox-internet-web-browser",
-        "pubDate": "15 december 2026"
     },
     {
         "title": "DaVinci Resolve 21.2.2",
@@ -470,11 +485,6 @@
         "pubDate": "2 december 2026"
     },
     {
-        "title": "Glary Utilities 6.51.0.55",
-        "link": "https://www.gratissoftwaresite.nl/downloads/glary-utilities-pc-opruimen-cleaner",
-        "pubDate": "1 december 2026"
-    },
-    {
         "title": "Wintoys 3.0.258.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/wintoys-tweaks-optimalisatie-werktuigen-tools",
         "pubDate": "1 december 2026"
@@ -482,16 +492,6 @@
     {
         "title": "FotoSketcher 4.80",
         "link": "https://www.gratissoftwaresite.nl/downloads/fotosketcher-fotobewerking-effecten-filters",
-        "pubDate": "30 november 2026"
-    },
-    {
-        "title": "Workrave 1.11.6",
-        "link": "https://www.gratissoftwaresite.nl/downloads/workrave-anti-rsi-tools",
-        "pubDate": "30 november 2026"
-    },
-    {
-        "title": "digiKam 9.2.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/digikam-fotobeheer-fotobewerking-raw-importeren",
         "pubDate": "30 november 2026"
     }
 ]
