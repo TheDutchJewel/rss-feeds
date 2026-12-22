@@ -1,5 +1,25 @@
 [
     {
+        "title": "Mp3tag 3.37.2",
+        "link": "https://www.gratissoftwaresite.nl/downloads/Mp3tag-mp3-tool-audio",
+        "pubDate": "22 december 2026"
+    },
+    {
+        "title": "KillerPDF 2.0.1",
+        "link": "https://www.gratissoftwaresite.nl/downloads/killerpdf-bewerken-pdf",
+        "pubDate": "22 december 2026"
+    },
+    {
+        "title": "Giada 1.6.1",
+        "link": "https://www.gratissoftwaresite.nl/downloads/giada-geluidsbewerking-dj-mixen-audio-loops-samples",
+        "pubDate": "22 december 2026"
+    },
+    {
+        "title": "Malwarebytes 5.8.3",
+        "link": "https://www.gratissoftwaresite.nl/downloads/malwarebytes-anti-malware-anti-spyware-virussen",
+        "pubDate": "22 december 2026"
+    },
+    {
         "title": "Firefox 162.0.2",
         "link": "https://www.gratissoftwaresite.nl/downloads/firefox-internet-web-browser",
         "pubDate": "21 december 2026"
@@ -37,11 +57,6 @@
     {
         "title": "IM-Magic Partition Resizer Free 9.0.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/im-magic-partition-resizer-partitiebeheer-os-migratie",
-        "pubDate": "21 december 2026"
-    },
-    {
-        "title": "KillerPDF 2.0.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/killerpdf-bewerken-pdf",
         "pubDate": "21 december 2026"
     },
     {
@@ -270,11 +285,6 @@
         "pubDate": "15 december 2026"
     },
     {
-        "title": "Mp3tag 3.37.1",
-        "link": "https://www.gratissoftwaresite.nl/downloads/Mp3tag-mp3-tool-audio",
-        "pubDate": "15 december 2026"
-    },
-    {
         "title": "O&O ShutUp10 3.8.1146",
         "link": "https://www.gratissoftwaresite.nl/downloads/oo-shutup10-privacy-extra-beveiliging-phone-home",
         "pubDate": "14 december 2026"
@@ -460,11 +470,6 @@
         "pubDate": "4 december 2026"
     },
     {
-        "title": "Malwarebytes 5.8.2",
-        "link": "https://www.gratissoftwaresite.nl/downloads/malwarebytes-anti-malware-anti-spyware-virussen",
-        "pubDate": "3 december 2026"
-    },
-    {
         "title": "Simplenote 2.27.2",
         "link": "https://www.gratissoftwaresite.nl/downloads/simplenote-notities-aantekeningen-sync",
         "pubDate": "2 december 2026"
@@ -488,10 +493,5 @@
         "title": "Wintoys 3.0.258.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/wintoys-tweaks-optimalisatie-werktuigen-tools",
         "pubDate": "1 december 2026"
-    },
-    {
-        "title": "FotoSketcher 4.80",
-        "link": "https://www.gratissoftwaresite.nl/downloads/fotosketcher-fotobewerking-effecten-filters",
-        "pubDate": "30 november 2026"
     }
 ]
