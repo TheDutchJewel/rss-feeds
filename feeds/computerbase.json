@@ -1,5 +1,50 @@
 [
   {
+    "title": "Zoom 7.3.0",
+    "link": "https://www.computerbase.de/downloads/kommunikation/zoom/",
+    "pubDate": "2026-12-22T19:46:00.000Z"
+  },
+  {
+    "title": "Intel Arc & Xe Grafiktreiber 31.0.101.2146 WHQL",
+    "link": "https://www.computerbase.de/downloads/treiber/grafikkarten/intel-grafiktreiber/",
+    "pubDate": "2026-12-22T19:45:00.000Z"
+  },
+  {
+    "title": "Windows Terminal 1.26.3552.0 Preview",
+    "link": "https://www.computerbase.de/downloads/systemtools/windows-terminal/",
+    "pubDate": "2026-12-22T19:44:00.000Z"
+  },
+  {
+    "title": "Windows Terminal 1.25.3551.0",
+    "link": "https://www.computerbase.de/downloads/systemtools/windows-terminal/",
+    "pubDate": "2026-12-22T19:43:00.000Z"
+  },
+  {
+    "title": "AdwCleaner 8.8.2",
+    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/adwcleaner/",
+    "pubDate": "2026-12-22T19:42:00.000Z"
+  },
+  {
+    "title": "Rocket.Chat Server 9.1.2 (Linux)",
+    "link": "https://www.computerbase.de/downloads/kommunikation/rocket.chat/",
+    "pubDate": "2026-12-22T19:42:00.000Z"
+  },
+  {
+    "title": "Nextcloud Client 35.0.7",
+    "link": "https://www.computerbase.de/downloads/office/dateimanager/nextcloud/",
+    "pubDate": "2026-12-22T19:41:00.000Z"
+  },
+  {
+    "title": "ZenTimings 144.797",
+    "link": "https://www.computerbase.de/downloads/systemtools/zentimings/",
+    "pubDate": "2026-12-22T19:40:00.000Z"
+  },
+  {
+    "title": "foobar2000 v2.26.5",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/foobar2000/",
+    "pubDate": "2026-12-22T19:39:00.000Z"
+  },
+  {
     "title": "cFosSpeed 13.20 Build 1000",
     "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/cfosspeed/",
     "pubDate": "2026-12-22T15:22:00.000Z"
@@ -203,50 +248,5 @@
     "title": "SeaMonkey 2.53.25",
     "link": "https://www.computerbase.de/downloads/browser/seamonkey/",
     "pubDate": "2026-12-21T11:19:00.000Z"
-  },
-  {
-    "title": "Viddly 7.4.0",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/viddly/",
-    "pubDate": "2026-12-20T22:09:00.000Z"
-  },
-  {
-    "title": "Joplin 3.7.27",
-    "link": "https://www.computerbase.de/downloads/office/joplin/",
-    "pubDate": "2026-12-20T22:08:00.000Z"
-  },
-  {
-    "title": "OpenWrt 25.12.7",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/openwrt/",
-    "pubDate": "2026-12-20T20:41:00.000Z"
-  },
-  {
-    "title": "HandBrake 1.12.0",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/handbrake/",
-    "pubDate": "2026-12-20T19:22:00.000Z"
-  },
-  {
-    "title": "mIRC 7.86.1518 Beta",
-    "link": "https://www.computerbase.de/downloads/kommunikation/mirc/",
-    "pubDate": "2026-12-20T18:19:00.000Z"
-  },
-  {
-    "title": "Iriun Webcam 2.9.11",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/iriun-webcam/",
-    "pubDate": "2026-12-20T18:16:00.000Z"
-  },
-  {
-    "title": "Iriun Webcam 2.9.4 (Linux)",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/iriun-webcam/",
-    "pubDate": "2026-12-20T18:15:00.000Z"
-  },
-  {
-    "title": "Linux Kernel 6.18.70 (Linux)",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/linux-kernel/",
-    "pubDate": "2026-12-20T18:15:00.000Z"
-  },
-  {
-    "title": "Iriun Webcam 2.9.4 Beta (Linux)",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/iriun-webcam/",
-    "pubDate": "2026-12-20T18:14:00.000Z"
   }
 ]
