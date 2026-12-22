@@ -1,5 +1,15 @@
 [
   {
+    "title": "QOwnNotes Portable 26.12.10 (markdown note taker) Released",
+    "link": "https://portableapps.com/news/2026-12-21--qownnotes-portable-26.12.10-released",
+    "pubDate": "Mon, 21 Dec 2026 22:38:38 +0000"
+  },
+  {
+    "title": "gVim Portable 9.2.1563 (advanced text editor) Released",
+    "link": "https://portableapps.com/news/2026-12-21--gvim-portable-9.2.1563-released",
+    "pubDate": "Mon, 21 Dec 2026 22:37:22 +0000"
+  },
+  {
     "title": "Trellix Stinger Portable 26.12.51.1 (common virus remover) Released",
     "link": "https://portableapps.com/news/2026-12-20--trellix-stinger-portable-26.12.51.1-released",
     "pubDate": "Sun, 20 Dec 2026 21:30:41 +0000"
@@ -63,15 +73,5 @@
     "title": "Mozilla Firefox, Portable Edition Stable 162.0.1 (web browser) Released",
     "link": "https://portableapps.com/news/2026-12-15--firefox-portable-162.0.1-released",
     "pubDate": "Wed, 16 Dec 2026 01:35:47 +0000"
-  },
-  {
-    "title": "Mozilla Firefox, Portable Edition Legacy 115.47.0 (web browser) Released",
-    "link": "https://portableapps.com/news/2026-12-15--firefox-portable-legacy-115.47.0-released",
-    "pubDate": "Wed, 16 Dec 2026 01:28:43 +0000"
-  },
-  {
-    "title": "Mozilla Firefox, Portable Edition Nightly 164 (web browser) Released",
-    "link": "https://portableapps.com/news/2026-12-14--firefox-portable-nightly-164-released",
-    "pubDate": "Tue, 15 Dec 2026 02:12:10 +0000"
   }
 ]

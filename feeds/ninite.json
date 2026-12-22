@@ -1,5 +1,20 @@
 [
   {
+    "title": "Edge WebView2 updated to 159.0.4402.78.",
+    "link": "https://ninite.com/edgewebview2/",
+    "pubDate": "Mon, 21 Dec 2026 21:44:43 -0000"
+  },
+  {
+    "title": "Unity Hub updated to 4.0.4.",
+    "link": "https://ninite.com/unityhub/",
+    "pubDate": "Mon, 21 Dec 2026 21:44:18 -0000"
+  },
+  {
+    "title": "Claude updated to 19.39161.7.",
+    "link": "https://ninite.com/claude/",
+    "pubDate": "Mon, 21 Dec 2026 19:59:10 -0000"
+  },
+  {
     "title": "Edge updated to 159.0.4402.78.",
     "link": "https://ninite.com/edge/",
     "pubDate": "Mon, 21 Dec 2026 19:24:29 -0000"
@@ -238,20 +253,5 @@
     "title": "Oracle VirtualBox updated to 7.2.24.",
     "link": "https://ninite.com/virtualbox/",
     "pubDate": "Wed, 16 Dec 2026 04:39:47 -0000"
-  },
-  {
-    "title": "Cursor updated to 3.35.4.",
-    "link": "https://ninite.com/cursor/",
-    "pubDate": "Wed, 16 Dec 2026 04:39:18 -0000"
-  },
-  {
-    "title": "Claude updated to 19.28495.1.",
-    "link": "https://ninite.com/claude/",
-    "pubDate": "Tue, 15 Dec 2026 22:49:52 -0000"
-  },
-  {
-    "title": "Chrome updated to 159.0.8154.108.",
-    "link": "https://ninite.com/chrome/",
-    "pubDate": "Tue, 15 Dec 2026 22:20:56 -0000"
   }
 ]
