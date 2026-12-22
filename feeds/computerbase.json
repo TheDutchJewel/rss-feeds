@@ -1,5 +1,115 @@
 [
   {
+    "title": "cFosSpeed 13.20 Build 1000",
+    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/cfosspeed/",
+    "pubDate": "2026-12-22T15:22:00.000Z"
+  },
+  {
+    "title": "Enpass 6.14.0",
+    "link": "https://www.computerbase.de/downloads/sicherheit/passwortmanager/enpass/",
+    "pubDate": "2026-12-22T15:19:00.000Z"
+  },
+  {
+    "title": "TeamViewer 15.85.6",
+    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/teamviewer/",
+    "pubDate": "2026-12-22T15:17:00.000Z"
+  },
+  {
+    "title": "BetterTouchTool 6.1253 (macOS)",
+    "link": "https://www.computerbase.de/downloads/systemtools/bettertouchtool/",
+    "pubDate": "2026-12-22T15:17:00.000Z"
+  },
+  {
+    "title": "Opera GX 142.0.6098.68 Early Access",
+    "link": "https://www.computerbase.de/downloads/browser/opera-gx/",
+    "pubDate": "2026-12-22T15:16:00.000Z"
+  },
+  {
+    "title": "TeamViewer QuickSupport 15.85.6",
+    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/teamviewer/",
+    "pubDate": "2026-12-22T15:16:00.000Z"
+  },
+  {
+    "title": "TeamViewer Host 15.85.6",
+    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/teamviewer/",
+    "pubDate": "2026-12-22T15:15:00.000Z"
+  },
+  {
+    "title": "LibreOffice 27.2.0 RC1",
+    "link": "https://www.computerbase.de/downloads/office/libreoffice/",
+    "pubDate": "2026-12-22T15:13:00.000Z"
+  },
+  {
+    "title": "LibreOffice 26.8.4",
+    "link": "https://www.computerbase.de/downloads/office/libreoffice/",
+    "pubDate": "2026-12-22T15:11:00.000Z"
+  },
+  {
+    "title": "Evernote 11.48.3",
+    "link": "https://www.computerbase.de/downloads/office/evernote/",
+    "pubDate": "2026-12-22T15:09:00.000Z"
+  },
+  {
+    "title": "scrcpy 5.2",
+    "link": "https://www.computerbase.de/downloads/office/scrcpy/",
+    "pubDate": "2026-12-22T15:09:00.000Z"
+  },
+  {
+    "title": "Telegram Desktop 7.5.4",
+    "link": "https://www.computerbase.de/downloads/kommunikation/telegram-desktop/",
+    "pubDate": "2026-12-22T10:47:00.000Z"
+  },
+  {
+    "title": "Groovy 6.0.2",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/groovy/",
+    "pubDate": "2026-12-22T09:52:00.000Z"
+  },
+  {
+    "title": "Clonezilla 3.3.5-12 Stable (Debian)",
+    "link": "https://www.computerbase.de/downloads/sicherheit/backup/clonezilla/",
+    "pubDate": "2026-12-22T09:51:00.000Z"
+  },
+  {
+    "title": "Clonezilla 20261219-stonking Alternative (Ubuntu)",
+    "link": "https://www.computerbase.de/downloads/sicherheit/backup/clonezilla/",
+    "pubDate": "2026-12-22T09:50:00.000Z"
+  },
+  {
+    "title": "Opera 142.0.6098.63",
+    "link": "https://www.computerbase.de/downloads/browser/opera/",
+    "pubDate": "2026-12-22T09:21:00.000Z"
+  },
+  {
+    "title": "MSI Center 2.0.78.0",
+    "link": "https://www.computerbase.de/downloads/systemtools/msi-center/",
+    "pubDate": "2026-12-22T09:19:00.000Z"
+  },
+  {
+    "title": "HWiNFO 8.70",
+    "link": "https://www.computerbase.de/downloads/systemtools/hwinfo/",
+    "pubDate": "2026-12-22T09:19:00.000Z"
+  },
+  {
+    "title": "Groovy 5.1.5",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/groovy/",
+    "pubDate": "2026-12-22T09:18:00.000Z"
+  },
+  {
+    "title": "Groovy 4.0.34",
+    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/groovy/",
+    "pubDate": "2026-12-22T09:17:00.000Z"
+  },
+  {
+    "title": "PowerToys 0.103.3551.0",
+    "link": "https://www.computerbase.de/downloads/systemtools/powertoys/",
+    "pubDate": "2026-12-22T09:16:00.000Z"
+  },
+  {
+    "title": "Wise Disk Cleaner 12.0.2",
+    "link": "https://www.computerbase.de/downloads/systemtools/festplatten/wise-disk-cleaner/",
+    "pubDate": "2026-12-22T09:15:00.000Z"
+  },
+  {
     "title": "Screenpresso 2.4.10 (Win 11)",
     "link": "https://www.computerbase.de/downloads/foto-und-grafik/screenpresso/",
     "pubDate": "2026-12-21T21:52:00.000Z"
@@ -138,115 +248,5 @@
     "title": "Iriun Webcam 2.9.4 Beta (Linux)",
     "link": "https://www.computerbase.de/downloads/audio-und-video/iriun-webcam/",
     "pubDate": "2026-12-20T18:14:00.000Z"
-  },
-  {
-    "title": "Rainmeter 5.0.1",
-    "link": "https://www.computerbase.de/downloads/systemtools/rainmeter/",
-    "pubDate": "2026-12-20T10:14:00.000Z"
-  },
-  {
-    "title": "NetLimiter 5.5.1.0",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/netlimiter/",
-    "pubDate": "2026-12-20T10:13:00.000Z"
-  },
-  {
-    "title": "Internet Download Manager 6.43 Build 21",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/internet-download-manager/",
-    "pubDate": "2026-12-20T10:09:00.000Z"
-  },
-  {
-    "title": "Bandizip 8.03",
-    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
-    "pubDate": "2026-12-20T10:09:00.000Z"
-  },
-  {
-    "title": "Universal USB Installer 2.0.5.1",
-    "link": "https://www.computerbase.de/downloads/systemtools/festplatten/universal-usb-installer/",
-    "pubDate": "2026-12-19T19:27:00.000Z"
-  },
-  {
-    "title": "YUMI exFAT 1.0.5.1",
-    "link": "https://www.computerbase.de/downloads/systemtools/festplatten/yumi/",
-    "pubDate": "2026-12-19T19:27:00.000Z"
-  },
-  {
-    "title": "SmartFTP 10.0 Build 3341",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/smartftp/",
-    "pubDate": "2026-12-19T17:50:00.000Z"
-  },
-  {
-    "title": "FrostWire 7.2.1",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/frostwire/",
-    "pubDate": "2026-12-19T14:16:00.000Z"
-  },
-  {
-    "title": "Linux Kernel 7.3.10 (Linux)",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/linux-kernel/",
-    "pubDate": "2026-12-19T14:16:00.000Z"
-  },
-  {
-    "title": "EMDB (Eric's Movie Database) 5.42",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/emdb-erics-movie-database/",
-    "pubDate": "2026-12-19T14:14:00.000Z"
-  },
-  {
-    "title": "Rocket.Chat Server 9.1.1 (Linux)",
-    "link": "https://www.computerbase.de/downloads/kommunikation/rocket.chat/",
-    "pubDate": "2026-12-19T14:14:00.000Z"
-  },
-  {
-    "title": "MusicBee 3.7.9849",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/musicbee/",
-    "pubDate": "2026-12-19T14:13:00.000Z"
-  },
-  {
-    "title": "Wine 12.0 RC3 (Linux)",
-    "link": "https://www.computerbase.de/downloads/systemtools/wine/",
-    "pubDate": "2026-12-19T10:37:00.000Z"
-  },
-  {
-    "title": "Windows Terminal 1.26.3522.0 Preview",
-    "link": "https://www.computerbase.de/downloads/systemtools/windows-terminal/",
-    "pubDate": "2026-12-19T10:24:00.000Z"
-  },
-  {
-    "title": "Windows Terminal 1.25.3521.0",
-    "link": "https://www.computerbase.de/downloads/systemtools/windows-terminal/",
-    "pubDate": "2026-12-19T10:23:00.000Z"
-  },
-  {
-    "title": "Epic Games Launcher 0.139.0 Preview",
-    "link": "https://www.computerbase.de/downloads/games/epic-games-launcher/",
-    "pubDate": "2026-12-19T10:15:00.000Z"
-  },
-  {
-    "title": "Far Manager 3.0 Build 6767",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/far-manager/",
-    "pubDate": "2026-12-19T10:14:00.000Z"
-  },
-  {
-    "title": "Discord 1.0.9275",
-    "link": "https://www.computerbase.de/downloads/kommunikation/discord/",
-    "pubDate": "2026-12-19T10:12:00.000Z"
-  },
-  {
-    "title": "Discord 0.0.429 (macOS)",
-    "link": "https://www.computerbase.de/downloads/kommunikation/discord/",
-    "pubDate": "2026-12-19T10:11:00.000Z"
-  },
-  {
-    "title": "Discord 1.0.176 (Linux)",
-    "link": "https://www.computerbase.de/downloads/kommunikation/discord/",
-    "pubDate": "2026-12-19T10:10:00.000Z"
-  },
-  {
-    "title": "Signal 8.39.3",
-    "link": "https://www.computerbase.de/downloads/kommunikation/signal/",
-    "pubDate": "2026-12-19T10:10:00.000Z"
-  },
-  {
-    "title": "AutoHotkey 2.0.35",
-    "link": "https://www.computerbase.de/downloads/systemtools/autohotkey/",
-    "pubDate": "2026-12-19T10:09:00.000Z"
   }
 ]
