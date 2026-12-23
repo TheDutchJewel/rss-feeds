@@ -1,5 +1,15 @@
 [
   {
+    "title": "[UPDATE] foobar2000 v2.26.5",
+    "link": "https://www.portablefreeware.com/?id=184&ts=1798041975",
+    "pubDate": "Wed, 23 Dec 2026 16:06:15 +0000"
+  },
+  {
+    "title": "[UPDATE] RSS Guard v5.3.1",
+    "link": "https://www.portablefreeware.com/?id=2639&ts=1798041644",
+    "pubDate": "Wed, 23 Dec 2026 16:00:44 +0000"
+  },
+  {
     "title": "[UPDATE] Q-Dir v12.91",
     "link": "https://www.portablefreeware.com/?id=1431&ts=1798002859",
     "pubDate": "Wed, 23 Dec 2026 05:14:19 +0000"
@@ -320,11 +330,6 @@
     "pubDate": "Mon, 07 Dec 2026 16:11:18 +0000"
   },
   {
-    "title": "[UPDATE] RSS Guard v5.3.0",
-    "link": "https://www.portablefreeware.com/?id=2639&ts=1796659603",
-    "pubDate": "Mon, 07 Dec 2026 16:06:43 +0000"
-  },
-  {
     "title": "[UPDATE] WinScan2PDF v9.83",
     "link": "https://www.portablefreeware.com/?id=2051&ts=1796615518",
     "pubDate": "Mon, 07 Dec 2026 03:51:58 +0000"
@@ -493,10 +498,5 @@
     "title": "[UPDATE] OneLoupe v6.36",
     "link": "https://www.portablefreeware.com/?id=1698&ts=1795494776",
     "pubDate": "Tue, 24 Nov 2026 04:32:56 +0000"
-  },
-  {
-    "title": "[UPDATE] Quick Clipboard Editor v3.4.3.0",
-    "link": "https://www.portablefreeware.com/?id=3091&ts=1795453121",
-    "pubDate": "Mon, 23 Nov 2026 16:58:41 +0000"
   }
 ]

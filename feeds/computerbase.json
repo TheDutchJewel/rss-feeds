@@ -1,5 +1,30 @@
 [
   {
+    "title": "FurMark 2.12.0",
+    "link": "https://www.computerbase.de/downloads/benchmarks/furmark/",
+    "pubDate": "2026-12-23T18:07:00.000Z"
+  },
+  {
+    "title": "FotoSketcher Studio 4.90",
+    "link": "https://www.computerbase.de/downloads/foto-und-grafik/fotosketcher/",
+    "pubDate": "2026-12-23T18:05:00.000Z"
+  },
+  {
+    "title": "EPIM Mail 27.0",
+    "link": "https://www.computerbase.de/downloads/office/essentialpim-free/",
+    "pubDate": "2026-12-23T18:04:00.000Z"
+  },
+  {
+    "title": "Discord 1.0.177 (Linux)",
+    "link": "https://www.computerbase.de/downloads/kommunikation/discord/",
+    "pubDate": "2026-12-23T18:03:00.000Z"
+  },
+  {
+    "title": "XMPlay 4.2",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/xmplay/",
+    "pubDate": "2026-12-23T18:01:00.000Z"
+  },
+  {
     "title": "NirLauncher 1.30.28",
     "link": "https://www.computerbase.de/downloads/systemtools/nirlauncher/",
     "pubDate": "2026-12-23T11:18:00.000Z"
@@ -223,30 +248,5 @@
     "title": "Auslogics Disk Defrag Free 13.0.1.1",
     "link": "https://www.computerbase.de/downloads/systemtools/festplatten/auslogics-disk-defrag/",
     "pubDate": "2026-12-21T18:34:00.000Z"
-  },
-  {
-    "title": "Microsoft Edge 159.0.4402.78",
-    "link": "https://www.computerbase.de/downloads/browser/microsoft-edge/",
-    "pubDate": "2026-12-21T18:28:00.000Z"
-  },
-  {
-    "title": "mp3Tag 3.37.2",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/mp3tag/",
-    "pubDate": "2026-12-21T16:33:00.000Z"
-  },
-  {
-    "title": "K-Lite Codec Pack 20.3.0",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/k-lite-codec-pack/",
-    "pubDate": "2026-12-21T16:14:00.000Z"
-  },
-  {
-    "title": "Mozilla Firefox 163.0 Beta 7",
-    "link": "https://www.computerbase.de/downloads/browser/mozilla-firefox/",
-    "pubDate": "2026-12-21T16:00:00.000Z"
-  },
-  {
-    "title": "Mozilla Firefox 162.0.2",
-    "link": "https://www.computerbase.de/downloads/browser/mozilla-firefox/",
-    "pubDate": "2026-12-21T14:57:00.000Z"
   }
 ]

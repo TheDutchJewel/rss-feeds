@@ -1,5 +1,20 @@
 [
   {
+    "title": "OBS Studio Portable 33.0.3 (live streaming and recording) Released",
+    "link": "https://portableapps.com/news/2026-12-23--obs-studio-portable-33.0.3-released",
+    "pubDate": "Wed, 23 Dec 2026 19:16:28 +0000"
+  },
+  {
+    "title": "zmPortable 7.3.0 (virtual meetings, video chat, and screen sharing via Zoom) Released",
+    "link": "https://portableapps.com/news/2026-12-23--zmportable-7.3.0-released",
+    "pubDate": "Wed, 23 Dec 2026 18:01:33 +0000"
+  },
+  {
+    "title": "SeaMonkey, Portable Edition 2.53.25 (internet suite) Released",
+    "link": "https://portableapps.com/news/2026-12-23--seamonkey-portable-2.53.25-released",
+    "pubDate": "Wed, 23 Dec 2026 17:56:05 +0000"
+  },
+  {
     "title": "Lagrange Portable 2.0.6 (Geminispace Browser) Released",
     "link": "https://portableapps.com/news/2026-12-23--lagrange-portable-2.0.6-released",
     "pubDate": "Wed, 23 Dec 2026 05:42:26 +0000"
@@ -58,20 +73,5 @@
     "title": "Mozilla Firefox, Portable Edition Stable 162.0.2 (web browser) Released",
     "link": "https://portableapps.com/news/2026-12-22--firefox-portable-162.0.2-released",
     "pubDate": "Tue, 22 Dec 2026 22:45:38 +0000"
-  },
-  {
-    "title": "Chromium Portable 159.0.8154.113 (web browser) Released",
-    "link": "https://portableapps.com/news/2026-12-22--chromium-portable-159.0.8154.113-released",
-    "pubDate": "Tue, 22 Dec 2026 22:40:38 +0000"
-  },
-  {
-    "title": "Google Chrome Portable 162 Dev (web browser) Released",
-    "link": "https://portableapps.com/news/2026-12-22--google-chrome-portable-162-dev-released",
-    "pubDate": "Tue, 22 Dec 2026 22:39:31 +0000"
-  },
-  {
-    "title": "Google Chrome Portable 161 Beta (web browser) Released",
-    "link": "https://portableapps.com/news/2026-12-22--google-chrome-portable-161-beta-released",
-    "pubDate": "Tue, 22 Dec 2026 22:39:06 +0000"
   }
 ]
