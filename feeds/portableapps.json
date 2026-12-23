@@ -1,5 +1,60 @@
 [
   {
+    "title": "Telegram Desktop Portable 7.5.4 (secure instant messaging) Released",
+    "link": "https://portableapps.com/news/2026-12-22--telegram-desktop-portable-7.5.4-released",
+    "pubDate": "Tue, 22 Dec 2026 23:10:18 +0000"
+  },
+  {
+    "title": "MediaInfo Portable 26.12 (media information utility) Released",
+    "link": "https://portableapps.com/news/2026-12-22--mediainfo-portable-26.12-released",
+    "pubDate": "Tue, 22 Dec 2026 23:08:44 +0000"
+  },
+  {
+    "title": "Thunderbird ESR, Portable Edition 153.9.0 (email client) Released",
+    "link": "https://portableapps.com/news/2026-12-22--thunderbird-portable-esr-153.9.0-released",
+    "pubDate": "Tue, 22 Dec 2026 23:07:17 +0000"
+  },
+  {
+    "title": "Thunderbird, Portable Edition 163.0 Beta 1 (email client) Released",
+    "link": "https://portableapps.com/news/2026-12-22--thunderbird-portable-163.0-beta-1-released",
+    "pubDate": "Tue, 22 Dec 2026 23:05:04 +0000"
+  },
+  {
+    "title": "Thunderbird, Portable Edition 162.0 (email client) Released",
+    "link": "https://portableapps.com/news/2026-12-22--thunderbird-portable-162.0-released",
+    "pubDate": "Tue, 22 Dec 2026 23:02:44 +0000"
+  },
+  {
+    "title": "TeamViewer Portable 15.85.6 (pc control, screen sharing) Released",
+    "link": "https://portableapps.com/news/2026-12-22--teamviewer-portable-15.85.6-released",
+    "pubDate": "Tue, 22 Dec 2026 22:52:33 +0000"
+  },
+  {
+    "title": "Mozilla Firefox, Portable Edition Stable 162.0.2 (web browser) Released",
+    "link": "https://portableapps.com/news/2026-12-22--firefox-portable-162.0.2-released",
+    "pubDate": "Tue, 22 Dec 2026 22:45:38 +0000"
+  },
+  {
+    "title": "Chromium Portable 159.0.8154.113 (web browser) Released",
+    "link": "https://portableapps.com/news/2026-12-22--chromium-portable-159.0.8154.113-released",
+    "pubDate": "Tue, 22 Dec 2026 22:40:38 +0000"
+  },
+  {
+    "title": "Google Chrome Portable 162 Dev (web browser) Released",
+    "link": "https://portableapps.com/news/2026-12-22--google-chrome-portable-162-dev-released",
+    "pubDate": "Tue, 22 Dec 2026 22:39:31 +0000"
+  },
+  {
+    "title": "Google Chrome Portable 161 Beta (web browser) Released",
+    "link": "https://portableapps.com/news/2026-12-22--google-chrome-portable-161-beta-released",
+    "pubDate": "Tue, 22 Dec 2026 22:39:06 +0000"
+  },
+  {
+    "title": "Google Chrome Portable 159.0.8154.113 Stable (web browser) Released",
+    "link": "https://portableapps.com/news/2026-12-22--google-chrome-portable-159.0.8154.113-released",
+    "pubDate": "Tue, 22 Dec 2026 22:38:42 +0000"
+  },
+  {
     "title": "QOwnNotes Portable 26.12.10 (markdown note taker) Released",
     "link": "https://portableapps.com/news/2026-12-21--qownnotes-portable-26.12.10-released",
     "pubDate": "Mon, 21 Dec 2026 22:38:38 +0000"
@@ -18,60 +73,5 @@
     "title": "mssPortable 1.467.96 (Microsoft Safety Scanner antivirus launcher) Released",
     "link": "https://portableapps.com/news/2026-12-20--mssportable-1.467.96-released",
     "pubDate": "Sun, 20 Dec 2026 21:26:00 +0000"
-  },
-  {
-    "title": "Chromium Portable 159.0.8154.108 (web browser) Released",
-    "link": "https://portableapps.com/news/2026-12-17--chromium-portable-159.0.8154.108-released",
-    "pubDate": "Fri, 18 Dec 2026 02:12:58 +0000"
-  },
-  {
-    "title": "Autoruns Portable 14.31 (autorun configuration utility) Released",
-    "link": "https://portableapps.com/news/2024-12-17--autoruns-portable-14.31-released",
-    "pubDate": "Fri, 18 Dec 2026 00:46:50 +0000"
-  },
-  {
-    "title": "VLC Media Player Portable 3.0.24 Rev 3 (audio and video player) Released",
-    "link": "https://portableapps.com/news/2026-12-17--vlc-media-player-portable-3.0.24-rev-2-released",
-    "pubDate": "Fri, 18 Dec 2026 00:15:39 +0000"
-  },
-  {
-    "title": "ZoomIt Portable 12.33 (screen zoom and draw for presentations) Released",
-    "link": "https://portableapps.com/news/2026-12-17--zoomit-portable-12.33-released",
-    "pubDate": "Fri, 18 Dec 2026 00:14:02 +0000"
-  },
-  {
-    "title": "LibreWolf Portable 162.0.1-1 (web browser) Released",
-    "link": "https://portableapps.com/news/2026-12-15--librewolf-portable-162.0.1-1-released",
-    "pubDate": "Wed, 16 Dec 2026 04:17:25 +0000"
-  },
-  {
-    "title": "GPG Plugin Portable 2.5.25 (GnuPG encrypt and sign utility) Released",
-    "link": "https://portableapps.com/news/2026-12-15--gpg-plugin-portable-2.5.25-released",
-    "pubDate": "Wed, 16 Dec 2026 04:15:54 +0000"
-  },
-  {
-    "title": "Ghostscript Portable 10.08.1 (postscript and PDF interpreter) Released",
-    "link": "https://portableapps.com/news/2026-12-15--ghostscript-portable-10.08.1-released",
-    "pubDate": "Wed, 16 Dec 2026 04:14:27 +0000"
-  },
-  {
-    "title": "Google Chrome Portable 159.0.8154.108 Stable (web browser) Released",
-    "link": "https://portableapps.com/news/2026-12-15--google-chrome-portable-159.0.8154.108-released",
-    "pubDate": "Wed, 16 Dec 2026 02:28:52 +0000"
-  },
-  {
-    "title": "Telegram Desktop Portable 7.5.3 (secure instant messaging) Released",
-    "link": "https://portableapps.com/news/2026-12-15--telegram-desktop-portable-7.5.3-released",
-    "pubDate": "Wed, 16 Dec 2026 02:26:32 +0000"
-  },
-  {
-    "title": "Chromium Portable 159.0.8154.59 (web browser) Released",
-    "link": "https://portableapps.com/news/2026-12-15--chromium-portable-159.0.8154.59-released",
-    "pubDate": "Wed, 16 Dec 2026 01:38:07 +0000"
-  },
-  {
-    "title": "Mozilla Firefox, Portable Edition Stable 162.0.1 (web browser) Released",
-    "link": "https://portableapps.com/news/2026-12-15--firefox-portable-162.0.1-released",
-    "pubDate": "Wed, 16 Dec 2026 01:35:47 +0000"
   }
 ]
