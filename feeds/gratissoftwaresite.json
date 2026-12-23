@@ -1,5 +1,80 @@
 [
     {
+        "title": "Softmaker FreeOffice 2026 revisie 1509",
+        "link": "https://www.gratissoftwaresite.nl/downloads/softmaker-freeoffice-textmaker-planmaker-presentations-kantoor-office",
+        "pubDate": "23 december 2026"
+    },
+    {
+        "title": "TeamViewer 15.85.6",
+        "link": "https://www.gratissoftwaresite.nl/downloads/teamviewer-werktuigen-hulp-op-afstand-remote-desktop",
+        "pubDate": "23 december 2026"
+    },
+    {
+        "title": "Evernote 11.48.3",
+        "link": "https://www.gratissoftwaresite.nl/downloads/evernote-online-notitieboek",
+        "pubDate": "23 december 2026"
+    },
+    {
+        "title": "Microsoft PowerToys 0.133.3551.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/microsoft-powertoys-gereedschap-tools-windows",
+        "pubDate": "23 december 2026"
+    },
+    {
+        "title": "Opera 142.0.6098.63",
+        "link": "https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser",
+        "pubDate": "23 december 2026"
+    },
+    {
+        "title": "Pale Moon 35.1.1",
+        "link": "https://www.gratissoftwaresite.nl/downloads/pale-moon-web-browser-internet",
+        "pubDate": "23 december 2026"
+    },
+    {
+        "title": "Wise Disk Cleaner 12.0.2",
+        "link": "https://www.gratissoftwaresite.nl/downloads/wise-disk-cleaner-pc-opruimen-schoonmaken",
+        "pubDate": "23 december 2026"
+    },
+    {
+        "title": "Simplenote 2.27.3",
+        "link": "https://www.gratissoftwaresite.nl/downloads/simplenote-notities-aantekeningen-sync",
+        "pubDate": "23 december 2026"
+    },
+    {
+        "title": "Obsidian 1.16.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/obsidian-notities-aantekeningen-maken",
+        "pubDate": "23 december 2026"
+    },
+    {
+        "title": "Zoom 7.3.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/zoom-videobellen-groepen-teleconferentie-online-les",
+        "pubDate": "23 december 2026"
+    },
+    {
+        "title": "foobar2000 2.26.5",
+        "link": "https://www.gratissoftwaresite.nl/downloads/foobar2000-muziekspeler-mp3",
+        "pubDate": "23 december 2026"
+    },
+    {
+        "title": "LibreOffice 26.8.4",
+        "link": "https://www.gratissoftwaresite.nl/downloads/libreoffice-kantoorpakket-writer-calc-impress-draw-math",
+        "pubDate": "23 december 2026"
+    },
+    {
+        "title": "AdwCleaner 8.8.2",
+        "link": "https://www.gratissoftwaresite.nl/downloads/AdwCleaner-anti-spyware-toolbar-cleaner",
+        "pubDate": "23 december 2026"
+    },
+    {
+        "title": "Mixxx 2.6.1",
+        "link": "https://www.gratissoftwaresite.nl/downloads/mixxx-geluidsbewerking-muziek-mixen-mp3-audio-dj",
+        "pubDate": "23 december 2026"
+    },
+    {
+        "title": "HWiNFO 8.70",
+        "link": "https://www.gratissoftwaresite.nl/downloads/hwinfo-werktuigen-systeeminformatie",
+        "pubDate": "23 december 2026"
+    },
+    {
         "title": "CloneZilla 3.5.3-12",
         "link": "https://www.gratissoftwaresite.nl/downloads/clonezilla-backup-kloon-image-data-transfer-pc",
         "pubDate": "22 december 2026"
@@ -100,11 +175,6 @@
         "pubDate": "20 december 2026"
     },
     {
-        "title": "Mixxx 2.5.7",
-        "link": "https://www.gratissoftwaresite.nl/downloads/mixxx-geluidsbewerking-muziek-mixen-mp3-audio-dj",
-        "pubDate": "20 december 2026"
-    },
-    {
         "title": "Zen Browser 1.27.1b",
         "link": "https://www.gratissoftwaresite.nl/downloads/zen-browser-web-internet",
         "pubDate": "20 december 2026"
@@ -200,11 +270,6 @@
         "pubDate": "17 december 2026"
     },
     {
-        "title": "Opera 142.0.6098.45",
-        "link": "https://www.gratissoftwaresite.nl/downloads/opera-internet-web-browser",
-        "pubDate": "17 december 2026"
-    },
-    {
         "title": "HopToDesk 1.46.98",
         "link": "https://www.gratissoftwaresite.nl/downloads/hoptodesk-pc-hulp-op-afstand-remote-desktop",
         "pubDate": "17 december 2026"
@@ -232,11 +297,6 @@
     {
         "title": "ocenaudio 3.22.4",
         "link": "https://www.gratissoftwaresite.nl/downloads/ocenaudio-geluidsbewerking-mp3-audio-editor",
-        "pubDate": "16 december 2026"
-    },
-    {
-        "title": "TeamViewer 15.85.3",
-        "link": "https://www.gratissoftwaresite.nl/downloads/teamviewer-werktuigen-hulp-op-afstand-remote-desktop",
         "pubDate": "16 december 2026"
     },
     {
@@ -272,11 +332,6 @@
     {
         "title": "VirtualBox 7.2.24",
         "link": "https://www.gratissoftwaresite.nl/downloads/virtualbox-virtualisatie-os-virtuele-machine",
-        "pubDate": "15 december 2026"
-    },
-    {
-        "title": "foobar2000 2.26.4",
-        "link": "https://www.gratissoftwaresite.nl/downloads/foobar2000-muziekspeler-mp3",
         "pubDate": "15 december 2026"
     },
     {
@@ -360,11 +415,6 @@
         "pubDate": "10 december 2026"
     },
     {
-        "title": "Pale Moon 35.1.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/pale-moon-web-browser-internet",
-        "pubDate": "10 december 2026"
-    },
-    {
         "title": "SyncBack Free 12.2.20.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/syncback-freeware-backup-reservekopie",
         "pubDate": "10 december 2026"
@@ -440,58 +490,8 @@
         "pubDate": "7 december 2026"
     },
     {
-        "title": "Obsidian 1.16.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/obsidian-notities-aantekeningen-maken",
-        "pubDate": "7 december 2026"
-    },
-    {
         "title": "Google Earth 7.3.7.1463",
         "link": "https://www.gratissoftwaresite.nl/downloads/google-earth-satellietbeelden-bekijken-maps-sea-space",
         "pubDate": "7 december 2026"
-    },
-    {
-        "title": "SRWare Iron 159.0.8350.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/srware-iron-internet-web-browser-privacy",
-        "pubDate": "7 december 2026"
-    },
-    {
-        "title": "Ventoy 1.1.19",
-        "link": "https://www.gratissoftwaresite.nl/downloads/ventoy-opstartbare-usb-maken-os-rescue-disk-installeren",
-        "pubDate": "4 december 2026"
-    },
-    {
-        "title": "Collabora Office Desktop 26.04.5",
-        "link": "https://www.gratissoftwaresite.nl/downloads/collabora-office-desktop-kantoorpakket-tekst-spreadsheet-presentatie",
-        "pubDate": "4 december 2026"
-    },
-    {
-        "title": "eM Client 11.0.1841.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/em-client-e-mail",
-        "pubDate": "4 december 2026"
-    },
-    {
-        "title": "Simplenote 2.27.2",
-        "link": "https://www.gratissoftwaresite.nl/downloads/simplenote-notities-aantekeningen-sync",
-        "pubDate": "2 december 2026"
-    },
-    {
-        "title": "Foxit PDF Reader 2026.2.2",
-        "link": "https://www.gratissoftwaresite.nl/downloads/foxit-reader-pdf-bekijken-viewer",
-        "pubDate": "2 december 2026"
-    },
-    {
-        "title": "Microsoft PowerToys 0.102.3290.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/microsoft-powertoys-gereedschap-tools-windows",
-        "pubDate": "2 december 2026"
-    },
-    {
-        "title": "Revo Uninstaller 2.7.5",
-        "link": "https://www.gratissoftwaresite.nl/downloads/revo-uninstaller-freeware-werktuigen-de-installatie-software-verwijderen",
-        "pubDate": "2 december 2026"
-    },
-    {
-        "title": "Wintoys 3.0.258.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/wintoys-tweaks-optimalisatie-werktuigen-tools",
-        "pubDate": "1 december 2026"
     }
 ]
