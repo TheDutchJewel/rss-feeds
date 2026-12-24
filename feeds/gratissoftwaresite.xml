@@ -5,6 +5,42 @@
     <link>https://www.gratissoftwaresite.nl/downloads/nieuwe-updates</link>
     <description>Nieuwste software-updates van GratisSoftwareSite</description>
     <item>
+      <title>SeaMonkey 2.53.25</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/seamonkey-internet-webbrowser-mozilla</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/seamonkey-internet-webbrowser-mozilla</guid>
+      <pubDate>24 december 2026</pubDate>
+    </item>
+    <item>
+      <title>Brave 1.101.68</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/brave-web-browser-internet-privacy-beveiliging-schilden-trackers-ads</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/brave-web-browser-internet-privacy-beveiliging-schilden-trackers-ads</guid>
+      <pubDate>24 december 2026</pubDate>
+    </item>
+    <item>
+      <title>Zen Browser 1.28b</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/zen-browser-web-internet</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/zen-browser-web-internet</guid>
+      <pubDate>24 december 2026</pubDate>
+    </item>
+    <item>
+      <title>Windscribe 2.26.9</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/windscribe-vpn-anoniem-beveiligd-ip-geo</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/windscribe-vpn-anoniem-beveiligd-ip-geo</guid>
+      <pubDate>24 december 2026</pubDate>
+    </item>
+    <item>
+      <title>NirLauncher Utilities 1.30.28</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/nirlauncher-nirsoft-utilities-werktuigen-tools-pc-onderhoud-beheer</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/nirlauncher-nirsoft-utilities-werktuigen-tools-pc-onderhoud-beheer</guid>
+      <pubDate>24 december 2026</pubDate>
+    </item>
+    <item>
+      <title>Stretchly 1.23.0</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/stretchly-anti-rsi-pauze-software</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/stretchly-anti-rsi-pauze-software</guid>
+      <pubDate>24 december 2026</pubDate>
+    </item>
+    <item>
       <title>Softmaker FreeOffice 2026 revisie 1509</title>
       <link>https://www.gratissoftwaresite.nl/downloads/softmaker-freeoffice-textmaker-planmaker-presentations-kantoor-office</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/softmaker-freeoffice-textmaker-planmaker-presentations-kantoor-office</guid>
@@ -215,12 +251,6 @@
       <pubDate>20 december 2026</pubDate>
     </item>
     <item>
-      <title>Zen Browser 1.27.1b</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/zen-browser-web-internet</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/zen-browser-web-internet</guid>
-      <pubDate>20 december 2026</pubDate>
-    </item>
-    <item>
       <title>Trilium 0.108.1</title>
       <link>https://www.gratissoftwaresite.nl/downloads/trilium-notes-notities-aantekeningen</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/trilium-notes-notities-aantekeningen</guid>
@@ -260,12 +290,6 @@
       <title>Vivaldi 8.3.4191.64</title>
       <link>https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser</guid>
-      <pubDate>19 december 2026</pubDate>
-    </item>
-    <item>
-      <title>Brave 1.101.67</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/brave-web-browser-internet-privacy-beveiliging-schilden-trackers-ads</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/brave-web-browser-internet-privacy-beveiliging-schilden-trackers-ads</guid>
       <pubDate>19 december 2026</pubDate>
     </item>
     <item>
@@ -573,30 +597,6 @@
       <link>https://www.gratissoftwaresite.nl/downloads/wise-registry-cleaner-free-register-opschonen-defragmenteren</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/wise-registry-cleaner-free-register-opschonen-defragmenteren</guid>
       <pubDate>8 december 2026</pubDate>
-    </item>
-    <item>
-      <title>balena Etcher 2.1.12</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/etcher-opstartbare-usb-sd-maken-os-installeren</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/etcher-opstartbare-usb-sd-maken-os-installeren</guid>
-      <pubDate>7 december 2026</pubDate>
-    </item>
-    <item>
-      <title>PeaZip 11.5.0</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/peazip-compressie-encryptie</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/peazip-compressie-encryptie</guid>
-      <pubDate>7 december 2026</pubDate>
-    </item>
-    <item>
-      <title>Waterfox 6.7.10</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/waterfox-web-browser</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/waterfox-web-browser</guid>
-      <pubDate>7 december 2026</pubDate>
-    </item>
-    <item>
-      <title>Google Earth 7.3.7.1463</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/google-earth-satellietbeelden-bekijken-maps-sea-space</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/google-earth-satellietbeelden-bekijken-maps-sea-space</guid>
-      <pubDate>7 december 2026</pubDate>
     </item>
   </channel>
 </rss>

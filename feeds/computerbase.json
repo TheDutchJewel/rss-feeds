@@ -1,5 +1,45 @@
 [
   {
+    "title": "MyMDb-CE 2.3.1",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/mymdb/",
+    "pubDate": "2026-12-24T11:05:00.000Z"
+  },
+  {
+    "title": "Microsoft Teams 26334.1708.5530.6563",
+    "link": "https://www.computerbase.de/downloads/kommunikation/microsoft-teams/",
+    "pubDate": "2026-12-24T11:03:00.000Z"
+  },
+  {
+    "title": "Realtek USB Ethernet Controller Driver 11.23.20 (11302026) (Win 11)",
+    "link": "https://www.computerbase.de/downloads/treiber/netzwerk/realtek-usb-ethernet-controller-driver/",
+    "pubDate": "2026-12-24T10:58:00.000Z"
+  },
+  {
+    "title": "Realtek Ethernet Controller Driver 11.34 (11302026) (Win 11)",
+    "link": "https://www.computerbase.de/downloads/treiber/netzwerk/realtek-ethernet-controller-driver/",
+    "pubDate": "2026-12-24T10:54:00.000Z"
+  },
+  {
+    "title": "Viber für Desktop 29.11.0.0",
+    "link": "https://www.computerbase.de/downloads/kommunikation/viber-fuer-desktop/",
+    "pubDate": "2026-12-24T10:50:00.000Z"
+  },
+  {
+    "title": "XMedia Recode 3.6.4.3",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/xmedia-recode/",
+    "pubDate": "2026-12-24T10:48:00.000Z"
+  },
+  {
+    "title": "Bandizip 8.04 Beta 4",
+    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
+    "pubDate": "2026-12-24T10:19:00.000Z"
+  },
+  {
+    "title": "Mailspring 2.0.3",
+    "link": "https://www.computerbase.de/downloads/kommunikation/mailspring/",
+    "pubDate": "2026-12-24T10:18:00.000Z"
+  },
+  {
     "title": "Rainmeter 5.0.2",
     "link": "https://www.computerbase.de/downloads/systemtools/rainmeter/",
     "pubDate": "2026-12-23T20:50:00.000Z"
@@ -208,45 +248,5 @@
     "title": "MSI Center 2.0.78.0",
     "link": "https://www.computerbase.de/downloads/systemtools/msi-center/",
     "pubDate": "2026-12-22T09:19:00.000Z"
-  },
-  {
-    "title": "HWiNFO 8.70",
-    "link": "https://www.computerbase.de/downloads/systemtools/hwinfo/",
-    "pubDate": "2026-12-22T09:19:00.000Z"
-  },
-  {
-    "title": "Groovy 5.1.5",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/groovy/",
-    "pubDate": "2026-12-22T09:18:00.000Z"
-  },
-  {
-    "title": "Groovy 4.0.34",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/groovy/",
-    "pubDate": "2026-12-22T09:17:00.000Z"
-  },
-  {
-    "title": "PowerToys 0.103.3551.0",
-    "link": "https://www.computerbase.de/downloads/systemtools/powertoys/",
-    "pubDate": "2026-12-22T09:16:00.000Z"
-  },
-  {
-    "title": "Wise Disk Cleaner 12.0.2",
-    "link": "https://www.computerbase.de/downloads/systemtools/festplatten/wise-disk-cleaner/",
-    "pubDate": "2026-12-22T09:15:00.000Z"
-  },
-  {
-    "title": "Screenpresso 2.4.10 (Win 11)",
-    "link": "https://www.computerbase.de/downloads/foto-und-grafik/screenpresso/",
-    "pubDate": "2026-12-21T21:52:00.000Z"
-  },
-  {
-    "title": "Git 2.98.0 (Linux, macOS)",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/git/",
-    "pubDate": "2026-12-21T21:51:00.000Z"
-  },
-  {
-    "title": "croc 11.7.5",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/croc/",
-    "pubDate": "2026-12-21T19:21:00.000Z"
   }
 ]
