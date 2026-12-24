@@ -1,5 +1,10 @@
 [
   {
+    "title": "MicroSIP Portable 3.23.11 (lightweight SIP softphone) Released",
+    "link": "https://portableapps.com/news/2026-12-24--microsip-portable-3.23.11-released",
+    "pubDate": "Thu, 24 Dec 2026 19:25:30 +0000"
+  },
+  {
     "title": "OBS Studio Portable 33.0.3 (live streaming and recording) Released",
     "link": "https://portableapps.com/news/2026-12-23--obs-studio-portable-33.0.3-released",
     "pubDate": "Wed, 23 Dec 2026 19:16:28 +0000"
@@ -68,10 +73,5 @@
     "title": "TeamViewer Portable 15.85.6 (pc control, screen sharing) Released",
     "link": "https://portableapps.com/news/2026-12-22--teamviewer-portable-15.85.6-released",
     "pubDate": "Tue, 22 Dec 2026 22:52:33 +0000"
-  },
-  {
-    "title": "Mozilla Firefox, Portable Edition Stable 162.0.2 (web browser) Released",
-    "link": "https://portableapps.com/news/2026-12-22--firefox-portable-162.0.2-released",
-    "pubDate": "Tue, 22 Dec 2026 22:45:38 +0000"
   }
 ]

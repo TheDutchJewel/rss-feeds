@@ -1,5 +1,50 @@
 [
   {
+    "title": "MediaMonkey 2027.0.0.3540 Beta",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/mediamonkey/",
+    "pubDate": "2026-12-24T23:28:00.000Z"
+  },
+  {
+    "title": "CrystalDiskMark 9.0.4",
+    "link": "https://www.computerbase.de/downloads/benchmarks/crystaldiskmark/",
+    "pubDate": "2026-12-24T23:27:00.000Z"
+  },
+  {
+    "title": "qBittorrent 5.3.2",
+    "link": "https://www.computerbase.de/downloads/office/dateitransfer/qbittorrent/",
+    "pubDate": "2026-12-24T20:46:00.000Z"
+  },
+  {
+    "title": "jv16 PowerTools 9.0.0.1594",
+    "link": "https://www.computerbase.de/downloads/systemtools/jv16-powertools/",
+    "pubDate": "2026-12-24T20:45:00.000Z"
+  },
+  {
+    "title": "CrystalDiskInfo 9.9.6",
+    "link": "https://www.computerbase.de/downloads/systemtools/festplatten/crystaldiskinfo/",
+    "pubDate": "2026-12-24T20:44:00.000Z"
+  },
+  {
+    "title": "Playnite 10.68",
+    "link": "https://www.computerbase.de/downloads/games/playnite/",
+    "pubDate": "2026-12-24T20:43:00.000Z"
+  },
+  {
+    "title": "2FAGuard 1.9.0",
+    "link": "https://www.computerbase.de/downloads/sicherheit/2faguard/",
+    "pubDate": "2026-12-24T20:36:00.000Z"
+  },
+  {
+    "title": "pdfFactory 9.40",
+    "link": "https://www.computerbase.de/downloads/office/pdf/pdffactory/",
+    "pubDate": "2026-12-24T20:35:00.000Z"
+  },
+  {
+    "title": "Fan Control V291",
+    "link": "https://www.computerbase.de/downloads/systemtools/fan-control/",
+    "pubDate": "2026-12-24T20:34:00.000Z"
+  },
+  {
     "title": "MyMDb-CE 2.3.1",
     "link": "https://www.computerbase.de/downloads/audio-und-video/mymdb/",
     "pubDate": "2026-12-24T11:05:00.000Z"
@@ -115,11 +160,6 @@
     "pubDate": "2026-12-22T22:22:00.000Z"
   },
   {
-    "title": "Fan Control V290",
-    "link": "https://www.computerbase.de/downloads/systemtools/fan-control/",
-    "pubDate": "2026-12-22T22:22:00.000Z"
-  },
-  {
     "title": "Zoom 7.3.0",
     "link": "https://www.computerbase.de/downloads/kommunikation/zoom/",
     "pubDate": "2026-12-22T19:46:00.000Z"
@@ -208,45 +248,5 @@
     "title": "LibreOffice 26.8.4",
     "link": "https://www.computerbase.de/downloads/office/libreoffice/",
     "pubDate": "2026-12-22T15:11:00.000Z"
-  },
-  {
-    "title": "Evernote 11.48.3",
-    "link": "https://www.computerbase.de/downloads/office/evernote/",
-    "pubDate": "2026-12-22T15:09:00.000Z"
-  },
-  {
-    "title": "scrcpy 5.2",
-    "link": "https://www.computerbase.de/downloads/office/scrcpy/",
-    "pubDate": "2026-12-22T15:09:00.000Z"
-  },
-  {
-    "title": "Telegram Desktop 7.5.4",
-    "link": "https://www.computerbase.de/downloads/kommunikation/telegram-desktop/",
-    "pubDate": "2026-12-22T10:47:00.000Z"
-  },
-  {
-    "title": "Groovy 6.0.2",
-    "link": "https://www.computerbase.de/downloads/systemtools/entwicklung/groovy/",
-    "pubDate": "2026-12-22T09:52:00.000Z"
-  },
-  {
-    "title": "Clonezilla 3.3.5-12 Stable (Debian)",
-    "link": "https://www.computerbase.de/downloads/sicherheit/backup/clonezilla/",
-    "pubDate": "2026-12-22T09:51:00.000Z"
-  },
-  {
-    "title": "Clonezilla 20261219-stonking Alternative (Ubuntu)",
-    "link": "https://www.computerbase.de/downloads/sicherheit/backup/clonezilla/",
-    "pubDate": "2026-12-22T09:50:00.000Z"
-  },
-  {
-    "title": "Opera 142.0.6098.63",
-    "link": "https://www.computerbase.de/downloads/browser/opera/",
-    "pubDate": "2026-12-22T09:21:00.000Z"
-  },
-  {
-    "title": "MSI Center 2.0.78.0",
-    "link": "https://www.computerbase.de/downloads/systemtools/msi-center/",
-    "pubDate": "2026-12-22T09:19:00.000Z"
   }
 ]
