@@ -1,5 +1,25 @@
 [
   {
+    "title": "[UPDATE] zmPortable (Launcher for Zoom) v7.3,0",
+    "link": "https://www.portablefreeware.com/?id=3092&ts=1798130066",
+    "pubDate": "Thu, 24 Dec 2026 16:34:26 +0000"
+  },
+  {
+    "title": "[UPDATE] Rainmeter v5.0.2.5423",
+    "link": "https://www.portablefreeware.com/?id=586&ts=1798129996",
+    "pubDate": "Thu, 24 Dec 2026 16:33:16 +0000"
+  },
+  {
+    "title": "[UPDATE] CrystalDiskInfo v9.9.6",
+    "link": "https://www.portablefreeware.com/?id=1441&ts=1798129908",
+    "pubDate": "Thu, 24 Dec 2026 16:31:48 +0000"
+  },
+  {
+    "title": "[UPDATE] CudaText 1.242.1.6",
+    "link": "https://www.portablefreeware.com/?id=2890&ts=1798129675",
+    "pubDate": "Thu, 24 Dec 2026 16:27:55 +0000"
+  },
+  {
     "title": "[UPDATE] foobar2000 v2.26.5",
     "link": "https://www.portablefreeware.com/?id=184&ts=1798041975",
     "pubDate": "Wed, 23 Dec 2026 16:06:15 +0000"
@@ -160,11 +180,6 @@
     "pubDate": "Thu, 17 Dec 2026 16:02:45 +0000"
   },
   {
-    "title": "[UPDATE] Rainmeter v5.0.1.5402",
-    "link": "https://www.portablefreeware.com/?id=586&ts=1797523078",
-    "pubDate": "Thu, 17 Dec 2026 15:57:58 +0000"
-  },
-  {
     "title": "[UPDATE] PhraseExpress v18.0.91",
     "link": "https://www.portablefreeware.com/?id=2208&ts=1797433293",
     "pubDate": "Wed, 16 Dec 2026 15:01:33 +0000"
@@ -253,11 +268,6 @@
     "title": "[UPDATE] LocalSend v1.19.1",
     "link": "https://www.portablefreeware.com/?id=3099&ts=1797089499",
     "pubDate": "Sat, 12 Dec 2026 15:31:39 +0000"
-  },
-  {
-    "title": "[UPDATE] CudaText 1.242.1.4",
-    "link": "https://www.portablefreeware.com/?id=2890&ts=1797089041",
-    "pubDate": "Sat, 12 Dec 2026 15:24:01 +0000"
   },
   {
     "title": "[UPDATE] Mozilla Firefox, Portable Edition v162.0",
@@ -400,11 +410,6 @@
     "pubDate": "Tue, 01 Dec 2026 17:08:47 +0000"
   },
   {
-    "title": "[UPDATE] zmPortable (Launcher for Zoom) v7.2,5",
-    "link": "https://www.portablefreeware.com/?id=3092&ts=1796144769",
-    "pubDate": "Tue, 01 Dec 2026 17:06:09 +0000"
-  },
-  {
     "title": "[UPDATE] jPortable v8 Update 513",
     "link": "https://www.portablefreeware.com/?id=1996&ts=1796144627",
     "pubDate": "Tue, 01 Dec 2026 17:03:47 +0000"
@@ -493,10 +498,5 @@
     "title": "[UPDATE] ChromeCacheView v2.55",
     "link": "https://www.portablefreeware.com/?id=1593&ts=1795494822",
     "pubDate": "Tue, 24 Nov 2026 04:33:42 +0000"
-  },
-  {
-    "title": "[UPDATE] OneLoupe v6.36",
-    "link": "https://www.portablefreeware.com/?id=1698&ts=1795494776",
-    "pubDate": "Tue, 24 Nov 2026 04:32:56 +0000"
   }
 ]

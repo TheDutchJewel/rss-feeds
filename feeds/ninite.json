@@ -1,5 +1,10 @@
 [
   {
+    "title": "draw.io updated to 33.0.9.",
+    "link": "https://ninite.com/drawio/",
+    "pubDate": "Thu, 24 Dec 2026 17:53:09 -0000"
+  },
+  {
     "title": "ChatGPT updated to 26.1218.6710.",
     "link": "https://ninite.com/chatgpt/",
     "pubDate": "Thu, 24 Dec 2026 02:15:28 -0000"
@@ -258,10 +263,5 @@
     "title": "Chrome updated to 159.0.8154.113.",
     "link": "https://ninite.com/chrome/",
     "pubDate": "Thu, 17 Dec 2026 20:21:57 -0000"
-  },
-  {
-    "title": "AnyDesk updated to 9.8.6.",
-    "link": "https://ninite.com/anydesk/",
-    "pubDate": "Thu, 17 Dec 2026 15:44:51 -0000"
   }
 ]
