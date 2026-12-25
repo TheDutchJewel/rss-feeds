@@ -1,5 +1,15 @@
 [
   {
+    "title": "[UPDATE] Supermium Portable v150.0.7871289 R3",
+    "link": "https://www.portablefreeware.com/?id=3150&ts=1798219611",
+    "pubDate": "Fri, 25 Dec 2026 17:26:51 +0000"
+  },
+  {
+    "title": "[UPDATE] SoftMaker FreeOffice Rev 1509",
+    "link": "https://www.portablefreeware.com/?id=1463&ts=1798217962",
+    "pubDate": "Fri, 25 Dec 2026 16:59:22 +0000"
+  },
+  {
     "title": "[UPDATE] Mozilla Firefox, Portable Edition v162.0.2",
     "link": "https://www.portablefreeware.com/?id=132&ts=1798180290",
     "pubDate": "Fri, 25 Dec 2026 06:31:30 +0000"
@@ -25,7 +35,7 @@
     "pubDate": "Thu, 24 Dec 2026 16:31:48 +0000"
   },
   {
-    "title": "[UPDATE] CudaText 1.242.1.6",
+    "title": "[UPDATE] CudaText 1.242.2.0",
     "link": "https://www.portablefreeware.com/?id=2890&ts=1798129675",
     "pubDate": "Thu, 24 Dec 2026 16:27:55 +0000"
   },
@@ -420,11 +430,6 @@
     "pubDate": "Tue, 01 Dec 2026 17:03:47 +0000"
   },
   {
-    "title": "[UPDATE] Supermium Portable v150.0.7871.289 R3",
-    "link": "https://www.portablefreeware.com/?id=3150&ts=1796144550",
-    "pubDate": "Tue, 01 Dec 2026 17:02:30 +0000"
-  },
-  {
     "title": "[UPDATE] InnoUnpacker v2.2.15",
     "link": "https://www.portablefreeware.com/?id=3132&ts=1796144142",
     "pubDate": "Tue, 01 Dec 2026 16:55:42 +0000"
@@ -493,10 +498,5 @@
     "title": "[UPDATE] Agent Ransack Lite v2022 Build 3569",
     "link": "https://www.portablefreeware.com/?id=3006&ts=1795622171",
     "pubDate": "Wed, 25 Nov 2026 15:56:11 +0000"
-  },
-  {
-    "title": "[NEW] Makagiga v6.36",
-    "link": "https://www.portablefreeware.com/?id=3153&ts=1795579562",
-    "pubDate": "Wed, 25 Nov 2026 04:06:02 +0000"
   }
 ]
