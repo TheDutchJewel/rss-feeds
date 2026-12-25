@@ -1,5 +1,15 @@
 [
   {
+    "title": "Ocenaudio 3.22.5",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/ocenaudio/",
+    "pubDate": "2026-12-25T10:33:00.000Z"
+  },
+  {
+    "title": "AIMP 6.00 Build 3105 RC 3",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/aimp/",
+    "pubDate": "2026-12-25T10:32:00.000Z"
+  },
+  {
     "title": "MediaMonkey 2027.0.0.3540 Beta",
     "link": "https://www.computerbase.de/downloads/audio-und-video/mediamonkey/",
     "pubDate": "2026-12-24T23:28:00.000Z"
@@ -238,15 +248,5 @@
     "title": "TeamViewer Host 15.85.6",
     "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/teamviewer/",
     "pubDate": "2026-12-22T15:15:00.000Z"
-  },
-  {
-    "title": "LibreOffice 27.2.0 RC1",
-    "link": "https://www.computerbase.de/downloads/office/libreoffice/",
-    "pubDate": "2026-12-22T15:13:00.000Z"
-  },
-  {
-    "title": "LibreOffice 26.8.4",
-    "link": "https://www.computerbase.de/downloads/office/libreoffice/",
-    "pubDate": "2026-12-22T15:11:00.000Z"
   }
 ]

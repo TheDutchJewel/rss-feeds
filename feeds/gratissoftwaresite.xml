@@ -5,6 +5,24 @@
     <link>https://www.gratissoftwaresite.nl/downloads/nieuwe-updates</link>
     <description>Nieuwste software-updates van GratisSoftwareSite</description>
     <item>
+      <title>Nextcloud Office 9.3.10</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/nextcloud-office-kantoorpakket</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/nextcloud-office-kantoorpakket</guid>
+      <pubDate>25 december 2026</pubDate>
+    </item>
+    <item>
+      <title>Microsoft Edge 159.0.4402.78</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/edge-internet-browser-ie-opvolger</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/edge-internet-browser-ie-opvolger</guid>
+      <pubDate>25 december 2026</pubDate>
+    </item>
+    <item>
+      <title>DuckDuckGo Private Browser 0.185.2</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/duckduckgo-private-web-browser-privacy</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/duckduckgo-private-web-browser-privacy</guid>
+      <pubDate>25 december 2026</pubDate>
+    </item>
+    <item>
       <title>SeaMonkey 2.53.25</title>
       <link>https://www.gratissoftwaresite.nl/downloads/seamonkey-internet-webbrowser-mozilla</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/seamonkey-internet-webbrowser-mozilla</guid>
@@ -129,6 +147,12 @@
       <link>https://www.gratissoftwaresite.nl/downloads/hwinfo-werktuigen-systeeminformatie</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/hwinfo-werktuigen-systeeminformatie</guid>
       <pubDate>23 december 2026</pubDate>
+    </item>
+    <item>
+      <title>Euro-Office 9.3.10</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/euro-office-kantoorpakket</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/euro-office-kantoorpakket</guid>
+      <pubDate>22 december 2026</pubDate>
     </item>
     <item>
       <title>CloneZilla 3.5.3-12</title>
@@ -278,12 +302,6 @@
       <title>Microsoft PC Manager 3.23.7</title>
       <link>https://www.gratissoftwaresite.nl/downloads/pc-manager-cleaner-opschonen-beheer</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/pc-manager-cleaner-opschonen-beheer</guid>
-      <pubDate>19 december 2026</pubDate>
-    </item>
-    <item>
-      <title>Microsoft Edge 159.0.4402.72</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/edge-internet-browser-ie-opvolger</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/edge-internet-browser-ie-opvolger</guid>
       <pubDate>19 december 2026</pubDate>
     </item>
     <item>
@@ -521,6 +539,12 @@
       <pubDate>10 december 2026</pubDate>
     </item>
     <item>
+      <title>Collabora Office Desktop 26.04.6.4</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/collabora-office-desktop-kantoorpakket-tekst-spreadsheet-presentatie</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/collabora-office-desktop-kantoorpakket-tekst-spreadsheet-presentatie</guid>
+      <pubDate>10 december 2026</pubDate>
+    </item>
+    <item>
       <title>Avast Free Antivirus 26.12</title>
       <link>https://www.gratissoftwaresite.nl/downloads/avast-free-anti-virus-virusscanner</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/avast-free-anti-virus-virusscanner</guid>
@@ -573,30 +597,6 @@
       <link>https://www.gratissoftwaresite.nl/downloads/tor-browser-internet-web-anoniem-surfen-ip-verbergen</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/tor-browser-internet-web-anoniem-surfen-ip-verbergen</guid>
       <pubDate>9 december 2026</pubDate>
-    </item>
-    <item>
-      <title>Transmission 4.1.5</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/transmission-bestanden-delen-bittorrent-p2p-downloaden</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/transmission-bestanden-delen-bittorrent-p2p-downloaden</guid>
-      <pubDate>9 december 2026</pubDate>
-    </item>
-    <item>
-      <title>Thunderbird 162.0 Release...</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/thunderbird-mailprogramma-pop3-imap</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/thunderbird-mailprogramma-pop3-imap</guid>
-      <pubDate>9 december 2026</pubDate>
-    </item>
-    <item>
-      <title>OpenShot Video Editor 4.3.0</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/openshot-video-editor-videobewerking-video-dvd-uploaden</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/openshot-video-editor-videobewerking-video-dvd-uploaden</guid>
-      <pubDate>8 december 2026</pubDate>
-    </item>
-    <item>
-      <title>Wise Registry Cleaner Free 12.0.2</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/wise-registry-cleaner-free-register-opschonen-defragmenteren</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/wise-registry-cleaner-free-register-opschonen-defragmenteren</guid>
-      <pubDate>8 december 2026</pubDate>
     </item>
   </channel>
 </rss>
