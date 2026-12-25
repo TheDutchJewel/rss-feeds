@@ -1,5 +1,10 @@
 [
   {
+    "title": "Claude updated to 20.3155.1.",
+    "link": "https://ninite.com/claude/",
+    "pubDate": "Thu, 24 Dec 2026 23:51:56 -0000"
+  },
+  {
     "title": "qBittorrent updated to 5.3.2.",
     "link": "https://ninite.com/qbittorrent/",
     "pubDate": "Thu, 24 Dec 2026 21:05:45 -0000"
@@ -253,15 +258,5 @@
     "title": "Node.js 26 updated to 26.15.1.",
     "link": "https://ninite.com/node.js26/",
     "pubDate": "Fri, 18 Dec 2026 08:49:20 -0000"
-  },
-  {
-    "title": "Cursor updated to 3.35.11.",
-    "link": "https://ninite.com/cursor/",
-    "pubDate": "Fri, 18 Dec 2026 04:04:02 -0000"
-  },
-  {
-    "title": "Edge updated to 159.0.4402.70.",
-    "link": "https://ninite.com/edge/",
-    "pubDate": "Fri, 18 Dec 2026 01:27:12 -0000"
   }
 ]
