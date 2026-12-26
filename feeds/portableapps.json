@@ -1,5 +1,20 @@
 [
   {
+    "title": "Supermium Portable 150.0.7871.323 R4 (web browser with legacy support) Released",
+    "link": "https://portableapps.com/news/2026-12-26--supermium-portable-150.0.7871.323_R4-released",
+    "pubDate": "Sat, 26 Dec 2026 19:50:22 +0000"
+  },
+  {
+    "title": "qBittorrent Portable 5.3.2 (lightweight bittorrent client) Released",
+    "link": "https://portableapps.com/news/2026-12-26--qbittorrent--portable-5.3.2-released",
+    "pubDate": "Sat, 26 Dec 2026 19:48:42 +0000"
+  },
+  {
+    "title": "gVim Portable 9.2.1584 (advanced text editor) Released",
+    "link": "https://portableapps.com/news/2026-12-26--gvim-portable-9.2.1584-released",
+    "pubDate": "Sat, 26 Dec 2026 19:35:03 +0000"
+  },
+  {
     "title": "MicroSIP Portable 3.23.11 (lightweight SIP softphone) Released",
     "link": "https://portableapps.com/news/2026-12-24--microsip-portable-3.23.11-released",
     "pubDate": "Thu, 24 Dec 2026 19:25:30 +0000"
@@ -58,20 +73,5 @@
     "title": "Thunderbird ESR, Portable Edition 153.9.0 (email client) Released",
     "link": "https://portableapps.com/news/2026-12-22--thunderbird-portable-esr-153.9.0-released",
     "pubDate": "Tue, 22 Dec 2026 23:07:17 +0000"
-  },
-  {
-    "title": "Thunderbird, Portable Edition 163.0 Beta 1 (email client) Released",
-    "link": "https://portableapps.com/news/2026-12-22--thunderbird-portable-163.0-beta-1-released",
-    "pubDate": "Tue, 22 Dec 2026 23:05:04 +0000"
-  },
-  {
-    "title": "Thunderbird, Portable Edition 162.0 (email client) Released",
-    "link": "https://portableapps.com/news/2026-12-22--thunderbird-portable-162.0-released",
-    "pubDate": "Tue, 22 Dec 2026 23:02:44 +0000"
-  },
-  {
-    "title": "TeamViewer Portable 15.85.6 (pc control, screen sharing) Released",
-    "link": "https://portableapps.com/news/2026-12-22--teamviewer-portable-15.85.6-released",
-    "pubDate": "Tue, 22 Dec 2026 22:52:33 +0000"
   }
 ]

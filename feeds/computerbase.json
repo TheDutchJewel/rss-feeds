@@ -1,5 +1,20 @@
 [
   {
+    "title": "Wipe 2615.00",
+    "link": "https://www.computerbase.de/downloads/systemtools/wipe/",
+    "pubDate": "2026-12-26T20:19:00.000Z"
+  },
+  {
+    "title": "FrostWire 7.2.3",
+    "link": "https://www.computerbase.de/downloads/office/dateitransfer/frostwire/",
+    "pubDate": "2026-12-26T20:18:00.000Z"
+  },
+  {
+    "title": "AIDA64 v8.50.8624 Beta",
+    "link": "https://www.computerbase.de/downloads/systemtools/aida64/",
+    "pubDate": "2026-12-26T20:16:00.000Z"
+  },
+  {
     "title": "LibreCAD 2.2.1.7",
     "link": "https://www.computerbase.de/downloads/foto-und-grafik/librecad/",
     "pubDate": "2026-12-25T22:20:00.000Z"
@@ -233,20 +248,5 @@
     "title": "TeamViewer 15.85.6",
     "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/teamviewer/",
     "pubDate": "2026-12-22T15:17:00.000Z"
-  },
-  {
-    "title": "BetterTouchTool 6.1253 (macOS)",
-    "link": "https://www.computerbase.de/downloads/systemtools/bettertouchtool/",
-    "pubDate": "2026-12-22T15:17:00.000Z"
-  },
-  {
-    "title": "Opera GX 142.0.6098.68 Early Access",
-    "link": "https://www.computerbase.de/downloads/browser/opera-gx/",
-    "pubDate": "2026-12-22T15:16:00.000Z"
-  },
-  {
-    "title": "TeamViewer QuickSupport 15.85.6",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/teamviewer/",
-    "pubDate": "2026-12-22T15:16:00.000Z"
   }
 ]
