@@ -5,6 +5,42 @@
     <link>https://www.gratissoftwaresite.nl/downloads/nieuwe-updates</link>
     <description>Nieuwste software-updates van GratisSoftwareSite</description>
     <item>
+      <title>Password Safe 3.74.0</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/password-safe-wachtwoord-beheer</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/password-safe-wachtwoord-beheer</guid>
+      <pubDate>26 december 2026</pubDate>
+    </item>
+    <item>
+      <title>KNMI 5.5.2/5.6.0</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/knmi-weer-app-regen-buien-voorspellingen-waarschuwingen</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/knmi-weer-app-regen-buien-voorspellingen-waarschuwingen</guid>
+      <pubDate>26 december 2026</pubDate>
+    </item>
+    <item>
+      <title>draw.io 33.0.9</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/draw.io-diagrammen-flowcharts-mindmaps-organigrammen</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/draw.io-diagrammen-flowcharts-mindmaps-organigrammen</guid>
+      <pubDate>26 december 2026</pubDate>
+    </item>
+    <item>
+      <title>LibreCAD 2.2.1.7</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/librecad-computer-aided-design-grafische-vormgeving-ontwerpen-cad</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/librecad-computer-aided-design-grafische-vormgeving-ontwerpen-cad</guid>
+      <pubDate>26 december 2026</pubDate>
+    </item>
+    <item>
+      <title>EPIM Mail 27.0.0</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/essentialpim-agenda-e-mail-taken-to-do</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/essentialpim-agenda-e-mail-taken-to-do</guid>
+      <pubDate>26 december 2026</pubDate>
+    </item>
+    <item>
+      <title>qBittorrent 5.3.2</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/qbittorrent-bestanden-delen-downloaden-p2p</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/qbittorrent-bestanden-delen-downloaden-p2p</guid>
+      <pubDate>26 december 2026</pubDate>
+    </item>
+    <item>
       <title>Nextcloud Office 9.3.10</title>
       <link>https://www.gratissoftwaresite.nl/downloads/nextcloud-office-kantoorpakket</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/nextcloud-office-kantoorpakket</guid>
@@ -206,12 +242,6 @@
       <title>Glary Utilities 6.52.0.56</title>
       <link>https://www.gratissoftwaresite.nl/downloads/glary-utilities-pc-opruimen-cleaner</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/glary-utilities-pc-opruimen-cleaner</guid>
-      <pubDate>21 december 2026</pubDate>
-    </item>
-    <item>
-      <title>draw.io 33.0.6</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/draw.io-diagrammen-flowcharts-mindmaps-organigrammen</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/draw.io-diagrammen-flowcharts-mindmaps-organigrammen</guid>
       <pubDate>21 december 2026</pubDate>
     </item>
     <item>
@@ -567,36 +597,6 @@
       <link>https://www.gratissoftwaresite.nl/downloads/blender-3d-animatie-films</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/blender-3d-animatie-films</guid>
       <pubDate>10 december 2026</pubDate>
-    </item>
-    <item>
-      <title>AVG Anti-Virus Free 26.12</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/avg-anti-virus-free-virusscanner</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/avg-anti-virus-free-virusscanner</guid>
-      <pubDate>10 december 2026</pubDate>
-    </item>
-    <item>
-      <title>UniGetUI 2027.1.0.0</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/unigetui-software-update-controle-verwijderen</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/unigetui-software-update-controle-verwijderen</guid>
-      <pubDate>10 december 2026</pubDate>
-    </item>
-    <item>
-      <title>Paint.NET 5.2.1</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/PaintNET-fotobewerking-afbeelding</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/PaintNET-fotobewerking-afbeelding</guid>
-      <pubDate>9 december 2026</pubDate>
-    </item>
-    <item>
-      <title>Mullvad Browser 16.0.4</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/mullvad-browser-privacy</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/mullvad-browser-privacy</guid>
-      <pubDate>9 december 2026</pubDate>
-    </item>
-    <item>
-      <title>Tor Browser 16.0.4</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/tor-browser-internet-web-anoniem-surfen-ip-verbergen</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/tor-browser-internet-web-anoniem-surfen-ip-verbergen</guid>
-      <pubDate>9 december 2026</pubDate>
     </item>
   </channel>
 </rss>
