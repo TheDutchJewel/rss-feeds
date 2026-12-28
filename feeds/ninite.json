@@ -1,5 +1,10 @@
 [
   {
+    "title": "Claude updated to 20.3155.2.",
+    "link": "https://ninite.com/claude/",
+    "pubDate": "Mon, 28 Dec 2026 15:36:59 -0000"
+  },
+  {
     "title": "Cursor updated to 3.36.16.",
     "link": "https://ninite.com/cursor/",
     "pubDate": "Mon, 28 Dec 2026 03:55:01 -0000"
@@ -218,15 +223,5 @@
     "title": "Cyberduck updated to 9.7.0.",
     "link": "https://ninite.com/cyberduck/",
     "pubDate": "Fri, 18 Dec 2026 15:49:44 -0000"
-  },
-  {
-    "title": "Unity Hub updated to 4.0.3.",
-    "link": "https://ninite.com/unityhub/",
-    "pubDate": "Fri, 18 Dec 2026 12:06:26 -0000"
-  },
-  {
-    "title": "TreeSize Free updated to 4.8.1.",
-    "link": "https://ninite.com/treesizefree/",
-    "pubDate": "Fri, 18 Dec 2026 12:05:59 -0000"
   }
 ]

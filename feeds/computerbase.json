@@ -1,5 +1,30 @@
 [
   {
+    "title": "Trellix Stinger 26.12.53.2",
+    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/mcafee-labs-stinger/",
+    "pubDate": "2026-12-28T17:16:00.000Z"
+  },
+  {
+    "title": "Free Download Manager 6.38.0 Build 7290",
+    "link": "https://www.computerbase.de/downloads/office/dateitransfer/free-download-manager/",
+    "pubDate": "2026-12-28T17:14:00.000Z"
+  },
+  {
+    "title": "Dropbox 284.3.5285 Beta",
+    "link": "https://www.computerbase.de/downloads/office/dateimanager/dropbox/",
+    "pubDate": "2026-12-28T11:29:00.000Z"
+  },
+  {
+    "title": "EMDB (Eric's Movie Database) 6.0.0",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/emdb-erics-movie-database/",
+    "pubDate": "2026-12-28T10:16:00.000Z"
+  },
+  {
+    "title": "Bandizip 8.04 Beta 5",
+    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
+    "pubDate": "2026-12-28T10:01:00.000Z"
+  },
+  {
     "title": "Wipe 2615.00",
     "link": "https://www.computerbase.de/downloads/systemtools/wipe/",
     "pubDate": "2026-12-26T20:19:00.000Z"
@@ -103,11 +128,6 @@
     "title": "XMedia Recode 3.6.4.3",
     "link": "https://www.computerbase.de/downloads/audio-und-video/xmedia-recode/",
     "pubDate": "2026-12-24T10:48:00.000Z"
-  },
-  {
-    "title": "Bandizip 8.04 Beta 4",
-    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
-    "pubDate": "2026-12-24T10:19:00.000Z"
   },
   {
     "title": "Mailspring 2.0.3",
@@ -228,25 +248,5 @@
     "title": "ZenTimings 144.797",
     "link": "https://www.computerbase.de/downloads/systemtools/zentimings/",
     "pubDate": "2026-12-22T19:40:00.000Z"
-  },
-  {
-    "title": "foobar2000 v2.26.5",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/foobar2000/",
-    "pubDate": "2026-12-22T19:39:00.000Z"
-  },
-  {
-    "title": "cFosSpeed 13.20 Build 1000",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/cfosspeed/",
-    "pubDate": "2026-12-22T15:22:00.000Z"
-  },
-  {
-    "title": "Enpass 6.14.0",
-    "link": "https://www.computerbase.de/downloads/sicherheit/passwortmanager/enpass/",
-    "pubDate": "2026-12-22T15:19:00.000Z"
-  },
-  {
-    "title": "TeamViewer 15.85.6",
-    "link": "https://www.computerbase.de/downloads/systemtools/netzwerk/teamviewer/",
-    "pubDate": "2026-12-22T15:17:00.000Z"
   }
 ]
