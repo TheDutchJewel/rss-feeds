@@ -1,5 +1,10 @@
 [
   {
+    "title": "Cursor updated to 3.36.16.",
+    "link": "https://ninite.com/cursor/",
+    "pubDate": "Mon, 28 Dec 2026 03:55:01 -0000"
+  },
+  {
     "title": "Claude updated to 20.3155.1.",
     "link": "https://ninite.com/claude/",
     "pubDate": "Thu, 24 Dec 2026 23:51:56 -0000"
@@ -223,10 +228,5 @@
     "title": "TreeSize Free updated to 4.8.1.",
     "link": "https://ninite.com/treesizefree/",
     "pubDate": "Fri, 18 Dec 2026 12:05:59 -0000"
-  },
-  {
-    "title": "ONLYOFFICE Desktop Editors updated to 10.0.0.",
-    "link": "https://ninite.com/onlyoffice/",
-    "pubDate": "Fri, 18 Dec 2026 12:05:33 -0000"
   }
 ]
