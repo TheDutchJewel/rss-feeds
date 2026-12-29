@@ -5,6 +5,18 @@
     <link>https://www.gratissoftwaresite.nl/downloads/nieuwe-updates</link>
     <description>Nieuwste software-updates van GratisSoftwareSite</description>
     <item>
+      <title>Stellarium 26.4</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/stellarium-satellietbeelden-bekijken-sterrenkaart-planeten</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/stellarium-satellietbeelden-bekijken-sterrenkaart-planeten</guid>
+      <pubDate>29 december 2026</pubDate>
+    </item>
+    <item>
+      <title>ScreenToGif 2.43.3</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/screentogif-schermopnamen-opnemen-video-webcam-gif-whiteboard</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/screentogif-schermopnamen-opnemen-video-webcam-gif-whiteboard</guid>
+      <pubDate>29 december 2026</pubDate>
+    </item>
+    <item>
       <title>Ente Photos 1.3.73</title>
       <link>https://www.gratissoftwaresite.nl/downloads/ente-photos-foto-cloud-online-opslag</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/ente-photos-foto-cloud-online-opslag</guid>
@@ -584,18 +596,6 @@
       <title>SyncBack Free 12.2.20.0</title>
       <link>https://www.gratissoftwaresite.nl/downloads/syncback-freeware-backup-reservekopie</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/syncback-freeware-backup-reservekopie</guid>
-      <pubDate>10 december 2026</pubDate>
-    </item>
-    <item>
-      <title>RustDesk 1.5.5</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/rustdesk-pc-hulp-op-afstand-remote-desktop</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/rustdesk-pc-hulp-op-afstand-remote-desktop</guid>
-      <pubDate>10 december 2026</pubDate>
-    </item>
-    <item>
-      <title>Blender 5.3.1 LTS</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/blender-3d-animatie-films</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/blender-3d-animatie-films</guid>
       <pubDate>10 december 2026</pubDate>
     </item>
   </channel>

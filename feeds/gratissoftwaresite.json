@@ -1,5 +1,15 @@
 [
     {
+        "title": "Stellarium 26.4",
+        "link": "https://www.gratissoftwaresite.nl/downloads/stellarium-satellietbeelden-bekijken-sterrenkaart-planeten",
+        "pubDate": "29 december 2026"
+    },
+    {
+        "title": "ScreenToGif 2.43.3",
+        "link": "https://www.gratissoftwaresite.nl/downloads/screentogif-schermopnamen-opnemen-video-webcam-gif-whiteboard",
+        "pubDate": "29 december 2026"
+    },
+    {
         "title": "Ente Photos 1.3.73",
         "link": "https://www.gratissoftwaresite.nl/downloads/ente-photos-foto-cloud-online-opslag",
         "pubDate": "28 december 2026"
@@ -482,16 +492,6 @@
     {
         "title": "SyncBack Free 12.2.20.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/syncback-freeware-backup-reservekopie",
-        "pubDate": "10 december 2026"
-    },
-    {
-        "title": "RustDesk 1.5.5",
-        "link": "https://www.gratissoftwaresite.nl/downloads/rustdesk-pc-hulp-op-afstand-remote-desktop",
-        "pubDate": "10 december 2026"
-    },
-    {
-        "title": "Blender 5.3.1 LTS",
-        "link": "https://www.gratissoftwaresite.nl/downloads/blender-3d-animatie-films",
         "pubDate": "10 december 2026"
     }
 ]
