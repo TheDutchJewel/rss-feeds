@@ -1,5 +1,15 @@
 [
   {
+    "title": "ChatGPT updated to 26.1218.14179.",
+    "link": "https://ninite.com/chatgpt/",
+    "pubDate": "Tue, 29 Dec 2026 00:33:12 -0000"
+  },
+  {
+    "title": "Cursor updated to 3.36.17.",
+    "link": "https://ninite.com/cursor/",
+    "pubDate": "Mon, 28 Dec 2026 19:00:04 -0000"
+  },
+  {
     "title": "Claude updated to 20.3155.2.",
     "link": "https://ninite.com/claude/",
     "pubDate": "Mon, 28 Dec 2026 15:36:59 -0000"
@@ -218,10 +228,5 @@
     "title": "Perplexity Comet updated to 158.0.8127.333.",
     "link": "https://ninite.com/perplexitycomet/",
     "pubDate": "Fri, 18 Dec 2026 15:51:55 -0000"
-  },
-  {
-    "title": "Cyberduck updated to 9.7.0.",
-    "link": "https://ninite.com/cyberduck/",
-    "pubDate": "Fri, 18 Dec 2026 15:49:44 -0000"
   }
 ]
