@@ -1,5 +1,20 @@
 [
   {
+    "title": "[UPDATE] XMedia Recode v3.6.4.4",
+    "link": "https://www.portablefreeware.com/?id=1443&ts=1798557603",
+    "pubDate": "Tue, 29 Dec 2026 15:20:03 +0000"
+  },
+  {
+    "title": "[UPDATE] AutoHotkey v2.0.36",
+    "link": "https://www.portablefreeware.com/?id=217&ts=1798557423",
+    "pubDate": "Tue, 29 Dec 2026 15:17:03 +0000"
+  },
+  {
+    "title": "[UPDATE] MiTeC EXE Explorer v4.1.0.0",
+    "link": "https://www.portablefreeware.com/?id=2857&ts=1798557341",
+    "pubDate": "Tue, 29 Dec 2026 15:15:41 +0000"
+  },
+  {
     "title": "[UPDATE] ocenaudio v3.22.5",
     "link": "https://www.portablefreeware.com/?id=2799&ts=1798473541",
     "pubDate": "Mon, 28 Dec 2026 15:59:01 +0000"
@@ -90,7 +105,7 @@
     "pubDate": "Thu, 24 Dec 2026 16:34:26 +0000"
   },
   {
-    "title": "[UPDATE] Rainmeter v5.0.2.5423",
+    "title": "[UPDATE] Rainmeter v5.0.3.5430",
     "link": "https://www.portablefreeware.com/?id=586&ts=1798129996",
     "pubDate": "Thu, 24 Dec 2026 16:33:16 +0000"
   },
@@ -100,7 +115,7 @@
     "pubDate": "Thu, 24 Dec 2026 16:31:48 +0000"
   },
   {
-    "title": "[UPDATE] CudaText 1.242.3.0",
+    "title": "[UPDATE] CudaText 1.242.3.1",
     "link": "https://www.portablefreeware.com/?id=2890&ts=1798129675",
     "pubDate": "Thu, 24 Dec 2026 16:27:55 +0000"
   },
@@ -193,11 +208,6 @@
     "title": "[UPDATE] nomacs v3.22.6",
     "link": "https://www.portablefreeware.com/?id=2983&ts=1797698546",
     "pubDate": "Sat, 19 Dec 2026 16:42:26 +0000"
-  },
-  {
-    "title": "[UPDATE] AutoHotkey v2.0.35",
-    "link": "https://www.portablefreeware.com/?id=217&ts=1797698488",
-    "pubDate": "Sat, 19 Dec 2026 16:41:28 +0000"
   },
   {
     "title": "[UPDATE] MusicBee v3.7.9849",
@@ -488,15 +498,5 @@
     "title": "[UPDATE] WinHTTrack v3.52-0",
     "link": "https://www.portablefreeware.com/?id=70&ts=1796023732",
     "pubDate": "Mon, 30 Nov 2026 07:28:52 +0000"
-  },
-  {
-    "title": "[UPDATE] PrivaZer v5.0.1",
-    "link": "https://www.portablefreeware.com/?id=2350&ts=1795972215",
-    "pubDate": "Sun, 29 Nov 2026 17:10:15 +0000"
-  },
-  {
-    "title": "[NEW] CubicAdventurer v1.07",
-    "link": "https://www.portablefreeware.com/?id=3154&ts=1795944961",
-    "pubDate": "Sun, 29 Nov 2026 09:36:01 +0000"
   }
 ]

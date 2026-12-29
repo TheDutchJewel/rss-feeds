@@ -1,5 +1,20 @@
 [
   {
+    "title": "ScreenToGif 2.43.3",
+    "link": "https://www.computerbase.de/downloads/foto-und-grafik/screentogif/",
+    "pubDate": "2026-12-29T11:00:00.000Z"
+  },
+  {
+    "title": "PowerToys 0.103.3622.0",
+    "link": "https://www.computerbase.de/downloads/systemtools/powertoys/",
+    "pubDate": "2026-12-29T10:59:00.000Z"
+  },
+  {
+    "title": "Evernote 11.49.3",
+    "link": "https://www.computerbase.de/downloads/office/evernote/",
+    "pubDate": "2026-12-29T10:57:00.000Z"
+  },
+  {
     "title": "XMedia Recode 3.6.4.4",
     "link": "https://www.computerbase.de/downloads/audio-und-video/xmedia-recode/",
     "pubDate": "2026-12-28T23:45:00.000Z"
@@ -233,20 +248,5 @@
     "title": "Windows Terminal 1.25.3551.0",
     "link": "https://www.computerbase.de/downloads/systemtools/windows-terminal/",
     "pubDate": "2026-12-22T19:43:00.000Z"
-  },
-  {
-    "title": "AdwCleaner 8.8.2",
-    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/adwcleaner/",
-    "pubDate": "2026-12-22T19:42:00.000Z"
-  },
-  {
-    "title": "Rocket.Chat Server 9.1.2 (Linux)",
-    "link": "https://www.computerbase.de/downloads/kommunikation/rocket.chat/",
-    "pubDate": "2026-12-22T19:42:00.000Z"
-  },
-  {
-    "title": "Nextcloud Client 35.0.7",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/nextcloud/",
-    "pubDate": "2026-12-22T19:41:00.000Z"
   }
 ]

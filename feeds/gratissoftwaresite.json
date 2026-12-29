@@ -1,5 +1,25 @@
 [
     {
+        "title": "Waterfox 6.7.11",
+        "link": "https://www.gratissoftwaresite.nl/downloads/waterfox-web-browser",
+        "pubDate": "29 december 2026"
+    },
+    {
+        "title": "IM-Magic Partition Resizer Free 9.1.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/im-magic-partition-resizer-partitiebeheer-os-migratie",
+        "pubDate": "29 december 2026"
+    },
+    {
+        "title": "KillerPDF 2.0.2",
+        "link": "https://www.gratissoftwaresite.nl/downloads/killerpdf-bewerken-pdf",
+        "pubDate": "29 december 2026"
+    },
+    {
+        "title": "EMDB - Eric's Movie DataBase 6.00",
+        "link": "https://www.gratissoftwaresite.nl/downloads/erics-movie-database-emdb-film-serie-imdb-info-video",
+        "pubDate": "29 december 2026"
+    },
+    {
         "title": "Stellarium 26.4",
         "link": "https://www.gratissoftwaresite.nl/downloads/stellarium-satellietbeelden-bekijken-sterrenkaart-planeten",
         "pubDate": "29 december 2026"
@@ -195,11 +215,6 @@
         "pubDate": "22 december 2026"
     },
     {
-        "title": "KillerPDF 2.0.1",
-        "link": "https://www.gratissoftwaresite.nl/downloads/killerpdf-bewerken-pdf",
-        "pubDate": "22 december 2026"
-    },
-    {
         "title": "Giada 1.6.1",
         "link": "https://www.gratissoftwaresite.nl/downloads/giada-geluidsbewerking-dj-mixen-audio-loops-samples",
         "pubDate": "22 december 2026"
@@ -240,11 +255,6 @@
         "pubDate": "21 december 2026"
     },
     {
-        "title": "IM-Magic Partition Resizer Free 9.0.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/im-magic-partition-resizer-partitiebeheer-os-migratie",
-        "pubDate": "21 december 2026"
-    },
-    {
         "title": "Joplin 3.7.27",
         "link": "https://www.gratissoftwaresite.nl/downloads/joplin-notitie-blok-aantekeningen-takenlijst-sync",
         "pubDate": "21 december 2026"
@@ -258,11 +268,6 @@
         "title": "HandBrake 1.12.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/handbrake-dvd-en-video-conversie",
         "pubDate": "21 december 2026"
-    },
-    {
-        "title": "EMDB - Eric's Movie DataBase 5.42",
-        "link": "https://www.gratissoftwaresite.nl/downloads/erics-movie-database-emdb-film-serie-imdb-info-video",
-        "pubDate": "20 december 2026"
     },
     {
         "title": "Subtitle Edit 5.5.0",
@@ -487,11 +492,6 @@
     {
         "title": "Avast Free Antivirus 26.12",
         "link": "https://www.gratissoftwaresite.nl/downloads/avast-free-anti-virus-virusscanner",
-        "pubDate": "10 december 2026"
-    },
-    {
-        "title": "SyncBack Free 12.2.20.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/syncback-freeware-backup-reservekopie",
         "pubDate": "10 december 2026"
     }
 ]

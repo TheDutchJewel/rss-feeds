@@ -5,6 +5,30 @@
     <link>https://www.gratissoftwaresite.nl/downloads/nieuwe-updates</link>
     <description>Nieuwste software-updates van GratisSoftwareSite</description>
     <item>
+      <title>Waterfox 6.7.11</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/waterfox-web-browser</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/waterfox-web-browser</guid>
+      <pubDate>29 december 2026</pubDate>
+    </item>
+    <item>
+      <title>IM-Magic Partition Resizer Free 9.1.0</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/im-magic-partition-resizer-partitiebeheer-os-migratie</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/im-magic-partition-resizer-partitiebeheer-os-migratie</guid>
+      <pubDate>29 december 2026</pubDate>
+    </item>
+    <item>
+      <title>KillerPDF 2.0.2</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/killerpdf-bewerken-pdf</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/killerpdf-bewerken-pdf</guid>
+      <pubDate>29 december 2026</pubDate>
+    </item>
+    <item>
+      <title>EMDB - Eric's Movie DataBase 6.00</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/erics-movie-database-emdb-film-serie-imdb-info-video</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/erics-movie-database-emdb-film-serie-imdb-info-video</guid>
+      <pubDate>29 december 2026</pubDate>
+    </item>
+    <item>
       <title>Stellarium 26.4</title>
       <link>https://www.gratissoftwaresite.nl/downloads/stellarium-satellietbeelden-bekijken-sterrenkaart-planeten</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/stellarium-satellietbeelden-bekijken-sterrenkaart-planeten</guid>
@@ -239,12 +263,6 @@
       <pubDate>22 december 2026</pubDate>
     </item>
     <item>
-      <title>KillerPDF 2.0.1</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/killerpdf-bewerken-pdf</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/killerpdf-bewerken-pdf</guid>
-      <pubDate>22 december 2026</pubDate>
-    </item>
-    <item>
       <title>Giada 1.6.1</title>
       <link>https://www.gratissoftwaresite.nl/downloads/giada-geluidsbewerking-dj-mixen-audio-loops-samples</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/giada-geluidsbewerking-dj-mixen-audio-loops-samples</guid>
@@ -293,12 +311,6 @@
       <pubDate>21 december 2026</pubDate>
     </item>
     <item>
-      <title>IM-Magic Partition Resizer Free 9.0.0</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/im-magic-partition-resizer-partitiebeheer-os-migratie</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/im-magic-partition-resizer-partitiebeheer-os-migratie</guid>
-      <pubDate>21 december 2026</pubDate>
-    </item>
-    <item>
       <title>Joplin 3.7.27</title>
       <link>https://www.gratissoftwaresite.nl/downloads/joplin-notitie-blok-aantekeningen-takenlijst-sync</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/joplin-notitie-blok-aantekeningen-takenlijst-sync</guid>
@@ -315,12 +327,6 @@
       <link>https://www.gratissoftwaresite.nl/downloads/handbrake-dvd-en-video-conversie</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/handbrake-dvd-en-video-conversie</guid>
       <pubDate>21 december 2026</pubDate>
-    </item>
-    <item>
-      <title>EMDB - Eric's Movie DataBase 5.42</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/erics-movie-database-emdb-film-serie-imdb-info-video</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/erics-movie-database-emdb-film-serie-imdb-info-video</guid>
-      <pubDate>20 december 2026</pubDate>
     </item>
     <item>
       <title>Subtitle Edit 5.5.0</title>
@@ -590,12 +596,6 @@
       <title>Avast Free Antivirus 26.12</title>
       <link>https://www.gratissoftwaresite.nl/downloads/avast-free-anti-virus-virusscanner</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/avast-free-anti-virus-virusscanner</guid>
-      <pubDate>10 december 2026</pubDate>
-    </item>
-    <item>
-      <title>SyncBack Free 12.2.20.0</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/syncback-freeware-backup-reservekopie</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/syncback-freeware-backup-reservekopie</guid>
       <pubDate>10 december 2026</pubDate>
     </item>
   </channel>

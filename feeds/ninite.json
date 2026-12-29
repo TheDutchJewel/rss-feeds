@@ -1,5 +1,15 @@
 [
   {
+    "title": "Evernote updated to 11.49.3.",
+    "link": "https://ninite.com/evernote/",
+    "pubDate": "Tue, 29 Dec 2026 14:06:53 -0000"
+  },
+  {
+    "title": "PowerToys updated to 0.103.3622.0.",
+    "link": "https://ninite.com/powertoys/",
+    "pubDate": "Tue, 29 Dec 2026 14:06:44 -0000"
+  },
+  {
     "title": "Cursor updated to 3.36.19.",
     "link": "https://ninite.com/cursor/",
     "pubDate": "Tue, 29 Dec 2026 05:28:31 -0000"
@@ -218,15 +228,5 @@
     "title": "Discord updated to 1.0.9275.",
     "link": "https://ninite.com/discord/",
     "pubDate": "Fri, 18 Dec 2026 23:10:20 -0000"
-  },
-  {
-    "title": "Edge updated to 159.0.4402.72.",
-    "link": "https://ninite.com/edge/",
-    "pubDate": "Fri, 18 Dec 2026 19:49:19 -0000"
-  },
-  {
-    "title": "Vivaldi updated to 8.3.4191.64.",
-    "link": "https://ninite.com/vivaldi/",
-    "pubDate": "Fri, 18 Dec 2026 19:46:47 -0000"
   }
 ]
