@@ -1,5 +1,60 @@
 [
   {
+    "title": "XnView Classic Portable 2.52.7 (image viewer) Released",
+    "link": "https://portableapps.com/news/2026-12-29--xnview-classic-portable-2.52.7-released",
+    "pubDate": "Tue, 29 Dec 2026 21:13:38 +0000"
+  },
+  {
+    "title": "XnView MP Portable 1.12.4 (image viewer) Released",
+    "link": "https://portableapps.com/news/2026-12-29--xnview-mp-portable-1.12.4-released",
+    "pubDate": "Tue, 29 Dec 2026 20:48:06 +0000"
+  },
+  {
+    "title": "PortableApps.com Platform 30.7: Multilingual Space Saving",
+    "link": "https://portableapps.com/news/2026-12-29--portableapps.com-platform-30.7-released",
+    "pubDate": "Tue, 29 Dec 2026 17:55:22 +0000"
+  },
+  {
+    "title": "QOwnNotes Portable 26.12.11 (markdown note taker) Released",
+    "link": "https://portableapps.com/news/2026-12-29--qownnotes-portable-26.12.11-released",
+    "pubDate": "Tue, 29 Dec 2026 17:35:27 +0000"
+  },
+  {
+    "title": "Password Tech Portable 3.6.1 (secure password generator) Released",
+    "link": "https://portableapps.com/news/2026-12-29--password-tech-portable-3.6.1-released",
+    "pubDate": "Tue, 29 Dec 2026 17:34:22 +0000"
+  },
+  {
+    "title": "Password Safe Portable 3.74.0 (secure password manager) Released",
+    "link": "https://portableapps.com/news/2026-12-29--password-safe-portable-3.74.0-released",
+    "pubDate": "Tue, 29 Dec 2026 17:33:11 +0000"
+  },
+  {
+    "title": "qBittorrent Enhanced Portable 5.3.2.10 (lightweight bittorrent client) Released",
+    "link": "https://portableapps.com/news/2026-12-29--qbittorrent-enhanced-portable-5.3.2.10-released",
+    "pubDate": "Tue, 29 Dec 2026 16:59:09 +0000"
+  },
+  {
+    "title": "Bitcoin Core Portable 32.2 (cryptocurrency) Released",
+    "link": "https://portableapps.com/news/2026-12-29--bitcoin-portable-32.2-released",
+    "pubDate": "Tue, 29 Dec 2026 16:57:28 +0000"
+  },
+  {
+    "title": "PortableApps.com Installer 3.9.28 (portable app packaging) Released",
+    "link": "https://portableapps.com/news/2026-12-29--portableapps.com-installer-3.9.27-released",
+    "pubDate": "Tue, 29 Dec 2026 16:51:19 +0000"
+  },
+  {
+    "title": "Trellix Stinger Portable 26.12.53.2 (common virus remover) Released",
+    "link": "https://portableapps.com/news/2026-12-29--trellix-stinger-portable-26.12.53.2-released",
+    "pubDate": "Tue, 29 Dec 2026 16:46:13 +0000"
+  },
+  {
+    "title": "mssPortable 1.469.20 (Microsoft Safety Scanner antivirus launcher) Released",
+    "link": "https://portableapps.com/news/2026-12-29--mssportable-1.469.20-released",
+    "pubDate": "Tue, 29 Dec 2026 16:41:54 +0000"
+  },
+  {
     "title": "Supermium Portable 150.0.7871.323 R4 (web browser with legacy support) Released",
     "link": "https://portableapps.com/news/2026-12-26--supermium-portable-150.0.7871.323_R4-released",
     "pubDate": "Sat, 26 Dec 2026 19:50:22 +0000"
@@ -18,60 +73,5 @@
     "title": "MicroSIP Portable 3.23.11 (lightweight SIP softphone) Released",
     "link": "https://portableapps.com/news/2026-12-24--microsip-portable-3.23.11-released",
     "pubDate": "Thu, 24 Dec 2026 19:25:30 +0000"
-  },
-  {
-    "title": "OBS Studio Portable 33.0.3 (live streaming and recording) Released",
-    "link": "https://portableapps.com/news/2026-12-23--obs-studio-portable-33.0.3-released",
-    "pubDate": "Wed, 23 Dec 2026 19:16:28 +0000"
-  },
-  {
-    "title": "zmPortable 7.3.0 (virtual meetings, video chat, and screen sharing via Zoom) Released",
-    "link": "https://portableapps.com/news/2026-12-23--zmportable-7.3.0-released",
-    "pubDate": "Wed, 23 Dec 2026 18:01:33 +0000"
-  },
-  {
-    "title": "SeaMonkey, Portable Edition 2.53.25 (internet suite) Released",
-    "link": "https://portableapps.com/news/2026-12-23--seamonkey-portable-2.53.25-released",
-    "pubDate": "Wed, 23 Dec 2026 17:56:05 +0000"
-  },
-  {
-    "title": "Lagrange Portable 2.0.6 (Geminispace Browser) Released",
-    "link": "https://portableapps.com/news/2026-12-23--lagrange-portable-2.0.6-released",
-    "pubDate": "Wed, 23 Dec 2026 05:42:26 +0000"
-  },
-  {
-    "title": "WinSCP Portable 6.7.2 (ftp, sftp, scp client) Released",
-    "link": "https://portableapps.com/news/2026-12-23--winscp-portable-6.7.2-released",
-    "pubDate": "Wed, 23 Dec 2026 05:40:41 +0000"
-  },
-  {
-    "title": "RSS Guard Portable 5.3.1 (RSS/ATOM feed reader) Released",
-    "link": "https://portableapps.com/news/2026-12-23--rss-guard-portable-5.3.1-released",
-    "pubDate": "Wed, 23 Dec 2026 05:39:07 +0000"
-  },
-  {
-    "title": "Opera GX, Portable Edition 142.0.6098.68 (gaming browser) Released",
-    "link": "https://portableapps.com/news/2026-12-23--opera-gx-portable-142.0.6098.68-released",
-    "pubDate": "Wed, 23 Dec 2026 05:38:47 +0000"
-  },
-  {
-    "title": "Opera, Portable Edition 142.0.6098.63 (web browser) Released",
-    "link": "https://portableapps.com/news/2026-12-23--opera-portable-142.0.6098.63-released",
-    "pubDate": "Wed, 23 Dec 2026 05:28:21 +0000"
-  },
-  {
-    "title": "Telegram Desktop Portable 7.5.4 (secure instant messaging) Released",
-    "link": "https://portableapps.com/news/2026-12-22--telegram-desktop-portable-7.5.4-released",
-    "pubDate": "Tue, 22 Dec 2026 23:10:18 +0000"
-  },
-  {
-    "title": "MediaInfo Portable 26.12 (media information utility) Released",
-    "link": "https://portableapps.com/news/2026-12-22--mediainfo-portable-26.12-released",
-    "pubDate": "Tue, 22 Dec 2026 23:08:44 +0000"
-  },
-  {
-    "title": "Thunderbird ESR, Portable Edition 153.9.0 (email client) Released",
-    "link": "https://portableapps.com/news/2026-12-22--thunderbird-portable-esr-153.9.0-released",
-    "pubDate": "Tue, 22 Dec 2026 23:07:17 +0000"
   }
 ]
