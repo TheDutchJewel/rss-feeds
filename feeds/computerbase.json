@@ -1,5 +1,20 @@
 [
   {
+    "title": "OBS Studio 33.1.0",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/obs-studio/",
+    "pubDate": "2026-12-29T23:34:00.000Z"
+  },
+  {
+    "title": "Telegram Desktop 7.6.0",
+    "link": "https://www.computerbase.de/downloads/kommunikation/telegram-desktop/",
+    "pubDate": "2026-12-29T23:33:00.000Z"
+  },
+  {
+    "title": "Monolingual 2.0.5 (macOS)",
+    "link": "https://www.computerbase.de/downloads/systemtools/monolingual/",
+    "pubDate": "2026-12-29T23:32:00.000Z"
+  },
+  {
     "title": "PortableApps.com Platform 30.7",
     "link": "https://www.computerbase.de/downloads/systemtools/portableapps-platform/",
     "pubDate": "2026-12-29T20:01:00.000Z"
@@ -233,20 +248,5 @@
     "title": "NTLite Free 2026.12.13757",
     "link": "https://www.computerbase.de/downloads/systemtools/ntlite-free/",
     "pubDate": "2026-12-23T08:59:00.000Z"
-  },
-  {
-    "title": "Obsidian 1.16.2",
-    "link": "https://www.computerbase.de/downloads/office/obsidian/",
-    "pubDate": "2026-12-22T22:24:00.000Z"
-  },
-  {
-    "title": "Steam 2026-12-22",
-    "link": "https://www.computerbase.de/downloads/games/steam/",
-    "pubDate": "2026-12-22T22:23:00.000Z"
-  },
-  {
-    "title": "Brave 1.101.68",
-    "link": "https://www.computerbase.de/downloads/browser/brave/",
-    "pubDate": "2026-12-22T22:22:00.000Z"
   }
 ]
