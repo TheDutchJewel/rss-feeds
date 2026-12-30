@@ -1,5 +1,25 @@
 [
   {
+    "title": "7-Zip Portable 26.07 (file archiver) Released ",
+    "link": "https://portableapps.com/news/2026-12-30--7-zip-portable-26.07-released",
+    "pubDate": "Wed, 30 Dec 2026 18:33:55 +0000"
+  },
+  {
+    "title": "PortableApps.com Installer 3.9.29 (portable app packaging) Released",
+    "link": "https://portableapps.com/news/2026-12-30--portableapps.com-installer-3.9.29-released",
+    "pubDate": "Wed, 30 Dec 2026 18:30:43 +0000"
+  },
+  {
+    "title": "Zettlr Portable 4.11.1 (modern markdown editor) Released",
+    "link": "https://portableapps.com/news/2026-12-30--zettlr-portable-4.11.1-released",
+    "pubDate": "Wed, 30 Dec 2026 17:58:34 +0000"
+  },
+  {
+    "title": "VeraCrypt Portable 1.26.31 (free disk encryption) Released",
+    "link": "https://portableapps.com/news/2026-12-30--veracrypt-portable-1.26.31-released",
+    "pubDate": "Wed, 30 Dec 2026 17:56:58 +0000"
+  },
+  {
     "title": "XnView Classic Portable 2.52.7 (image viewer) Released",
     "link": "https://portableapps.com/news/2026-12-29--xnview-classic-portable-2.52.7-released",
     "pubDate": "Tue, 29 Dec 2026 21:13:38 +0000"
@@ -53,25 +73,5 @@
     "title": "mssPortable 1.469.20 (Microsoft Safety Scanner antivirus launcher) Released",
     "link": "https://portableapps.com/news/2026-12-29--mssportable-1.469.20-released",
     "pubDate": "Tue, 29 Dec 2026 16:41:54 +0000"
-  },
-  {
-    "title": "Supermium Portable 150.0.7871.323 R4 (web browser with legacy support) Released",
-    "link": "https://portableapps.com/news/2026-12-26--supermium-portable-150.0.7871.323_R4-released",
-    "pubDate": "Sat, 26 Dec 2026 19:50:22 +0000"
-  },
-  {
-    "title": "qBittorrent Portable 5.3.2 (lightweight bittorrent client) Released",
-    "link": "https://portableapps.com/news/2026-12-26--qbittorrent--portable-5.3.2-released",
-    "pubDate": "Sat, 26 Dec 2026 19:48:42 +0000"
-  },
-  {
-    "title": "gVim Portable 9.2.1584 (advanced text editor) Released",
-    "link": "https://portableapps.com/news/2026-12-26--gvim-portable-9.2.1584-released",
-    "pubDate": "Sat, 26 Dec 2026 19:35:03 +0000"
-  },
-  {
-    "title": "MicroSIP Portable 3.23.11 (lightweight SIP softphone) Released",
-    "link": "https://portableapps.com/news/2026-12-24--microsip-portable-3.23.11-released",
-    "pubDate": "Thu, 24 Dec 2026 19:25:30 +0000"
   }
 ]

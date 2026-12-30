@@ -1,5 +1,10 @@
 [
   {
+    "title": "Cursor updated to 3.37.9.",
+    "link": "https://ninite.com/cursor/",
+    "pubDate": "Wed, 30 Dec 2026 21:26:42 -0000"
+  },
+  {
     "title": "7-Zip updated to 26.07.",
     "link": "https://ninite.com/7zip/",
     "pubDate": "Wed, 30 Dec 2026 13:41:59 -0000"
@@ -218,15 +223,5 @@
     "title": "Perplexity Comet updated to 159.0.8154.483.",
     "link": "https://ninite.com/perplexitycomet/",
     "pubDate": "Mon, 21 Dec 2026 13:27:03 -0000"
-  },
-  {
-    "title": "Dropbox updated to 283.4.6250.",
-    "link": "https://ninite.com/dropbox/",
-    "pubDate": "Sat, 19 Dec 2026 22:10:31 -0000"
-  },
-  {
-    "title": "Brave updated to 1.101.67.",
-    "link": "https://ninite.com/brave/",
-    "pubDate": "Sat, 19 Dec 2026 21:49:37 -0000"
   }
 ]
