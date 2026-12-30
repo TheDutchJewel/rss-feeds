@@ -1,5 +1,20 @@
 [
     {
+        "title": "7-Zip 26.07",
+        "link": "https://www.gratissoftwaresite.nl/downloads/7-zip-compressie-unzip",
+        "pubDate": "30 december 2026"
+    },
+    {
+        "title": "ocenaudio 3.22.6",
+        "link": "https://www.gratissoftwaresite.nl/downloads/ocenaudio-geluidsbewerking-mp3-audio-editor",
+        "pubDate": "30 december 2026"
+    },
+    {
+        "title": "Vivaldi 8.3.4191.69",
+        "link": "https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser",
+        "pubDate": "30 december 2026"
+    },
+    {
         "title": "Bitwarden 2026.11.3",
         "link": "https://www.gratissoftwaresite.nl/downloads/bitwarden-wachtwoordbeheerder-online-kluis-versleuteld-privacy",
         "pubDate": "30 december 2026"
@@ -310,11 +325,6 @@
         "pubDate": "19 december 2026"
     },
     {
-        "title": "Vivaldi 8.3.4191.64",
-        "link": "https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser",
-        "pubDate": "19 december 2026"
-    },
-    {
         "title": "Google Chrome 159.0.8154.112/113",
         "link": "https://www.gratissoftwaresite.nl/downloads/google-chrome-internet-web-browser",
         "pubDate": "19 december 2026"
@@ -387,11 +397,6 @@
     {
         "title": "FreeFileSync 14.14",
         "link": "https://www.gratissoftwaresite.nl/downloads/freefilesync-backup-synchronisatie",
-        "pubDate": "16 december 2026"
-    },
-    {
-        "title": "ocenaudio 3.22.4",
-        "link": "https://www.gratissoftwaresite.nl/downloads/ocenaudio-geluidsbewerking-mp3-audio-editor",
         "pubDate": "16 december 2026"
     },
     {
@@ -487,11 +492,6 @@
     {
         "title": "Zorin OS Core 18.2",
         "link": "https://www.gratissoftwaresite.nl/downloads/zorin-os-besturingssysteem-linux",
-        "pubDate": "10 december 2026"
-    },
-    {
-        "title": "Collabora Office Desktop 26.04.6.4",
-        "link": "https://www.gratissoftwaresite.nl/downloads/collabora-office-desktop-kantoorpakket-tekst-spreadsheet-presentatie",
         "pubDate": "10 december 2026"
     }
 ]

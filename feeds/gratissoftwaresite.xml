@@ -5,6 +5,24 @@
     <link>https://www.gratissoftwaresite.nl/downloads/nieuwe-updates</link>
     <description>Nieuwste software-updates van GratisSoftwareSite</description>
     <item>
+      <title>7-Zip 26.07</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/7-zip-compressie-unzip</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/7-zip-compressie-unzip</guid>
+      <pubDate>30 december 2026</pubDate>
+    </item>
+    <item>
+      <title>ocenaudio 3.22.6</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/ocenaudio-geluidsbewerking-mp3-audio-editor</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/ocenaudio-geluidsbewerking-mp3-audio-editor</guid>
+      <pubDate>30 december 2026</pubDate>
+    </item>
+    <item>
+      <title>Vivaldi 8.3.4191.69</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser</guid>
+      <pubDate>30 december 2026</pubDate>
+    </item>
+    <item>
       <title>Bitwarden 2026.11.3</title>
       <link>https://www.gratissoftwaresite.nl/downloads/bitwarden-wachtwoordbeheerder-online-kluis-versleuteld-privacy</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/bitwarden-wachtwoordbeheerder-online-kluis-versleuteld-privacy</guid>
@@ -377,12 +395,6 @@
       <pubDate>19 december 2026</pubDate>
     </item>
     <item>
-      <title>Vivaldi 8.3.4191.64</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/vivaldi-internet-web-browser</guid>
-      <pubDate>19 december 2026</pubDate>
-    </item>
-    <item>
       <title>Google Chrome 159.0.8154.112/113</title>
       <link>https://www.gratissoftwaresite.nl/downloads/google-chrome-internet-web-browser</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/google-chrome-internet-web-browser</guid>
@@ -470,12 +482,6 @@
       <title>FreeFileSync 14.14</title>
       <link>https://www.gratissoftwaresite.nl/downloads/freefilesync-backup-synchronisatie</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/freefilesync-backup-synchronisatie</guid>
-      <pubDate>16 december 2026</pubDate>
-    </item>
-    <item>
-      <title>ocenaudio 3.22.4</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/ocenaudio-geluidsbewerking-mp3-audio-editor</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/ocenaudio-geluidsbewerking-mp3-audio-editor</guid>
       <pubDate>16 december 2026</pubDate>
     </item>
     <item>
@@ -590,12 +596,6 @@
       <title>Zorin OS Core 18.2</title>
       <link>https://www.gratissoftwaresite.nl/downloads/zorin-os-besturingssysteem-linux</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/zorin-os-besturingssysteem-linux</guid>
-      <pubDate>10 december 2026</pubDate>
-    </item>
-    <item>
-      <title>Collabora Office Desktop 26.04.6.4</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/collabora-office-desktop-kantoorpakket-tekst-spreadsheet-presentatie</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/collabora-office-desktop-kantoorpakket-tekst-spreadsheet-presentatie</guid>
       <pubDate>10 december 2026</pubDate>
     </item>
   </channel>

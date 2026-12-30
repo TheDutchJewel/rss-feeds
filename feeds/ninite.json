@@ -1,5 +1,15 @@
 [
   {
+    "title": "7-Zip updated to 26.07.",
+    "link": "https://ninite.com/7zip/",
+    "pubDate": "Wed, 30 Dec 2026 13:41:59 -0000"
+  },
+  {
+    "title": "OBS Studio updated to 33.1.0.",
+    "link": "https://ninite.com/obsstudio/",
+    "pubDate": "Wed, 30 Dec 2026 13:41:53 -0000"
+  },
+  {
     "title": "Vivaldi updated to 8.3.4191.69.",
     "link": "https://ninite.com/vivaldi/",
     "pubDate": "Wed, 30 Dec 2026 09:23:12 -0000"
@@ -218,20 +228,5 @@
     "title": "Brave updated to 1.101.67.",
     "link": "https://ninite.com/brave/",
     "pubDate": "Sat, 19 Dec 2026 21:49:37 -0000"
-  },
-  {
-    "title": "Microsoft Copilot updated to 159.0.4402.72.",
-    "link": "https://ninite.com/microsoftcopilot/",
-    "pubDate": "Sat, 19 Dec 2026 13:19:35 -0000"
-  },
-  {
-    "title": "WhatsApp updated to 2.2649.103.",
-    "link": "https://ninite.com/whatsapp/",
-    "pubDate": "Sat, 19 Dec 2026 13:19:22 -0000"
-  },
-  {
-    "title": "Edge WebView2 updated to 159.0.4402.72.",
-    "link": "https://ninite.com/edgewebview2/",
-    "pubDate": "Sat, 19 Dec 2026 13:18:43 -0000"
   }
 ]

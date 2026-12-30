@@ -1,5 +1,45 @@
 [
   {
+    "title": "RoboForm 10.0.5",
+    "link": "https://www.computerbase.de/downloads/sicherheit/passwortmanager/roboform/",
+    "pubDate": "2026-12-30T16:57:00.000Z"
+  },
+  {
+    "title": "mIRC 7.86.1904 Beta",
+    "link": "https://www.computerbase.de/downloads/kommunikation/mirc/",
+    "pubDate": "2026-12-30T14:38:00.000Z"
+  },
+  {
+    "title": "EMDB (Eric's Movie Database) 6.0.1",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/emdb-erics-movie-database/",
+    "pubDate": "2026-12-30T14:35:00.000Z"
+  },
+  {
+    "title": "Duplicati 2.4.2.2 Beta",
+    "link": "https://www.computerbase.de/downloads/sicherheit/backup/duplicati/",
+    "pubDate": "2026-12-30T11:15:00.000Z"
+  },
+  {
+    "title": "Bandizip 8.04 Beta 7",
+    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
+    "pubDate": "2026-12-30T11:13:00.000Z"
+  },
+  {
+    "title": "foobar2000 v2.26.6 preview 2026-12-29",
+    "link": "https://www.computerbase.de/downloads/audio-und-video/foobar2000/",
+    "pubDate": "2026-12-30T11:12:00.000Z"
+  },
+  {
+    "title": "Vivaldi 8.3 Build 4191.69",
+    "link": "https://www.computerbase.de/downloads/browser/vivaldi/",
+    "pubDate": "2026-12-30T11:11:00.000Z"
+  },
+  {
+    "title": "7-Zip 26.07",
+    "link": "https://www.computerbase.de/downloads/office/packprogramme/7-zip/",
+    "pubDate": "2026-12-30T11:09:00.000Z"
+  },
+  {
     "title": "OBS Studio 33.1.0",
     "link": "https://www.computerbase.de/downloads/audio-und-video/obs-studio/",
     "pubDate": "2026-12-29T23:34:00.000Z"
@@ -93,16 +133,6 @@
     "title": "Dropbox 284.3.5285 Beta",
     "link": "https://www.computerbase.de/downloads/office/dateimanager/dropbox/",
     "pubDate": "2026-12-28T11:29:00.000Z"
-  },
-  {
-    "title": "EMDB (Eric's Movie Database) 6.0.0",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/emdb-erics-movie-database/",
-    "pubDate": "2026-12-28T10:16:00.000Z"
-  },
-  {
-    "title": "Bandizip 8.04 Beta 5",
-    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
-    "pubDate": "2026-12-28T10:01:00.000Z"
   },
   {
     "title": "Wipe 2615.00",
@@ -218,35 +248,5 @@
     "title": "XMPlay 4.2",
     "link": "https://www.computerbase.de/downloads/audio-und-video/xmplay/",
     "pubDate": "2026-12-23T18:01:00.000Z"
-  },
-  {
-    "title": "NirLauncher 1.30.28",
-    "link": "https://www.computerbase.de/downloads/systemtools/nirlauncher/",
-    "pubDate": "2026-12-23T11:18:00.000Z"
-  },
-  {
-    "title": "Linux Kernel 7.3.11 (Linux)",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/linux-kernel/",
-    "pubDate": "2026-12-23T10:35:00.000Z"
-  },
-  {
-    "title": "Linux Kernel 6.18.71 (Linux)",
-    "link": "https://www.computerbase.de/downloads/betriebssysteme/linux-kernel/",
-    "pubDate": "2026-12-23T10:34:00.000Z"
-  },
-  {
-    "title": "Malwarebytes 5.8.3.43",
-    "link": "https://www.computerbase.de/downloads/sicherheit/antimalware/malwarebytes/",
-    "pubDate": "2026-12-23T10:28:00.000Z"
-  },
-  {
-    "title": "Everything 1.5.0.1427 Beta",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/everything/",
-    "pubDate": "2026-12-23T08:59:00.000Z"
-  },
-  {
-    "title": "NTLite Free 2026.12.13757",
-    "link": "https://www.computerbase.de/downloads/systemtools/ntlite-free/",
-    "pubDate": "2026-12-23T08:59:00.000Z"
   }
 ]
