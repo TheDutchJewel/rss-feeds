@@ -5,6 +5,18 @@
     <link>https://www.gratissoftwaresite.nl/downloads/nieuwe-updates</link>
     <description>Nieuwste software-updates van GratisSoftwareSite</description>
     <item>
+      <title>Bitwarden 2026.11.3</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/bitwarden-wachtwoordbeheerder-online-kluis-versleuteld-privacy</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/bitwarden-wachtwoordbeheerder-online-kluis-versleuteld-privacy</guid>
+      <pubDate>30 december 2026</pubDate>
+    </item>
+    <item>
+      <title>OBS Studio 33.1.0</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/obs-studio-schermopnamen-opnemen-streamen-video-webcam</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/obs-studio-schermopnamen-opnemen-streamen-video-webcam</guid>
+      <pubDate>30 december 2026</pubDate>
+    </item>
+    <item>
       <title>Waterfox 6.7.11</title>
       <link>https://www.gratissoftwaresite.nl/downloads/waterfox-web-browser</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/waterfox-web-browser</guid>
@@ -545,12 +557,6 @@
       <pubDate>11 december 2026</pubDate>
     </item>
     <item>
-      <title>Bitwarden 2026.11.1</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/bitwarden-wachtwoordbeheerder-online-kluis-versleuteld-privacy</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/bitwarden-wachtwoordbeheerder-online-kluis-versleuteld-privacy</guid>
-      <pubDate>11 december 2026</pubDate>
-    </item>
-    <item>
       <title>Prey 1.13.45</title>
       <link>https://www.gratissoftwaresite.nl/downloads/prey-pc-beveiliging-anti-diefstal-laptop-smartphone</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/prey-pc-beveiliging-anti-diefstal-laptop-smartphone</guid>
@@ -590,12 +596,6 @@
       <title>Collabora Office Desktop 26.04.6.4</title>
       <link>https://www.gratissoftwaresite.nl/downloads/collabora-office-desktop-kantoorpakket-tekst-spreadsheet-presentatie</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/collabora-office-desktop-kantoorpakket-tekst-spreadsheet-presentatie</guid>
-      <pubDate>10 december 2026</pubDate>
-    </item>
-    <item>
-      <title>Avast Free Antivirus 26.12</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/avast-free-anti-virus-virusscanner</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/avast-free-anti-virus-virusscanner</guid>
       <pubDate>10 december 2026</pubDate>
     </item>
   </channel>
