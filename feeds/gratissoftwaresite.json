@@ -1,5 +1,20 @@
 [
     {
+        "title": "Calibre 9.22.0",
+        "link": "https://www.gratissoftwaresite.nl/downloads/calibre-e-book-reader-epub-mobi-pdf",
+        "pubDate": "1 januari 2027"
+    },
+    {
+        "title": "EndeavourOS 2026.12.28",
+        "link": "https://www.gratissoftwaresite.nl/downloads/endeavouros-besturingssysteem-linux",
+        "pubDate": "1 januari 2027"
+    },
+    {
+        "title": "foobar2000 2.26.6",
+        "link": "https://www.gratissoftwaresite.nl/downloads/foobar2000-muziekspeler-mp3",
+        "pubDate": "1 januari 2027"
+    },
+    {
         "title": "EMDB - Eric's Movie DataBase 6.01",
         "link": "https://www.gratissoftwaresite.nl/downloads/erics-movie-database-emdb-film-serie-imdb-info-video",
         "pubDate": "31 december 2026"
@@ -205,11 +220,6 @@
         "pubDate": "23 december 2026"
     },
     {
-        "title": "foobar2000 2.26.5",
-        "link": "https://www.gratissoftwaresite.nl/downloads/foobar2000-muziekspeler-mp3",
-        "pubDate": "23 december 2026"
-    },
-    {
         "title": "LibreOffice 26.8.4",
         "link": "https://www.gratissoftwaresite.nl/downloads/libreoffice-kantoorpakket-writer-calc-impress-draw-math",
         "pubDate": "23 december 2026"
@@ -312,11 +322,6 @@
     {
         "title": "Trilium 0.108.1",
         "link": "https://www.gratissoftwaresite.nl/downloads/trilium-notes-notities-aantekeningen",
-        "pubDate": "19 december 2026"
-    },
-    {
-        "title": "Calibre 9.21.0",
-        "link": "https://www.gratissoftwaresite.nl/downloads/calibre-e-book-reader-epub-mobi-pdf",
         "pubDate": "19 december 2026"
     },
     {
@@ -488,10 +493,5 @@
         "title": "GeekUninstaller 1.6.1.201",
         "link": "https://www.gratissoftwaresite.nl/downloads/geekuninstaller-werktuigen-de-installatie-software-verwijderen",
         "pubDate": "11 december 2026"
-    },
-    {
-        "title": "Zorin OS Core 18.2",
-        "link": "https://www.gratissoftwaresite.nl/downloads/zorin-os-besturingssysteem-linux",
-        "pubDate": "10 december 2026"
     }
 ]

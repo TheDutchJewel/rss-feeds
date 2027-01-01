@@ -5,6 +5,24 @@
     <link>https://www.gratissoftwaresite.nl/downloads/nieuwe-updates</link>
     <description>Nieuwste software-updates van GratisSoftwareSite</description>
     <item>
+      <title>Calibre 9.22.0</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/calibre-e-book-reader-epub-mobi-pdf</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/calibre-e-book-reader-epub-mobi-pdf</guid>
+      <pubDate>1 januari 2027</pubDate>
+    </item>
+    <item>
+      <title>EndeavourOS 2026.12.28</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/endeavouros-besturingssysteem-linux</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/endeavouros-besturingssysteem-linux</guid>
+      <pubDate>1 januari 2027</pubDate>
+    </item>
+    <item>
+      <title>foobar2000 2.26.6</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/foobar2000-muziekspeler-mp3</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/foobar2000-muziekspeler-mp3</guid>
+      <pubDate>1 januari 2027</pubDate>
+    </item>
+    <item>
       <title>EMDB - Eric's Movie DataBase 6.01</title>
       <link>https://www.gratissoftwaresite.nl/downloads/erics-movie-database-emdb-film-serie-imdb-info-video</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/erics-movie-database-emdb-film-serie-imdb-info-video</guid>
@@ -251,12 +269,6 @@
       <pubDate>23 december 2026</pubDate>
     </item>
     <item>
-      <title>foobar2000 2.26.5</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/foobar2000-muziekspeler-mp3</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/foobar2000-muziekspeler-mp3</guid>
-      <pubDate>23 december 2026</pubDate>
-    </item>
-    <item>
       <title>LibreOffice 26.8.4</title>
       <link>https://www.gratissoftwaresite.nl/downloads/libreoffice-kantoorpakket-writer-calc-impress-draw-math</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/libreoffice-kantoorpakket-writer-calc-impress-draw-math</guid>
@@ -380,12 +392,6 @@
       <title>Trilium 0.108.1</title>
       <link>https://www.gratissoftwaresite.nl/downloads/trilium-notes-notities-aantekeningen</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/trilium-notes-notities-aantekeningen</guid>
-      <pubDate>19 december 2026</pubDate>
-    </item>
-    <item>
-      <title>Calibre 9.21.0</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/calibre-e-book-reader-epub-mobi-pdf</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/calibre-e-book-reader-epub-mobi-pdf</guid>
       <pubDate>19 december 2026</pubDate>
     </item>
     <item>
@@ -591,12 +597,6 @@
       <link>https://www.gratissoftwaresite.nl/downloads/geekuninstaller-werktuigen-de-installatie-software-verwijderen</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/geekuninstaller-werktuigen-de-installatie-software-verwijderen</guid>
       <pubDate>11 december 2026</pubDate>
-    </item>
-    <item>
-      <title>Zorin OS Core 18.2</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/zorin-os-besturingssysteem-linux</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/zorin-os-besturingssysteem-linux</guid>
-      <pubDate>10 december 2026</pubDate>
     </item>
   </channel>
 </rss>
