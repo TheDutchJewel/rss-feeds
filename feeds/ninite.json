@@ -1,5 +1,15 @@
 [
   {
+    "title": "WinDirStat updated to 2.10.9.2581.",
+    "link": "https://ninite.com/windirstat/",
+    "pubDate": "Fri, 01 Jan 2027 20:01:47 -0000"
+  },
+  {
+    "title": "Cursor updated to 3.37.16.",
+    "link": "https://ninite.com/cursor/",
+    "pubDate": "Fri, 01 Jan 2027 17:02:58 -0000"
+  },
+  {
     "title": "foobar2000 updated to 2.26.6.",
     "link": "https://ninite.com/foobar/",
     "pubDate": "Thu, 31 Dec 2026 23:46:09 -0000"
@@ -183,15 +193,5 @@
     "title": "Opera Chromium updated to 142.0.6098.63.",
     "link": "https://ninite.com/operaChromium/",
     "pubDate": "Tue, 22 Dec 2026 09:37:20 -0000"
-  },
-  {
-    "title": "Edge WebView2 updated to 159.0.4402.78.",
-    "link": "https://ninite.com/edgewebview2/",
-    "pubDate": "Mon, 21 Dec 2026 21:44:43 -0000"
-  },
-  {
-    "title": "Unity Hub updated to 4.0.4.",
-    "link": "https://ninite.com/unityhub/",
-    "pubDate": "Mon, 21 Dec 2026 21:44:18 -0000"
   }
 ]

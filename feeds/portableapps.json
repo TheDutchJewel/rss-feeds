@@ -1,5 +1,10 @@
 [
   {
+    "title": "LibreOffice Portable 26.8.4 (complete office suite) Released",
+    "link": "https://portableapps.com/news/2027-01-01--libreoffice-portable-26.8.4-released",
+    "pubDate": "Fri, 01 Jan 2027 20:12:40 +0000"
+  },
+  {
     "title": "PortableApps.com AppCompactor 3.25 (shrink portable apps) Released",
     "link": "https://portableapps.com/news/2026-12-31--portableapps.com-appcompactor-3.25-released",
     "pubDate": "Thu, 31 Dec 2026 22:13:43 +0000"
@@ -68,10 +73,5 @@
     "title": "PortableApps.com Installer 3.9.28 (portable app packaging) Released",
     "link": "https://portableapps.com/news/2026-12-29--portableapps.com-installer-3.9.27-released",
     "pubDate": "Tue, 29 Dec 2026 16:51:19 +0000"
-  },
-  {
-    "title": "Trellix Stinger Portable 26.12.53.2 (common virus remover) Released",
-    "link": "https://portableapps.com/news/2026-12-29--trellix-stinger-portable-26.12.53.2-released",
-    "pubDate": "Tue, 29 Dec 2026 16:46:13 +0000"
   }
 ]
