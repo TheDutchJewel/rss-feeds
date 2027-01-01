@@ -1,5 +1,10 @@
 [
   {
+    "title": "foobar2000 updated to 2.26.6.",
+    "link": "https://ninite.com/foobar/",
+    "pubDate": "Thu, 31 Dec 2026 23:46:09 -0000"
+  },
+  {
     "title": "Claude updated to 20.12914.0.",
     "link": "https://ninite.com/claude/",
     "pubDate": "Thu, 31 Dec 2026 18:50:52 -0000"
@@ -208,10 +213,5 @@
     "title": "draw.io updated to 33.0.6.",
     "link": "https://ninite.com/drawio/",
     "pubDate": "Mon, 21 Dec 2026 13:28:00 -0000"
-  },
-  {
-    "title": "NVDA updated to 2026.3.3.",
-    "link": "https://ninite.com/nvda/",
-    "pubDate": "Mon, 21 Dec 2026 13:27:53 -0000"
   }
 ]

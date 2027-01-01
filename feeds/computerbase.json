@@ -1,5 +1,20 @@
 [
   {
+    "title": "Rainmeter 5.0.4",
+    "link": "https://www.computerbase.de/downloads/systemtools/rainmeter/",
+    "pubDate": "2026-12-31T23:35:00.000Z"
+  },
+  {
+    "title": "openSeaChest 26.12.0",
+    "link": "https://www.computerbase.de/downloads/systemtools/festplatten/openseachest/",
+    "pubDate": "2026-12-31T21:09:00.000Z"
+  },
+  {
+    "title": "Rocket.Chat Server 9.1.3 (Linux)",
+    "link": "https://www.computerbase.de/downloads/kommunikation/rocket.chat/",
+    "pubDate": "2026-12-31T20:18:00.000Z"
+  },
+  {
     "title": "foobar2000 v2.26.6",
     "link": "https://www.computerbase.de/downloads/audio-und-video/foobar2000/",
     "pubDate": "2026-12-31T14:38:00.000Z"
@@ -140,11 +155,6 @@
     "pubDate": "2026-12-28T20:38:00.000Z"
   },
   {
-    "title": "Rainmeter 5.0.3",
-    "link": "https://www.computerbase.de/downloads/systemtools/rainmeter/",
-    "pubDate": "2026-12-28T20:37:00.000Z"
-  },
-  {
     "title": "Ocenaudio 3.22.6",
     "link": "https://www.computerbase.de/downloads/audio-und-video/ocenaudio/",
     "pubDate": "2026-12-28T20:36:00.000Z"
@@ -178,50 +188,5 @@
     "title": "LibreCAD 2.2.1.7",
     "link": "https://www.computerbase.de/downloads/foto-und-grafik/librecad/",
     "pubDate": "2026-12-25T22:20:00.000Z"
-  },
-  {
-    "title": "MediaMonkey 2027.0.0.3540 Beta",
-    "link": "https://www.computerbase.de/downloads/audio-und-video/mediamonkey/",
-    "pubDate": "2026-12-24T23:28:00.000Z"
-  },
-  {
-    "title": "CrystalDiskMark 9.0.4",
-    "link": "https://www.computerbase.de/downloads/benchmarks/crystaldiskmark/",
-    "pubDate": "2026-12-24T23:27:00.000Z"
-  },
-  {
-    "title": "qBittorrent 5.3.2",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/qbittorrent/",
-    "pubDate": "2026-12-24T20:46:00.000Z"
-  },
-  {
-    "title": "jv16 PowerTools 9.0.0.1594",
-    "link": "https://www.computerbase.de/downloads/systemtools/jv16-powertools/",
-    "pubDate": "2026-12-24T20:45:00.000Z"
-  },
-  {
-    "title": "CrystalDiskInfo 9.9.6",
-    "link": "https://www.computerbase.de/downloads/systemtools/festplatten/crystaldiskinfo/",
-    "pubDate": "2026-12-24T20:44:00.000Z"
-  },
-  {
-    "title": "Playnite 10.68",
-    "link": "https://www.computerbase.de/downloads/games/playnite/",
-    "pubDate": "2026-12-24T20:43:00.000Z"
-  },
-  {
-    "title": "2FAGuard 1.9.0",
-    "link": "https://www.computerbase.de/downloads/sicherheit/2faguard/",
-    "pubDate": "2026-12-24T20:36:00.000Z"
-  },
-  {
-    "title": "pdfFactory 9.40",
-    "link": "https://www.computerbase.de/downloads/office/pdf/pdffactory/",
-    "pubDate": "2026-12-24T20:35:00.000Z"
-  },
-  {
-    "title": "Fan Control V291",
-    "link": "https://www.computerbase.de/downloads/systemtools/fan-control/",
-    "pubDate": "2026-12-24T20:34:00.000Z"
   }
 ]
