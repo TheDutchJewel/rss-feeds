@@ -5,6 +5,12 @@
     <link>https://www.gratissoftwaresite.nl/downloads/nieuwe-updates</link>
     <description>Nieuwste software-updates van GratisSoftwareSite</description>
     <item>
+      <title>Ladybird 2026.53.2</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/ladybird-web-browser</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/ladybird-web-browser</guid>
+      <pubDate>2 januari 2027</pubDate>
+    </item>
+    <item>
       <title>WinDirStat 2.9.10</title>
       <link>https://www.gratissoftwaresite.nl/downloads/windirstat-werktuig-tools-schijfruimte</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/windirstat-werktuig-tools-schijfruimte</guid>
@@ -590,12 +596,6 @@
       <title>Prey 1.13.45</title>
       <link>https://www.gratissoftwaresite.nl/downloads/prey-pc-beveiliging-anti-diefstal-laptop-smartphone</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/prey-pc-beveiliging-anti-diefstal-laptop-smartphone</guid>
-      <pubDate>11 december 2026</pubDate>
-    </item>
-    <item>
-      <title>Adobe Reader 26.003.22210</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/reader-pdf-bekijken</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/reader-pdf-bekijken</guid>
       <pubDate>11 december 2026</pubDate>
     </item>
   </channel>

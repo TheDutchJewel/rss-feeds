@@ -1,5 +1,40 @@
 [
   {
+    "title": "SmartFTP 11.0.4001.0",
+    "link": "https://www.computerbase.de/downloads/office/dateitransfer/smartftp/",
+    "pubDate": "2027-01-02T14:03:00.000Z"
+  },
+  {
+    "title": "Dropbox 284.3.5321 Beta",
+    "link": "https://www.computerbase.de/downloads/office/dateimanager/dropbox/",
+    "pubDate": "2027-01-02T13:36:00.000Z"
+  },
+  {
+    "title": "HyperSnap 10.5.10",
+    "link": "https://www.computerbase.de/downloads/foto-und-grafik/hypersnap/",
+    "pubDate": "2027-01-02T10:30:00.000Z"
+  },
+  {
+    "title": "mIRC 7.86.1955 Beta",
+    "link": "https://www.computerbase.de/downloads/kommunikation/mirc/",
+    "pubDate": "2027-01-02T10:30:00.000Z"
+  },
+  {
+    "title": "Bandizip 8.04 Beta 9",
+    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
+    "pubDate": "2027-01-02T10:29:00.000Z"
+  },
+  {
+    "title": "PeaZip 11.6.0",
+    "link": "https://www.computerbase.de/downloads/office/packprogramme/peazip/",
+    "pubDate": "2027-01-02T10:28:00.000Z"
+  },
+  {
+    "title": "Viddly 7.6.1",
+    "link": "https://www.computerbase.de/downloads/office/dateitransfer/viddly/",
+    "pubDate": "2027-01-02T10:27:00.000Z"
+  },
+  {
     "title": "Joplin 3.7.28",
     "link": "https://www.computerbase.de/downloads/office/joplin/",
     "pubDate": "2027-01-01T22:25:00.000Z"
@@ -60,11 +95,6 @@
     "pubDate": "2026-12-31T14:30:00.000Z"
   },
   {
-    "title": "Viddly 7.6.0",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/viddly/",
-    "pubDate": "2026-12-31T14:21:00.000Z"
-  },
-  {
     "title": "FastStone Capture 11.4",
     "link": "https://www.computerbase.de/downloads/foto-und-grafik/faststone-capture/",
     "pubDate": "2026-12-31T10:08:00.000Z"
@@ -90,11 +120,6 @@
     "pubDate": "2026-12-30T16:57:00.000Z"
   },
   {
-    "title": "mIRC 7.86.1904 Beta",
-    "link": "https://www.computerbase.de/downloads/kommunikation/mirc/",
-    "pubDate": "2026-12-30T14:38:00.000Z"
-  },
-  {
     "title": "EMDB (Eric's Movie Database) 6.0.1",
     "link": "https://www.computerbase.de/downloads/audio-und-video/emdb-erics-movie-database/",
     "pubDate": "2026-12-30T14:35:00.000Z"
@@ -103,11 +128,6 @@
     "title": "Duplicati 2.4.2.2 Beta",
     "link": "https://www.computerbase.de/downloads/sicherheit/backup/duplicati/",
     "pubDate": "2026-12-30T11:15:00.000Z"
-  },
-  {
-    "title": "Bandizip 8.04 Beta 7",
-    "link": "https://www.computerbase.de/downloads/office/packprogramme/bandizip/",
-    "pubDate": "2026-12-30T11:13:00.000Z"
   },
   {
     "title": "Vivaldi 8.3 Build 4191.69",
@@ -138,11 +158,6 @@
     "title": "PortableApps.com Platform 30.7",
     "link": "https://www.computerbase.de/downloads/systemtools/portableapps-platform/",
     "pubDate": "2026-12-29T20:01:00.000Z"
-  },
-  {
-    "title": "SmartFTP 10.0 Build 3342",
-    "link": "https://www.computerbase.de/downloads/office/dateitransfer/smartftp/",
-    "pubDate": "2026-12-29T20:00:00.000Z"
   },
   {
     "title": "HWMonitor 1.69",
@@ -198,11 +213,6 @@
     "title": "Free Download Manager 6.38.0 Build 7290",
     "link": "https://www.computerbase.de/downloads/office/dateitransfer/free-download-manager/",
     "pubDate": "2026-12-28T17:14:00.000Z"
-  },
-  {
-    "title": "Dropbox 284.3.5285 Beta",
-    "link": "https://www.computerbase.de/downloads/office/dateimanager/dropbox/",
-    "pubDate": "2026-12-28T11:29:00.000Z"
   },
   {
     "title": "Wipe 2615.00",
