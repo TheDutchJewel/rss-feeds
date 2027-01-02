@@ -1,5 +1,25 @@
 [
     {
+        "title": "WinDirStat 2.9.10",
+        "link": "https://www.gratissoftwaresite.nl/downloads/windirstat-werktuig-tools-schijfruimte",
+        "pubDate": "2 januari 2027"
+    },
+    {
+        "title": "Joplin 3.7.28",
+        "link": "https://www.gratissoftwaresite.nl/downloads/joplin-notitie-blok-aantekeningen-takenlijst-sync",
+        "pubDate": "2 januari 2027"
+    },
+    {
+        "title": "macOS 27.3.1 & 26.7....",
+        "link": "https://www.gratissoftwaresite.nl/downloads/macos-besturingssysteem",
+        "pubDate": "2 januari 2027"
+    },
+    {
+        "title": "iOS en iPadOS 27.3.1 & 26.7....",
+        "link": "https://www.gratissoftwaresite.nl/downloads/ios-mobiel-besturingssysteem-os-iphone",
+        "pubDate": "2 januari 2027"
+    },
+    {
         "title": "Calibre 9.22.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/calibre-e-book-reader-epub-mobi-pdf",
         "pubDate": "1 januari 2027"
@@ -295,11 +315,6 @@
         "pubDate": "21 december 2026"
     },
     {
-        "title": "Joplin 3.7.27",
-        "link": "https://www.gratissoftwaresite.nl/downloads/joplin-notitie-blok-aantekeningen-takenlijst-sync",
-        "pubDate": "21 december 2026"
-    },
-    {
         "title": "WinScript 3.2.0",
         "link": "https://www.gratissoftwaresite.nl/downloads/winscript-tweaks-werktuigen-optimalisatie",
         "pubDate": "21 december 2026"
@@ -477,21 +492,6 @@
     {
         "title": "Adobe Reader 26.003.22210",
         "link": "https://www.gratissoftwaresite.nl/downloads/reader-pdf-bekijken",
-        "pubDate": "11 december 2026"
-    },
-    {
-        "title": "FreeCAD 26.3",
-        "link": "https://www.gratissoftwaresite.nl/downloads/freecad-grafische-vormgeving-3d-modelling-computer-aided-design-ontwerp-tekenen",
-        "pubDate": "11 december 2026"
-    },
-    {
-        "title": "PhotoCraft 0.24.6",
-        "link": "https://www.gratissoftwaresite.nl/downloads/photocraft-fotobewerking",
-        "pubDate": "11 december 2026"
-    },
-    {
-        "title": "GeekUninstaller 1.6.1.201",
-        "link": "https://www.gratissoftwaresite.nl/downloads/geekuninstaller-werktuigen-de-installatie-software-verwijderen",
         "pubDate": "11 december 2026"
     }
 ]

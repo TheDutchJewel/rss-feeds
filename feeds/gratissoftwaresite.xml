@@ -5,6 +5,30 @@
     <link>https://www.gratissoftwaresite.nl/downloads/nieuwe-updates</link>
     <description>Nieuwste software-updates van GratisSoftwareSite</description>
     <item>
+      <title>WinDirStat 2.9.10</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/windirstat-werktuig-tools-schijfruimte</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/windirstat-werktuig-tools-schijfruimte</guid>
+      <pubDate>2 januari 2027</pubDate>
+    </item>
+    <item>
+      <title>Joplin 3.7.28</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/joplin-notitie-blok-aantekeningen-takenlijst-sync</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/joplin-notitie-blok-aantekeningen-takenlijst-sync</guid>
+      <pubDate>2 januari 2027</pubDate>
+    </item>
+    <item>
+      <title>macOS 27.3.1  26.7....</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/macos-besturingssysteem</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/macos-besturingssysteem</guid>
+      <pubDate>2 januari 2027</pubDate>
+    </item>
+    <item>
+      <title>iOS en iPadOS 27.3.1  26.7....</title>
+      <link>https://www.gratissoftwaresite.nl/downloads/ios-mobiel-besturingssysteem-os-iphone</link>
+      <guid>https://www.gratissoftwaresite.nl/downloads/ios-mobiel-besturingssysteem-os-iphone</guid>
+      <pubDate>2 januari 2027</pubDate>
+    </item>
+    <item>
       <title>Calibre 9.22.0</title>
       <link>https://www.gratissoftwaresite.nl/downloads/calibre-e-book-reader-epub-mobi-pdf</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/calibre-e-book-reader-epub-mobi-pdf</guid>
@@ -359,12 +383,6 @@
       <pubDate>21 december 2026</pubDate>
     </item>
     <item>
-      <title>Joplin 3.7.27</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/joplin-notitie-blok-aantekeningen-takenlijst-sync</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/joplin-notitie-blok-aantekeningen-takenlijst-sync</guid>
-      <pubDate>21 december 2026</pubDate>
-    </item>
-    <item>
       <title>WinScript 3.2.0</title>
       <link>https://www.gratissoftwaresite.nl/downloads/winscript-tweaks-werktuigen-optimalisatie</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/winscript-tweaks-werktuigen-optimalisatie</guid>
@@ -578,24 +596,6 @@
       <title>Adobe Reader 26.003.22210</title>
       <link>https://www.gratissoftwaresite.nl/downloads/reader-pdf-bekijken</link>
       <guid>https://www.gratissoftwaresite.nl/downloads/reader-pdf-bekijken</guid>
-      <pubDate>11 december 2026</pubDate>
-    </item>
-    <item>
-      <title>FreeCAD 26.3</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/freecad-grafische-vormgeving-3d-modelling-computer-aided-design-ontwerp-tekenen</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/freecad-grafische-vormgeving-3d-modelling-computer-aided-design-ontwerp-tekenen</guid>
-      <pubDate>11 december 2026</pubDate>
-    </item>
-    <item>
-      <title>PhotoCraft 0.24.6</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/photocraft-fotobewerking</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/photocraft-fotobewerking</guid>
-      <pubDate>11 december 2026</pubDate>
-    </item>
-    <item>
-      <title>GeekUninstaller 1.6.1.201</title>
-      <link>https://www.gratissoftwaresite.nl/downloads/geekuninstaller-werktuigen-de-installatie-software-verwijderen</link>
-      <guid>https://www.gratissoftwaresite.nl/downloads/geekuninstaller-werktuigen-de-installatie-software-verwijderen</guid>
       <pubDate>11 december 2026</pubDate>
     </item>
   </channel>
