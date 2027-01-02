@@ -1,5 +1,10 @@
 [
   {
+    "title": "Joplin 3.7.28",
+    "link": "https://www.computerbase.de/downloads/office/joplin/",
+    "pubDate": "2027-01-01T22:25:00.000Z"
+  },
+  {
     "title": "WinDirStat 2.10.9",
     "link": "https://www.computerbase.de/downloads/office/dateimanager/windirstat/",
     "pubDate": "2027-01-01T18:04:00.000Z"
@@ -208,10 +213,5 @@
     "title": "FrostWire 7.2.3",
     "link": "https://www.computerbase.de/downloads/office/dateitransfer/frostwire/",
     "pubDate": "2026-12-26T20:18:00.000Z"
-  },
-  {
-    "title": "LibreCAD 2.2.1.7",
-    "link": "https://www.computerbase.de/downloads/foto-und-grafik/librecad/",
-    "pubDate": "2026-12-25T22:20:00.000Z"
   }
 ]
